@@ -1,0 +1,29 @@
+{
+  "cases": 24,
+  "max_KCL_m3_s": 6.351391851691646e-17,
+  "max_oracle_error_Pa": 1.2569216778501868e-9,
+  "max_iter": 40,
+  "port_checks": 336,
+  "max_port_gap_m": 0,
+  "additional_geometry": {
+    "samples": 76560,
+    "rigid": 0,
+    "ink": 0,
+    "outside_legacy_hub": 0,
+    "cross_network": 0
+  },
+  "additional_poses": 10,
+  "seven_foot_geometry": {
+    "samples": 53592,
+    "rigid": 0,
+    "ink": 0,
+    "outside_legacy_hub": 0,
+    "cross_network": 0
+  },
+  "unobstructed_total_ml_s": 33.4341559027716,
+  "ring_edge_occluded_ml_s": 33.39972104586063,
+  "externally_compressed_ml_s": 31.16825524190282,
+  "zero_head_max_flow_m3_s": 0,
+  "peak_RSS_MiB": 29.59765625,
+  "elapsed_s": 5.591479623000396
+}

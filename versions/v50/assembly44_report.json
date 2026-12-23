@@ -1,0 +1,47 @@
+{
+  "digits": 49,
+  "digit_centerline_samples": 1519,
+  "empty": 0,
+  "ambiguous": 0,
+  "local_reservoirs": 7,
+  "feed_checks": [
+    {
+      "foot": 0,
+      "samples": 51,
+      "bad": 0
+    },
+    {
+      "foot": 1,
+      "samples": 51,
+      "bad": 0
+    },
+    {
+      "foot": 2,
+      "samples": 51,
+      "bad": 0
+    },
+    {
+      "foot": 3,
+      "samples": 51,
+      "bad": 0
+    },
+    {
+      "foot": 4,
+      "samples": 51,
+      "bad": 0
+    },
+    {
+      "foot": 5,
+      "samples": 51,
+      "bad": 0
+    },
+    {
+      "foot": 6,
+      "samples": 51,
+      "bad": 0
+    }
+  ],
+  "body_primitives": 5098,
+  "body_materials": 53,
+  "scope": "static spread feet; no dynamic duct deformation"
+}

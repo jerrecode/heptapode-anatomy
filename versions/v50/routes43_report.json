@@ -1,0 +1,62 @@
+{
+  "routes": [
+    {
+      "foot": 0,
+      "samples": 17485,
+      "conflicts": 0,
+      "names": {}
+    },
+    {
+      "foot": 1,
+      "samples": 17810,
+      "conflicts": 0,
+      "names": {}
+    },
+    {
+      "foot": 2,
+      "samples": 18447,
+      "conflicts": 0,
+      "names": {}
+    },
+    {
+      "foot": 3,
+      "samples": 19318,
+      "conflicts": 0,
+      "names": {}
+    },
+    {
+      "foot": 4,
+      "samples": 19565,
+      "conflicts": 0,
+      "names": {}
+    },
+    {
+      "foot": 5,
+      "samples": 18707,
+      "conflicts": 0,
+      "names": {}
+    },
+    {
+      "foot": 6,
+      "samples": 18070,
+      "conflicts": 0,
+      "names": {}
+    }
+  ],
+  "chambers": [
+    {
+      "name": "storage",
+      "samples": 50000,
+      "conflicts": 0,
+      "names": {}
+    },
+    {
+      "name": "gland",
+      "samples": 50000,
+      "conflicts": 0,
+      "names": {}
+    }
+  ],
+  "total_route_samples": 129402,
+  "method": "discrete surface and centerline samples, not continuous CSG clearance"
+}

@@ -1,0 +1,27 @@
+{
+  "representative_tracks_per_digit": 313,
+  "track_types": {
+    "longitudinal muscle": 8,
+    "oblique muscle": 224,
+    "elastin-rich band": 8,
+    "transverse muscle": 64,
+    "tendon": 4,
+    "nerve fascicle": 4,
+    "nerve": 1
+  },
+  "sensory_markers_per_digit": 48,
+  "point_material_checks": 22685,
+  "label_mismatches": 0,
+  "max_roundtrip_error_m": 3.3306690738754696e-16,
+  "logical_nodes": 890,
+  "logical_edges": 945,
+  "node_types": {
+    "command": 1,
+    "foot_ganglion": 7,
+    "digital_ganglion": 49,
+    "motor_channel": 294,
+    "tactile_region": 392,
+    "proprioceptive_channel": 147
+  },
+  "scope": "Representative centerlines only; widths and between-sample clearance not certified. Logical graph is not physical neurite routing through hub."
+}
