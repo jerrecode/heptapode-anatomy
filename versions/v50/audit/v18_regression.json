@@ -1,0 +1,90 @@
+[
+  {
+    "module": "adaptive",
+    "status": "pass",
+    "code": 0,
+    "seconds": 2.979,
+    "peak_MiB": 58.805,
+    "tail": ""
+  },
+  {
+    "module": "audit",
+    "status": "pass",
+    "code": 0,
+    "seconds": 1.173,
+    "peak_MiB": 27.414,
+    "tail": ""
+  },
+  {
+    "module": "base",
+    "status": "pass",
+    "code": 0,
+    "seconds": 1.623,
+    "peak_MiB": 27.566,
+    "tail": ""
+  },
+  {
+    "module": "engine",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.522,
+    "peak_MiB": 29.211,
+    "tail": ""
+  },
+  {
+    "module": "network",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.215,
+    "peak_MiB": 23.297,
+    "tail": ""
+  },
+  {
+    "module": "packing",
+    "status": "pass",
+    "code": 0,
+    "seconds": 8.009,
+    "peak_MiB": 28.383,
+    "tail": ""
+  },
+  {
+    "module": "ports",
+    "status": "pass",
+    "code": 0,
+    "seconds": 15.842,
+    "peak_MiB": 29.586,
+    "tail": ""
+  },
+  {
+    "module": "routing",
+    "status": "pass",
+    "code": 0,
+    "seconds": 3.231,
+    "peak_MiB": 28.82,
+    "tail": ""
+  },
+  {
+    "module": "run",
+    "status": "pass",
+    "code": 0,
+    "seconds": 1.07,
+    "peak_MiB": 30.414,
+    "tail": ""
+  },
+  {
+    "module": "verify",
+    "status": "pass",
+    "code": 0,
+    "seconds": 4.337,
+    "peak_MiB": 35.293,
+    "tail": ""
+  },
+  {
+    "module": "verify_packing",
+    "status": "pass",
+    "code": 0,
+    "seconds": 9.121,
+    "peak_MiB": 55.969,
+    "tail": ""
+  }
+]
