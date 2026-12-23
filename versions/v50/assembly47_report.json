@@ -1,0 +1,98 @@
+{
+  "body_primitives": 9370,
+  "named_organ_items": 919,
+  "feet": 7,
+  "digits": 49,
+  "digit_centerline_samples": 1029,
+  "ink_reservoirs": 7,
+  "vascular_checks": [
+    {
+      "foot": 0,
+      "kind": 0,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 0,
+      "kind": 1,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 1,
+      "kind": 0,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 1,
+      "kind": 1,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 2,
+      "kind": 0,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 2,
+      "kind": 1,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 3,
+      "kind": 0,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 3,
+      "kind": 1,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 4,
+      "kind": 0,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 4,
+      "kind": 1,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 5,
+      "kind": 0,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 5,
+      "kind": 1,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 6,
+      "kind": 0,
+      "samples": 319,
+      "bad": 0
+    },
+    {
+      "foot": 6,
+      "kind": 1,
+      "samples": 319,
+      "bad": 0
+    }
+  ],
+  "engine_reference_disagreements": 0,
+  "engine_reference_points": 3000,
+  "fiber_paths_per_digit": 313,
+  "scope": "static spread feet; clipped material query tests centerlines, not continuous or raw clearance"
+}

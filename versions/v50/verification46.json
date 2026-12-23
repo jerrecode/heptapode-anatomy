@@ -1,0 +1,27 @@
+{
+  "random_cases": 120,
+  "coordinate_checks": 17640,
+  "max_newton_bisection_error": 1.1641509978232989e-10,
+  "max_virtual_work_gradient_error_J": 0.000003586562044688435,
+  "max_projected_residual": 8.465450562766819e-16,
+  "max_positive_fixed_activation_energy_violation_J": 0,
+  "benchmark_s": {
+    "implicit_bisection": 0.6006039570002031,
+    "implicit_step": 0.1245796840003095
+  },
+  "speedup": 4.821042546541626,
+  "mechanical_dt_halving_max_coordinate_difference": 0.0005239901933598023,
+  "mechanical_dt_halving_max_force_difference_N": 0.024065366625336537,
+  "grip_MAE_N": 0.8568447410436949,
+  "free_digit_force_N": 0,
+  "independent_selected_closure": 0.7855320919343269,
+  "max_other_closure": 0,
+  "sealed_feet": 7,
+  "exact_common_length": true,
+  "normal_capacity_grip_N": 346.33337141247205,
+  "hypoxic_capacity_grip_N": 0,
+  "max_vascular_KCL_m3_s": 2.1412992906588713e-17,
+  "elapsed_s": 7.068839754000237,
+  "peak_RSS_MiB": 28.09765625,
+  "scope": "Numerical solver verification; energy test excludes ideal seal projection. Not biological validation."
+}
