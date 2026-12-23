@@ -1,10 +1,10 @@
 {
   "nominal": {
     "max_residual_mol": 1.1466522176206695e-14,
-    "energy_residual_J": 2.0991137716919184e-09,
+    "energy_residual_J": 2.0954757928848267e-09,
     "work_budget_J": 4747.021896191302,
     "requested_work_J": 5782.5296733332325,
-    "oxygen_exchange_mol": 0.01153578890560042,
+    "oxygen_exchange_mol": 0.011535788905600418,
     "co2_exchange_mol": 0.006503961483703661,
     "absorbed_water_kg": 7.7966509687572e-05,
     "metabolic_water_mol": 0.04953095848563712,
@@ -42,7 +42,7 @@
         "blood_co2_mol": 0.0889619511540117,
         "work_budget_J": 965.3952771625555,
         "requested_work_J": 965.3952771625555,
-        "oxygen_exchange_mol": 0.00046332949605246837,
+        "oxygen_exchange_mol": 0.0004633294960524684,
         "co2_exchange_mol": 0.00025801478228534516
       },
       {
@@ -52,7 +52,7 @@
         "work_budget_J": 989.8383315661156,
         "requested_work_J": 989.8383315661156,
         "oxygen_exchange_mol": 0.0006078486109112493,
-        "co2_exchange_mol": 0.0003399733883219624
+        "co2_exchange_mol": 0.00033997338832196235
       },
       {
         "time_s": 1.252000000000001,
@@ -61,7 +61,7 @@
         "work_budget_J": 1008.677617478252,
         "requested_work_J": 1008.677617478252,
         "oxygen_exchange_mol": 0.000749352911643523,
-        "co2_exchange_mol": 0.0004207020305592072
+        "co2_exchange_mol": 0.00042070203055920714
       },
       {
         "time_s": 1.5020000000000011,
@@ -69,7 +69,7 @@
         "blood_co2_mol": 0.0895227378129084,
         "work_budget_J": 1027.4730015715036,
         "requested_work_J": 1027.4730015715036,
-        "oxygen_exchange_mol": 0.0008889908658920526,
+        "oxygen_exchange_mol": 0.0008889908658920528,
         "co2_exchange_mol": 0.000500592015397662
       },
       {
@@ -78,7 +78,7 @@
         "blood_co2_mol": 0.08964292308032475,
         "work_budget_J": 1040.8245601226965,
         "requested_work_J": 1040.8245601226965,
-        "oxygen_exchange_mol": 0.001026864754063017,
+        "oxygen_exchange_mol": 0.0010268647540630175,
         "co2_exchange_mol": 0.0005798001506323786
       },
       {
@@ -87,8 +87,8 @@
         "blood_co2_mol": 0.08976359441522468,
         "work_budget_J": 1054.1450656806564,
         "requested_work_J": 1054.1450656806564,
-        "oxygen_exchange_mol": 0.0011626239505104696,
-        "co2_exchange_mol": 0.0006582329047819098
+        "oxygen_exchange_mol": 0.00116262395051047,
+        "co2_exchange_mol": 0.0006582329047819097
       },
       {
         "time_s": 2.2519999999999736,
@@ -96,8 +96,8 @@
         "blood_co2_mol": 0.08984863814822999,
         "work_budget_J": 1063.6150000777168,
         "requested_work_J": 1063.6150000777168,
-        "oxygen_exchange_mol": 0.001297693602372709,
-        "co2_exchange_mol": 0.0007364183742336986
+        "oxygen_exchange_mol": 0.0012976936023727094,
+        "co2_exchange_mol": 0.0007364183742336985
       },
       {
         "time_s": 2.501999999999946,
@@ -105,8 +105,8 @@
         "blood_co2_mol": 0.0899333778660653,
         "work_budget_J": 1073.0629912101208,
         "requested_work_J": 1073.0629912101208,
-        "oxygen_exchange_mol": 0.0014331562393512538,
-        "co2_exchange_mol": 0.0008147034185015629
+        "oxygen_exchange_mol": 0.0014331562393512542,
+        "co2_exchange_mol": 0.0008147034185015628
       },
       {
         "time_s": 2.7519999999999185,
@@ -114,8 +114,8 @@
         "blood_co2_mol": 0.08999278393860537,
         "work_budget_J": 1079.79001752514,
         "requested_work_J": 1079.79001752514,
-        "oxygen_exchange_mol": 0.00156840366735904,
-        "co2_exchange_mol": 0.0008929715041759881
+        "oxygen_exchange_mol": 0.0015684036673590408,
+        "co2_exchange_mol": 0.000892971504175988
       },
       {
         "time_s": 3.001999999999891,
@@ -123,8 +123,8 @@
         "blood_co2_mol": 0.09006847064608876,
         "work_budget_J": 1088.2535998761373,
         "requested_work_J": 1088.2535998761373,
-        "oxygen_exchange_mol": 0.0017029180932045089,
-        "co2_exchange_mol": 0.0009711380484099664
+        "oxygen_exchange_mol": 0.0017029180932045097,
+        "co2_exchange_mol": 0.0009711380484099663
       },
       {
         "time_s": 3.2519999999998634,
@@ -132,7 +132,7 @@
         "blood_co2_mol": 0.09215018265518035,
         "work_budget_J": 1312.0501306884169,
         "requested_work_J": 1312.0501306884169,
-        "oxygen_exchange_mol": 0.0018377632562366728,
+        "oxygen_exchange_mol": 0.0018377632562366737,
         "co2_exchange_mol": 0.0010494868853955215
       },
       {
@@ -141,43 +141,43 @@
         "blood_co2_mol": 0.09421505627621414,
         "work_budget_J": 1534.114623405847,
         "requested_work_J": 1534.114623405847,
-        "oxygen_exchange_mol": 0.001974314930312857,
+        "oxygen_exchange_mol": 0.001974314930312858,
         "co2_exchange_mol": 0.0011285371095552494
       },
       {
         "time_s": 3.7519999999998084,
-        "blood_o2_mol": 0.050624813866809774,
+        "blood_o2_mol": 0.05062481386680978,
         "blood_co2_mol": 0.09427867262838524,
         "work_budget_J": 1541.4063923619408,
         "requested_work_J": 1541.4063923619408,
-        "oxygen_exchange_mol": 0.0021113429881947795,
+        "oxygen_exchange_mol": 0.0021113429881947803,
         "co2_exchange_mol": 0.0012078564929998178
       },
       {
         "time_s": 4.001999999999781,
-        "blood_o2_mol": 0.050618855806755625,
+        "blood_o2_mol": 0.05061885580675563,
         "blood_co2_mol": 0.09434200858669056,
         "work_budget_J": 1548.6860438610677,
         "requested_work_J": 1548.6860438610677,
-        "oxygen_exchange_mol": 0.0022482077681945313,
+        "oxygen_exchange_mol": 0.0022482077681945318,
         "co2_exchange_mol": 0.0012873433747483756
       },
       {
         "time_s": 4.251999999999754,
-        "blood_o2_mol": 0.0506278281411876,
+        "blood_o2_mol": 0.05062782814118761,
         "blood_co2_mol": 0.09439091898545954,
         "work_budget_J": 1554.4631306962913,
         "requested_work_J": 1554.4631306962913,
-        "oxygen_exchange_mol": 0.0023860038930167368,
+        "oxygen_exchange_mol": 0.002386003893016737,
         "co2_exchange_mol": 0.0013672567663695267
       },
       {
         "time_s": 4.501999999999726,
-        "blood_o2_mol": 0.05063902459956487,
+        "blood_o2_mol": 0.050639024599564875,
         "blood_co2_mol": 0.09443893870090986,
         "work_budget_J": 1560.234828317317,
         "requested_work_J": 1560.234828317317,
-        "oxygen_exchange_mol": 0.0025259739317140795,
+        "oxygen_exchange_mol": 0.00252597393171408,
         "co2_exchange_mol": 0.0014480106312391636
       },
       {
@@ -186,7 +186,7 @@
         "blood_co2_mol": 0.09448024884928083,
         "work_budget_J": 1565.3382633777935,
         "requested_work_J": 1565.3382633777935,
-        "oxygen_exchange_mol": 0.0026668988274999254,
+        "oxygen_exchange_mol": 0.002666898827499926,
         "co2_exchange_mol": 0.0015292480144874876
       },
       {
@@ -195,16 +195,16 @@
         "blood_co2_mol": 0.09452138188216862,
         "work_budget_J": 1570.4317737723486,
         "requested_work_J": 1570.4317737723486,
-        "oxygen_exchange_mol": 0.0028075775607664193,
+        "oxygen_exchange_mol": 0.0028075775607664197,
         "co2_exchange_mol": 0.001610570047387435
       },
       {
         "time_s": 5.251999999999644,
-        "blood_o2_mol": 0.05070658934495061,
+        "blood_o2_mol": 0.050706589344950606,
         "blood_co2_mol": 0.0945504537894589,
         "work_budget_J": 1574.2946255926356,
         "requested_work_J": 1574.2946255926356,
-        "oxygen_exchange_mol": 0.002949530577180479,
+        "oxygen_exchange_mol": 0.0029495305771804793,
         "co2_exchange_mol": 0.0016924874427706107
       },
       {
@@ -245,7 +245,7 @@
       },
       {
         "time_s": 6.501999999999506,
-        "blood_o2_mol": 0.050934128699953056,
+        "blood_o2_mol": 0.05093412869995306,
         "blood_co2_mol": 0.09463339561322132,
         "work_budget_J": 1587.7631748238123,
         "requested_work_J": 1587.7631748238123,
@@ -254,29 +254,29 @@
       },
       {
         "time_s": 6.751999999999478,
-        "blood_o2_mol": 0.050994541367484346,
+        "blood_o2_mol": 0.05099454136748435,
         "blood_co2_mol": 0.09463684485717055,
         "work_budget_J": 1589.201633845483,
         "requested_work_J": 1589.201633845483,
-        "oxygen_exchange_mol": 0.0038263677697719213,
+        "oxygen_exchange_mol": 0.0038263677697719218,
         "co2_exchange_mol": 0.002194981545116886
       },
       {
         "time_s": 7.001999999999451,
-        "blood_o2_mol": 0.05105469773806035,
+        "blood_o2_mol": 0.05105469773806036,
         "blood_co2_mol": 0.09464015566235376,
         "work_budget_J": 1590.636827432881,
         "requested_work_J": 1590.636827432881,
-        "oxygen_exchange_mol": 0.003974895509174731,
+        "oxygen_exchange_mol": 0.003974895509174732,
         "co2_exchange_mol": 0.0022800421087604277
       },
       {
         "time_s": 7.251999999999423,
-        "blood_o2_mol": 0.051119404061398796,
+        "blood_o2_mol": 0.0511194040613988,
         "blood_co2_mol": 0.09463936041197173,
         "work_budget_J": 1591.6671071704725,
         "requested_work_J": 1591.6671071704725,
-        "oxygen_exchange_mol": 0.004124200712055847,
+        "oxygen_exchange_mol": 0.004124200712055848,
         "co2_exchange_mol": 0.002365436238685199
       },
       {
@@ -285,16 +285,16 @@
         "blood_co2_mol": 0.09463775601695572,
         "work_budget_J": 1592.695058670851,
         "requested_work_J": 1592.695058670851,
-        "oxygen_exchange_mol": 0.00427557543128496,
+        "oxygen_exchange_mol": 0.004275575431284961,
         "co2_exchange_mol": 0.002451617821592933
       },
       {
         "time_s": 7.751999999999368,
-        "blood_o2_mol": 0.051256110863270005,
+        "blood_o2_mol": 0.05125611086327002,
         "blood_co2_mol": 0.09463324329270364,
         "work_budget_J": 1593.4343087568361,
         "requested_work_J": 1593.4343087568361,
-        "oxygen_exchange_mol": 0.004427372124980088,
+        "oxygen_exchange_mol": 0.0044273721249800885,
         "co2_exchange_mol": 0.0025380179690063483
       },
       {
@@ -303,7 +303,7 @@
         "blood_co2_mol": 0.0946286377107878,
         "work_budget_J": 1594.1718979780508,
         "requested_work_J": 1594.1718979780508,
-        "oxygen_exchange_mol": 0.004578771087226598,
+        "oxygen_exchange_mol": 0.004578771087226599,
         "co2_exchange_mol": 0.0026244955001882473
       },
       {
@@ -312,7 +312,7 @@
         "blood_co2_mol": 0.0946218429233641,
         "work_budget_J": 1594.7035399677322,
         "requested_work_J": 1594.7035399677322,
-        "oxygen_exchange_mol": 0.004730778331661725,
+        "oxygen_exchange_mol": 0.004730778331661726,
         "co2_exchange_mol": 0.0027112434738513704
       },
       {
@@ -321,7 +321,7 @@
         "blood_co2_mol": 0.09461442593480679,
         "work_budget_J": 1595.233995600592,
         "requested_work_J": 1595.233995600592,
-        "oxygen_exchange_mol": 0.0048844910440501215,
+        "oxygen_exchange_mol": 0.004884491044050122,
         "co2_exchange_mol": 0.0027986025956342102
       },
       {
@@ -330,7 +330,7 @@
         "blood_co2_mol": 0.09460539271602005,
         "work_budget_J": 1595.6173429875496,
         "requested_work_J": 1595.6173429875496,
-        "oxygen_exchange_mol": 0.005038601123192822,
+        "oxygen_exchange_mol": 0.0050386011231928225,
         "co2_exchange_mol": 0.0028862073739266626
       },
       {
@@ -339,25 +339,25 @@
         "blood_co2_mol": 0.09462562867367343,
         "work_budget_J": 1599.1301417743762,
         "requested_work_J": 1599.1301417743762,
-        "oxygen_exchange_mol": 0.005191950228115509,
+        "oxygen_exchange_mol": 0.00519195022811551,
         "co2_exchange_mol": 0.0029736993552808505
       },
       {
         "time_s": 9.251999999999759,
-        "blood_o2_mol": 0.04802348453891743,
-        "blood_co2_mol": 0.09826093112793349,
+        "blood_o2_mol": 0.04802348453891744,
+        "blood_co2_mol": 0.09826093112793352,
         "work_budget_J": 1990.694914144948,
         "requested_work_J": 1990.694914144948,
-        "oxygen_exchange_mol": 0.005345931565113322,
+        "oxygen_exchange_mol": 0.005345931565113323,
         "co2_exchange_mol": 0.003061515898262291
       },
       {
         "time_s": 9.501999999999843,
-        "blood_o2_mol": 0.04448474909862435,
-        "blood_co2_mol": 0.10186677344475153,
+        "blood_o2_mol": 0.044484749098624356,
+        "blood_co2_mol": 0.10186677344475155,
         "work_budget_J": 2379.1438619094783,
         "requested_work_J": 2379.1438619094783,
-        "oxygen_exchange_mol": 0.005501285700266057,
+        "oxygen_exchange_mol": 0.005501285700266058,
         "co2_exchange_mol": 0.003149763156890093
       },
       {
@@ -366,7 +366,7 @@
         "blood_co2_mol": 0.1018726287908782,
         "work_budget_J": 2381.2305585219015,
         "requested_work_J": 2381.2305585219015,
-        "oxygen_exchange_mol": 0.005657201444241481,
+        "oxygen_exchange_mol": 0.005657201444241482,
         "co2_exchange_mol": 0.00323834908354996
       },
       {
@@ -375,16 +375,16 @@
         "blood_co2_mol": 0.10187863530814217,
         "work_budget_J": 2383.3232195211635,
         "requested_work_J": 2383.3232195211635,
-        "oxygen_exchange_mol": 0.005812425941831772,
+        "oxygen_exchange_mol": 0.005812425941831773,
         "co2_exchange_mol": 0.0033268394078939997
       },
       {
         "time_s": 10.252000000000093,
         "blood_o2_mol": 0.044665166728929305,
-        "blood_co2_mol": 0.10188763158885965,
+        "blood_co2_mol": 0.10188763158885966,
         "work_budget_J": 2385.782690311022,
         "requested_work_J": 2385.782690311022,
-        "oxygen_exchange_mol": 0.005968555769094577,
+        "oxygen_exchange_mol": 0.0059685557690945775,
         "co2_exchange_mol": 0.0034157574513057295
       },
       {
@@ -393,34 +393,34 @@
         "blood_co2_mol": 0.10189582327607172,
         "work_budget_J": 2388.229967236462,
         "requested_work_J": 2388.229967236462,
-        "oxygen_exchange_mol": 0.006126645435816967,
+        "oxygen_exchange_mol": 0.006126645435816968,
         "co2_exchange_mol": 0.003505366480790388
       },
       {
         "time_s": 10.75200000000026,
-        "blood_o2_mol": 0.044793411796279214,
-        "blood_co2_mol": 0.10189667579177158,
+        "blood_o2_mol": 0.04479341179627922,
+        "blood_co2_mol": 0.1018966757917716,
         "work_budget_J": 2389.9273215001454,
         "requested_work_J": 2389.9273215001454,
-        "oxygen_exchange_mol": 0.006285415412740818,
+        "oxygen_exchange_mol": 0.006285415412740819,
         "co2_exchange_mol": 0.0035953278246899406
       },
       {
         "time_s": 11.002000000000344,
-        "blood_o2_mol": 0.04486110167412693,
-        "blood_co2_mol": 0.10189735269599096,
+        "blood_o2_mol": 0.04486110167412694,
+        "blood_co2_mol": 0.10189735269599097,
         "work_budget_J": 2391.6163301531365,
         "requested_work_J": 2391.6163301531365,
-        "oxygen_exchange_mol": 0.0064438413960513,
+        "oxygen_exchange_mol": 0.006443841396051301,
         "co2_exchange_mol": 0.0036853870259330977
       },
       {
         "time_s": 11.252000000000427,
-        "blood_o2_mol": 0.04493439130901338,
-        "blood_co2_mol": 0.10189289868487643,
+        "blood_o2_mol": 0.04493439130901339,
+        "blood_co2_mol": 0.10189289868487644,
         "work_budget_J": 2392.7920837485553,
         "requested_work_J": 2392.7920837485553,
-        "oxygen_exchange_mol": 0.006603085256981722,
+        "oxygen_exchange_mol": 0.006603085256981723,
         "co2_exchange_mol": 0.0037757952630917803
       },
       {
@@ -429,16 +429,16 @@
         "blood_co2_mol": 0.10188754141957503,
         "work_budget_J": 2393.962061305601,
         "requested_work_J": 2393.962061305601,
-        "oxygen_exchange_mol": 0.006764572318439511,
+        "oxygen_exchange_mol": 0.006764572318439512,
         "co2_exchange_mol": 0.003867052940415234
       },
       {
         "time_s": 11.752000000000594,
         "blood_o2_mol": 0.04508939855978419,
-        "blood_co2_mol": 0.10187860966161541,
+        "blood_co2_mol": 0.10187860966161542,
         "work_budget_J": 2394.776812502684,
         "requested_work_J": 2394.776812502684,
-        "oxygen_exchange_mol": 0.006926583769436627,
+        "oxygen_exchange_mol": 0.006926583769436628,
         "co2_exchange_mol": 0.003958575548037313
       },
       {
@@ -447,16 +447,16 @@
         "blood_co2_mol": 0.10208324394629292,
         "work_budget_J": 2418.5267562040767,
         "requested_work_J": 2418.5267562040767,
-        "oxygen_exchange_mol": 0.007088244936913102,
+        "oxygen_exchange_mol": 0.007088244936913103,
         "co2_exchange_mol": 0.004050214030764299
       },
       {
         "time_s": 12.252000000000761,
-        "blood_o2_mol": 0.031679526288547526,
-        "blood_co2_mol": 0.11542896794996547,
+        "blood_o2_mol": 0.03167952628854753,
+        "blood_co2_mol": 0.11542896794996549,
         "work_budget_J": 3852.7910389204894,
         "requested_work_J": 3852.7910389204894,
-        "oxygen_exchange_mol": 0.007250694974142406,
+        "oxygen_exchange_mol": 0.007250694974142407,
         "co2_exchange_mol": 0.004142200735629828
       },
       {
@@ -480,7 +480,7 @@
       {
         "time_s": 13.002000000001011,
         "blood_o2_mol": 0.027025158317926776,
-        "blood_co2_mol": 0.12030027682990524,
+        "blood_co2_mol": 0.12030027682990525,
         "work_budget_J": 4391.848946516041,
         "requested_work_J": 5427.356723657971,
         "oxygen_exchange_mol": 0.007747652055035165,
@@ -489,7 +489,7 @@
       {
         "time_s": 13.252000000001095,
         "blood_o2_mol": 0.026693525649710222,
-        "blood_co2_mol": 0.12070549001009369,
+        "blood_co2_mol": 0.1207054900100937,
         "work_budget_J": 4437.449454168848,
         "requested_work_J": 5472.957231310778,
         "oxygen_exchange_mol": 0.007915868837000165,
@@ -507,7 +507,7 @@
       {
         "time_s": 13.752000000001262,
         "blood_o2_mol": 0.026151234831617114,
-        "blood_co2_mol": 0.12140069932961299,
+        "blood_co2_mol": 0.121400699329613,
         "work_budget_J": 4516.686403946115,
         "requested_work_J": 5552.194181088045,
         "oxygen_exchange_mol": 0.00826181047024855,
@@ -524,62 +524,62 @@
       },
       {
         "time_s": 14.252000000001429,
-        "blood_o2_mol": 0.025807070130868318,
-        "blood_co2_mol": 0.12190042421059968,
+        "blood_o2_mol": 0.025807070130868314,
+        "blood_co2_mol": 0.1219004242105997,
         "work_budget_J": 4575.258005549367,
         "requested_work_J": 5610.765782691297,
-        "oxygen_exchange_mol": 0.008613343921082657,
+        "oxygen_exchange_mol": 0.008613343921082655,
         "co2_exchange_mol": 0.004905849579614458
       },
       {
         "time_s": 14.502000000001512,
         "blood_o2_mol": 0.0256824418948936,
-        "blood_co2_mol": 0.12210614562813325,
+        "blood_co2_mol": 0.12210614562813328,
         "work_budget_J": 4600.041072183479,
         "requested_work_J": 5635.548849325409,
-        "oxygen_exchange_mol": 0.008794613821450132,
+        "oxygen_exchange_mol": 0.00879461382145013,
         "co2_exchange_mol": 0.005006026298422983
       },
       {
         "time_s": 14.752000000001596,
         "blood_o2_mol": 0.025621136843917116,
-        "blood_co2_mol": 0.1222497418757759,
+        "blood_co2_mol": 0.12224974187577592,
         "work_budget_J": 4618.26549435242,
         "requested_work_J": 5653.77327149435,
-        "oxygen_exchange_mol": 0.008978101523600854,
+        "oxygen_exchange_mol": 0.008978101523600852,
         "co2_exchange_mol": 0.005107222803907302
       },
       {
         "time_s": 15.00200000000168,
-        "blood_o2_mol": 0.02555557791091264,
-        "blood_co2_mol": 0.12239760992047026,
+        "blood_o2_mol": 0.025555577910912636,
+        "blood_co2_mol": 0.12239760992047029,
         "work_budget_J": 4637.00343295935,
         "requested_work_J": 5672.51121010128,
-        "oxygen_exchange_mol": 0.009162119658363237,
+        "oxygen_exchange_mol": 0.009162119658363235,
         "co2_exchange_mol": 0.005208931826979534
       },
       {
         "time_s": 15.252000000001763,
-        "blood_o2_mol": 0.02519810228196793,
-        "blood_co2_mol": 0.12283871535357173,
+        "blood_o2_mol": 0.025198102281967925,
+        "blood_co2_mol": 0.12283871535357177,
         "work_budget_J": 4687.322632502546,
         "requested_work_J": 5722.830409644476,
-        "oxygen_exchange_mol": 0.009348456447522625,
+        "oxygen_exchange_mol": 0.009348456447522623,
         "co2_exchange_mol": 0.005311638811982393
       },
       {
         "time_s": 15.502000000001846,
         "blood_o2_mol": 0.02485167813557919,
-        "blood_co2_mol": 0.12327135080490716,
+        "blood_co2_mol": 0.12327135080490717,
         "work_budget_J": 4736.914860345719,
         "requested_work_J": 5772.422637487649,
-        "oxygen_exchange_mol": 0.00953907169097688,
+        "oxygen_exchange_mol": 0.009539071690976878,
         "co2_exchange_mol": 0.0054160427504902015
       },
       {
         "time_s": 15.75200000000193,
-        "blood_o2_mol": 0.024923631378405486,
-        "blood_co2_mol": 0.12328659760630521,
+        "blood_o2_mol": 0.024923631378405482,
+        "blood_co2_mol": 0.12328659760630525,
         "work_budget_J": 4741.798328637442,
         "requested_work_J": 5777.306105779372,
         "oxygen_exchange_mol": 0.009731523085589824,
@@ -596,8 +596,8 @@
       },
       {
         "time_s": 16.25200000000187,
-        "blood_o2_mol": 0.025115752356100113,
-        "blood_co2_mol": 0.12326979174199999,
+        "blood_o2_mol": 0.02511575235610011,
+        "blood_co2_mol": 0.12326979174200002,
         "work_budget_J": 4746.68832434185,
         "requested_work_J": 5782.19610148378,
         "oxygen_exchange_mol": 0.010119203029474805,
@@ -606,7 +606,7 @@
       {
         "time_s": 16.502000000001733,
         "blood_o2_mol": 0.025238645294381797,
-        "blood_co2_mol": 0.12323744953452985,
+        "blood_co2_mol": 0.12323744953452988,
         "work_budget_J": 4746.771245396015,
         "requested_work_J": 5782.279022537945,
         "oxygen_exchange_mol": 0.010317868524161593,
@@ -614,8 +614,8 @@
       },
       {
         "time_s": 16.752000000001594,
-        "blood_o2_mol": 0.025363421277137106,
-        "blood_co2_mol": 0.12320405599503625,
+        "blood_o2_mol": 0.025363421277137102,
+        "blood_co2_mol": 0.12320405599503627,
         "work_budget_J": 4746.829038959329,
         "requested_work_J": 5782.3368161012595,
         "oxygen_exchange_mol": 0.01051818295626501,
@@ -623,8 +623,8 @@
       },
       {
         "time_s": 17.002000000001456,
-        "blood_o2_mol": 0.02548800505553199,
-        "blood_co2_mol": 0.12317043757690581,
+        "blood_o2_mol": 0.025488005055531983,
+        "blood_co2_mol": 0.12317043757690586,
         "work_budget_J": 4746.88654915443,
         "requested_work_J": 5782.39432629636,
         "oxygen_exchange_mol": 0.010718302543931458,
@@ -632,8 +632,8 @@
       },
       {
         "time_s": 17.252000000001317,
-        "blood_o2_mol": 0.02561461654282002,
-        "blood_co2_mol": 0.12313577835735565,
+        "blood_o2_mol": 0.025614616542820018,
+        "blood_co2_mol": 0.12313577835735566,
         "work_budget_J": 4746.926632204383,
         "requested_work_J": 5782.434409346313,
         "oxygen_exchange_mol": 0.010920287475783854,
@@ -641,8 +641,8 @@
       },
       {
         "time_s": 17.50200000000118,
-        "blood_o2_mol": 0.025744271133528323,
-        "blood_co2_mol": 0.12309999348254502,
+        "blood_o2_mol": 0.02574427113352832,
+        "blood_co2_mol": 0.12309999348254506,
         "work_budget_J": 4746.966518724467,
         "requested_work_J": 5782.474295866397,
         "oxygen_exchange_mol": 0.011125313680032898,
@@ -650,8 +650,8 @@
       },
       {
         "time_s": 17.75200000000104,
-        "blood_o2_mol": 0.025875389200751754,
-        "blood_co2_mol": 0.12306336668764668,
+        "blood_o2_mol": 0.025875389200751747,
+        "blood_co2_mol": 0.1230633666876467,
         "work_budget_J": 4746.994318657617,
         "requested_work_J": 5782.5020957995475,
         "oxygen_exchange_mol": 0.01133169075284438,
@@ -659,22 +659,22 @@
       },
       {
         "time_s": 18.0,
-        "blood_o2_mol": 0.026004830419964747,
+        "blood_o2_mol": 0.026004830419964736,
         "blood_co2_mol": 0.12302699700193181,
         "work_budget_J": 4747.021896191302,
         "requested_work_J": 5782.5296733332325,
-        "oxygen_exchange_mol": 0.01153578890560042,
+        "oxygen_exchange_mol": 0.011535788905600418,
         "co2_exchange_mol": 0.006503961483703661
       }
     ]
   },
   "refined": {
-    "max_residual_mol": 9.769962616701378e-15,
+    "max_residual_mol": 7.993605777301127e-15,
     "energy_residual_J": 3.092281986027956e-10,
     "work_budget_J": 4748.284500634497,
     "requested_work_J": 5784.326200442779,
-    "oxygen_exchange_mol": 0.01153711309781236,
-    "co2_exchange_mol": 0.00650469603177114,
+    "oxygen_exchange_mol": 0.01153711309781235,
+    "co2_exchange_mol": 0.0065046960317711455,
     "absorbed_water_kg": 7.79665096875577e-05,
     "metabolic_water_mol": 0.04954266405333846,
     "trace": [
@@ -720,7 +720,7 @@
         "blood_co2_mol": 0.08919874146016052,
         "work_budget_J": 991.5536062155451,
         "requested_work_J": 991.5536062155451,
-        "oxygen_exchange_mol": 0.0006072435793082596,
+        "oxygen_exchange_mol": 0.0006072435793082594,
         "co2_exchange_mol": 0.0003396356163824002
       },
       {
@@ -729,7 +729,7 @@
         "blood_co2_mol": 0.08936852935194728,
         "work_budget_J": 1010.3928921276957,
         "requested_work_J": 1010.3928921276957,
-        "oxygen_exchange_mol": 0.0007487566916808868,
+        "oxygen_exchange_mol": 0.0007487566916808866,
         "co2_exchange_mol": 0.00042036902191352874
       },
       {
@@ -738,7 +738,7 @@
         "blood_co2_mol": 0.08953895135720583,
         "work_budget_J": 1029.210227130395,
         "requested_work_J": 1029.210227130395,
-        "oxygen_exchange_mol": 0.0008884034119563588,
+        "oxygen_exchange_mol": 0.0008884034119563586,
         "co2_exchange_mol": 0.0005002638023941755
       },
       {
@@ -747,7 +747,7 @@
         "blood_co2_mol": 0.089659130875892,
         "work_budget_J": 1042.5617856816164,
         "requested_work_J": 1042.5617856816164,
-        "oxygen_exchange_mol": 0.0010262896164693258,
+        "oxygen_exchange_mol": 0.0010262896164693256,
         "co2_exchange_mol": 0.0005794776863589328
       },
       {
@@ -756,7 +756,7 @@
         "blood_co2_mol": 0.08977994014123,
         "work_budget_J": 1055.8978177362212,
         "requested_work_J": 1055.8978177362212,
-        "oxygen_exchange_mol": 0.0011620625364813348,
+        "oxygen_exchange_mol": 0.0011620625364813346,
         "co2_exchange_mol": 0.0006579171668711041
       },
       {
@@ -765,7 +765,7 @@
         "blood_co2_mol": 0.08986498019727866,
         "work_budget_J": 1065.36775213331,
         "requested_work_J": 1065.36775213331,
-        "oxygen_exchange_mol": 0.0012971381637798048,
+        "oxygen_exchange_mol": 0.0012971381637798044,
         "co2_exchange_mol": 0.0007361063132796748
       },
       {
@@ -774,7 +774,7 @@
         "blood_co2_mol": 0.08994981613151688,
         "work_budget_J": 1074.8267148980706,
         "requested_work_J": 1074.8267148980706,
-        "oxygen_exchange_mol": 0.001432610830593848,
+        "oxygen_exchange_mol": 0.0014326108305938476,
         "co2_exchange_mol": 0.0008143973613216802
       },
       {
@@ -783,16 +783,16 @@
         "blood_co2_mol": 0.09000921673569567,
         "work_budget_J": 1081.5537412131182,
         "requested_work_J": 1081.5537412131182,
-        "oxygen_exchange_mol": 0.0015678704844901033,
+        "oxygen_exchange_mol": 0.0015678704844901028,
         "co2_exchange_mol": 0.0008926709153574899
       },
       {
         "time_s": 3.0009999999997805,
-        "blood_o2_mol": 0.05465474848650441,
+        "blood_o2_mol": 0.0546547484865044,
         "blood_co2_mol": 0.09007680664606023,
         "work_budget_J": 1089.1490455461549,
         "requested_work_J": 1089.1490455461549,
-        "oxygen_exchange_mol": 0.001702399842523116,
+        "oxygen_exchange_mol": 0.0017023998425231158,
         "co2_exchange_mol": 0.0009708447099589849
       },
       {
@@ -801,7 +801,7 @@
         "blood_co2_mol": 0.09215851446191688,
         "work_budget_J": 1312.9455763584629,
         "requested_work_J": 1312.9455763584629,
-        "oxygen_exchange_mol": 0.0018372518816017105,
+        "oxygen_exchange_mol": 0.0018372518816017103,
         "co2_exchange_mol": 0.0010491977401793488
       },
       {
@@ -810,7 +810,7 @@
         "blood_co2_mol": 0.09423145122595822,
         "work_budget_J": 1535.8760881233459,
         "requested_work_J": 1535.8760881233459,
-        "oxygen_exchange_mol": 0.0019738127861261136,
+        "oxygen_exchange_mol": 0.001973812786126113,
         "co2_exchange_mol": 0.0011282533217732333
       },
       {
@@ -819,7 +819,7 @@
         "blood_co2_mol": 0.09429505912541111,
         "work_budget_J": 1543.1678570794113,
         "requested_work_J": 1543.1678570794113,
-        "oxygen_exchange_mol": 0.002110858849909888,
+        "oxygen_exchange_mol": 0.0021108588499098874,
         "co2_exchange_mol": 0.001207581157935888
       },
       {
@@ -828,7 +828,7 @@
         "blood_co2_mol": 0.0943584441121326,
         "work_budget_J": 1550.4535673069934,
         "requested_work_J": 1550.4535673069934,
-        "oxygen_exchange_mol": 0.0022477398700602377,
+        "oxygen_exchange_mol": 0.0022477398700602373,
         "co2_exchange_mol": 0.0012870754590491459
       },
       {
@@ -837,7 +837,7 @@
         "blood_co2_mol": 0.09440734648726035,
         "work_budget_J": 1556.230654142217,
         "requested_work_J": 1556.230654142217,
-        "oxygen_exchange_mol": 0.0023855496540722727,
+        "oxygen_exchange_mol": 0.0023855496540722723,
         "co2_exchange_mol": 0.0013669968743115048
       },
       {
@@ -846,7 +846,7 @@
         "blood_co2_mol": 0.09445538500310269,
         "work_budget_J": 1562.0050463703415,
         "requested_work_J": 1562.0050463703415,
-        "oxygen_exchange_mol": 0.0025255311346742706,
+        "oxygen_exchange_mol": 0.00252553113467427,
         "co2_exchange_mol": 0.0014477570438242407
       },
       {
@@ -855,7 +855,7 @@
         "blood_co2_mol": 0.09449668378261451,
         "work_budget_J": 1567.1084814307897,
         "requested_work_J": 1567.1084814307897,
-        "oxygen_exchange_mol": 0.0026664796326297947,
+        "oxygen_exchange_mol": 0.0026664796326297943,
         "co2_exchange_mol": 0.0015290057959315992
       },
       {
@@ -864,7 +864,7 @@
         "blood_co2_mol": 0.09453780727280346,
         "work_budget_J": 1572.2019918253168,
         "requested_work_J": 1572.2019918253168,
-        "oxygen_exchange_mol": 0.002807178897088379,
+        "oxygen_exchange_mol": 0.002807178897088378,
         "co2_exchange_mol": 0.0016103373715303034
       },
       {
@@ -873,7 +873,7 @@
         "blood_co2_mol": 0.09456687024244004,
         "work_budget_J": 1576.0648436456322,
         "requested_work_J": 1576.0648436456322,
-        "oxygen_exchange_mol": 0.002949147518091989,
+        "oxygen_exchange_mol": 0.002949147518091988,
         "co2_exchange_mol": 0.0016922637045675495
       },
       {
@@ -882,7 +882,7 @@
         "blood_co2_mol": 0.09459508950365048,
         "work_budget_J": 1579.919213513288,
         "requested_work_J": 1579.919213513288,
-        "oxygen_exchange_mol": 0.003093241937147132,
+        "oxygen_exchange_mol": 0.003093241937147131,
         "co2_exchange_mol": 0.0017749547216273198
       },
       {
@@ -891,7 +891,7 @@
         "blood_co2_mol": 0.09461296234785824,
         "work_budget_J": 1582.7218212511507,
         "requested_work_J": 1582.7218212511507,
-        "oxygen_exchange_mol": 0.003238405219488399,
+        "oxygen_exchange_mol": 0.003238405219488398,
         "co2_exchange_mol": 0.001858193129635909
       },
       {
@@ -900,16 +900,16 @@
         "blood_co2_mol": 0.09463074049590454,
         "work_budget_J": 1585.5180876354202,
         "requested_work_J": 1585.5180876354202,
-        "oxygen_exchange_mol": 0.0033832201590389328,
+        "oxygen_exchange_mol": 0.003383220159038932,
         "co2_exchange_mol": 0.001941467152871885
       },
       {
         "time_s": 6.251000000000422,
-        "blood_o2_mol": 0.05086325110086978,
+        "blood_o2_mol": 0.05086325110086979,
         "blood_co2_mol": 0.09464066019796873,
         "work_budget_J": 1587.52802617414,
         "requested_work_J": 1587.52802617414,
-        "oxygen_exchange_mol": 0.0035291848850999043,
+        "oxygen_exchange_mol": 0.0035291848850999034,
         "co2_exchange_mol": 0.0020252735862616032
       },
       {
@@ -918,7 +918,7 @@
         "blood_co2_mol": 0.09464975841699401,
         "work_budget_J": 1589.5333928767236,
         "requested_work_J": 1589.5333928767236,
-        "oxygen_exchange_mol": 0.003677273535150541,
+        "oxygen_exchange_mol": 0.00367727353515054,
         "co2_exchange_mol": 0.0021098589079436105
       },
       {
@@ -927,16 +927,16 @@
         "blood_co2_mol": 0.09465319604861641,
         "work_budget_J": 1590.9718518984228,
         "requested_work_J": 1590.9718518984228,
-        "oxygen_exchange_mol": 0.0038261128792400597,
+        "oxygen_exchange_mol": 0.003826112879240059,
         "co2_exchange_mol": 0.0021948230684488107
       },
       {
         "time_s": 7.001000000000673,
-        "blood_o2_mol": 0.051038278228955854,
+        "blood_o2_mol": 0.05103827822895586,
         "blood_co2_mol": 0.09465649308165475,
         "work_budget_J": 1592.4070454858488,
         "requested_work_J": 1592.4070454858488,
-        "oxygen_exchange_mol": 0.003974668714847774,
+        "oxygen_exchange_mol": 0.003974668714847773,
         "co2_exchange_mol": 0.0022798974042374355
       },
       {
@@ -945,7 +945,7 @@
         "blood_co2_mol": 0.09465568746338694,
         "work_budget_J": 1593.4373252234118,
         "requested_work_J": 1593.4373252234118,
-        "oxygen_exchange_mol": 0.00412399248634872,
+        "oxygen_exchange_mol": 0.004123992486348719,
         "co2_exchange_mol": 0.002365301902047788
       },
       {
@@ -954,7 +954,7 @@
         "blood_co2_mol": 0.09465407177417501,
         "work_budget_J": 1594.4652767237621,
         "requested_work_J": 1594.4652767237621,
-        "oxygen_exchange_mol": 0.004275387660024949,
+        "oxygen_exchange_mol": 0.004275387660024947,
         "co2_exchange_mol": 0.0024514947791511913
       },
       {
@@ -963,16 +963,16 @@
         "blood_co2_mol": 0.09464954495273994,
         "work_budget_J": 1595.2045268097472,
         "requested_work_J": 1595.2045268097472,
-        "oxygen_exchange_mol": 0.004427213440441167,
+        "oxygen_exchange_mol": 0.0044272134404411655,
         "co2_exchange_mol": 0.0025379090237473275
       },
       {
         "time_s": 8.001000000001005,
-        "blood_o2_mol": 0.05130931296059307,
+        "blood_o2_mol": 0.05130931296059308,
         "blood_co2_mol": 0.09464492670368402,
         "work_budget_J": 1595.942116030962,
         "requested_work_J": 1595.942116030962,
-        "oxygen_exchange_mol": 0.004578638886346919,
+        "oxygen_exchange_mol": 0.004578638886346917,
         "co2_exchange_mol": 0.0026243992220689586
       },
       {
@@ -981,7 +981,7 @@
         "blood_co2_mol": 0.09463811882827042,
         "work_budget_J": 1596.473758020672,
         "requested_work_J": 1596.473758020672,
-        "oxygen_exchange_mol": 0.004730669280307355,
+        "oxygen_exchange_mol": 0.004730669280307353,
         "co2_exchange_mol": 0.0027111602837222343
       },
       {
@@ -990,7 +990,7 @@
         "blood_co2_mol": 0.09463069101561747,
         "work_budget_J": 1597.0042136535599,
         "requested_work_J": 1597.0042136535599,
-        "oxygen_exchange_mol": 0.0048844018820027755,
+        "oxygen_exchange_mol": 0.004884401882002772,
         "co2_exchange_mol": 0.0027985302296009
       },
       {
@@ -999,7 +999,7 @@
         "blood_co2_mol": 0.09462164233257687,
         "work_budget_J": 1597.3875610405175,
         "requested_work_J": 1597.3875610405175,
-        "oxygen_exchange_mol": 0.005038543330902099,
+        "oxygen_exchange_mol": 0.005038543330902095,
         "co2_exchange_mol": 0.0028861504721475494
       },
       {
@@ -1008,7 +1008,7 @@
         "blood_co2_mol": 0.09464186517828044,
         "work_budget_J": 1600.9003598273443,
         "requested_work_J": 1600.9003598273443,
-        "oxygen_exchange_mol": 0.005191919716551796,
+        "oxygen_exchange_mol": 0.005191919716551792,
         "co2_exchange_mol": 0.0029736555654519114
       },
       {
@@ -1017,7 +1017,7 @@
         "blood_co2_mol": 0.09827715469178526,
         "work_budget_J": 1992.4651321979445,
         "requested_work_J": 1992.4651321979445,
-        "oxygen_exchange_mol": 0.00534592412817444,
+        "oxygen_exchange_mol": 0.0053459241281744365,
         "co2_exchange_mol": 0.003061485049188592
       },
       {
@@ -1026,25 +1026,25 @@
         "blood_co2_mol": 0.10188298402320263,
         "work_budget_J": 2380.914079962431,
         "requested_work_J": 2380.914079962431,
-        "oxygen_exchange_mol": 0.005501302153847468,
+        "oxygen_exchange_mol": 0.005501302153847464,
         "co2_exchange_mol": 0.0031497452932170798
       },
       {
         "time_s": 9.751000000000035,
-        "blood_o2_mol": 0.04453007886133975,
+        "blood_o2_mol": 0.04453007886133974,
         "blood_co2_mol": 0.10188882436262418,
         "work_budget_J": 2383.000776574854,
         "requested_work_J": 2383.000776574854,
-        "oxygen_exchange_mol": 0.005657249450545633,
+        "oxygen_exchange_mol": 0.005657249450545629,
         "co2_exchange_mol": 0.0032383462265820327
       },
       {
         "time_s": 10.000999999999896,
-        "blood_o2_mol": 0.044590868801219485,
+        "blood_o2_mol": 0.04459086880121949,
         "blood_co2_mol": 0.10189478624040424,
         "work_budget_J": 2385.0904553806968,
         "requested_work_J": 2385.0904553806968,
-        "oxygen_exchange_mol": 0.005812508447622572,
+        "oxygen_exchange_mol": 0.005812508447622568,
         "co2_exchange_mol": 0.0033268534059992475
       },
       {
@@ -1053,16 +1053,16 @@
         "blood_co2_mol": 0.10190376960420268,
         "work_budget_J": 2387.5499261705554,
         "requested_work_J": 2387.5499261705554,
-        "oxygen_exchange_mol": 0.005968662407209251,
+        "oxygen_exchange_mol": 0.005968662407209247,
         "co2_exchange_mol": 0.003415784366330124
       },
       {
         "time_s": 10.50099999999962,
-        "blood_o2_mol": 0.04470934198122382,
+        "blood_o2_mol": 0.0447093419812238,
         "blood_co2_mol": 0.10191203043636775,
         "work_budget_J": 2390.0063484943093,
         "requested_work_J": 2390.0063484943093,
-        "oxygen_exchange_mol": 0.006126781874027229,
+        "oxygen_exchange_mol": 0.006126781874027224,
         "co2_exchange_mol": 0.0035054094564362917
       },
       {
@@ -1071,7 +1071,7 @@
         "blood_co2_mol": 0.10191286726996254,
         "work_budget_J": 2391.7037027579927,
         "requested_work_J": 2391.7037027579927,
-        "oxygen_exchange_mol": 0.006285585344494903,
+        "oxygen_exchange_mol": 0.0062855853444948985,
         "co2_exchange_mol": 0.003595386482441501
       },
       {
@@ -1080,7 +1080,7 @@
         "blood_co2_mol": 0.10191358460804222,
         "work_budget_J": 2393.3989706190027,
         "requested_work_J": 2393.3989706190027,
-        "oxygen_exchange_mol": 0.006444048033726806,
+        "oxygen_exchange_mol": 0.006444048033726802,
         "co2_exchange_mol": 0.0036854635654277033
       },
       {
@@ -1089,16 +1089,16 @@
         "blood_co2_mol": 0.10190911656361204,
         "work_budget_J": 2394.574724214365,
         "requested_work_J": 2394.574724214365,
-        "oxygen_exchange_mol": 0.006603317958229525,
+        "oxygen_exchange_mol": 0.006603317958229521,
         "co2_exchange_mol": 0.003775885835901932
       },
       {
         "time_s": 11.500999999999065,
-        "blood_o2_mol": 0.04499388950876281,
+        "blood_o2_mol": 0.044993889508762805,
         "blood_co2_mol": 0.10190378481849874,
         "work_budget_J": 2395.749033800134,
         "requested_work_J": 2395.749033800134,
-        "oxygen_exchange_mol": 0.006764832680813577,
+        "oxygen_exchange_mol": 0.006764832680813572,
         "co2_exchange_mol": 0.0038671583535537252
       },
       {
@@ -1107,233 +1107,233 @@
         "blood_co2_mol": 0.10189483553195733,
         "work_budget_J": 2396.563784997274,
         "requested_work_J": 2396.563784997274,
-        "oxygen_exchange_mol": 0.006926880413727753,
+        "oxygen_exchange_mol": 0.006926880413727748,
         "co2_exchange_mol": 0.003958698489757533
       },
       {
         "time_s": 12.000999999998788,
-        "blood_o2_mol": 0.04509902944398019,
+        "blood_o2_mol": 0.04509902944398018,
         "blood_co2_mol": 0.10193919246363681,
         "work_budget_J": 2403.1123343204913,
         "requested_work_J": 2403.1123343204913,
-        "oxygen_exchange_mol": 0.0070885747947914,
+        "oxygen_exchange_mol": 0.0070885747947913936,
         "co2_exchange_mol": 0.004050352887175928
       },
       {
         "time_s": 12.25099999999865,
-        "blood_o2_mol": 0.031823796908147746,
+        "blood_o2_mol": 0.03182379690814774,
         "blood_co2_mol": 0.11528490076832412,
         "work_budget_J": 3837.376617036904,
         "requested_work_J": 3837.376617036904,
-        "oxygen_exchange_mol": 0.007251052967497151,
+        "oxygen_exchange_mol": 0.007251052967497144,
         "co2_exchange_mol": 0.004142355291026879
       },
       {
         "time_s": 12.50099999999851,
-        "blood_o2_mol": 0.027858205092773,
-        "blood_co2_mol": 0.11932244675275386,
+        "blood_o2_mol": 0.027858205092772995,
+        "blood_co2_mol": 0.11932244675275384,
         "work_budget_J": 4278.206201548009,
         "requested_work_J": 5266.228882667296,
-        "oxygen_exchange_mol": 0.007415877298022384,
+        "oxygen_exchange_mol": 0.007415877298022376,
         "co2_exchange_mol": 0.004235225452497241
       },
       {
         "time_s": 12.750999999998372,
-        "blood_o2_mol": 0.027438738466496346,
+        "blood_o2_mol": 0.02743873846649634,
         "blood_co2_mol": 0.1198145295143192,
         "work_budget_J": 4335.391583706756,
         "requested_work_J": 5347.488893878339,
-        "oxygen_exchange_mol": 0.007581973815331983,
+        "oxygen_exchange_mol": 0.007581973815331975,
         "co2_exchange_mol": 0.004328705834518044
       },
       {
         "time_s": 13.000999999998234,
-        "blood_o2_mol": 0.02701928246502298,
+        "blood_o2_mol": 0.027019282465022974,
         "blood_co2_mol": 0.12030639202401705,
         "work_budget_J": 4392.564567266867,
         "requested_work_J": 5428.606267075149,
-        "oxygen_exchange_mol": 0.007748085648477319,
+        "oxygen_exchange_mol": 0.007748085648477311,
         "co2_exchange_mol": 0.0044224111594389414
       },
       {
         "time_s": 13.250999999998095,
-        "blood_o2_mol": 0.026687663141286122,
-        "blood_co2_mol": 0.12071159566241392,
+        "blood_o2_mol": 0.026687663141286115,
+        "blood_co2_mol": 0.12071159566241434,
         "work_budget_J": 4438.165074919674,
         "requested_work_J": 5474.206774727956,
-        "oxygen_exchange_mol": 0.007916315774922071,
+        "oxygen_exchange_mol": 0.007916315774922062,
         "co2_exchange_mol": 0.004517056971223028
       },
       {
         "time_s": 13.500999999997957,
-        "blood_o2_mol": 0.026360100599049693,
-        "blood_co2_mol": 0.12111501555226875,
+        "blood_o2_mol": 0.026360100599049686,
+        "blood_co2_mol": 0.12111501555226963,
         "work_budget_J": 4483.718479952291,
         "requested_work_J": 5519.760179760573,
-        "oxygen_exchange_mol": 0.008088163838579712,
+        "oxygen_exchange_mol": 0.008088163838579703,
         "co2_exchange_mol": 0.004613047687261647
       },
       {
         "time_s": 13.750999999997818,
-        "blood_o2_mol": 0.026144081934978882,
-        "blood_co2_mol": 0.12140810458072769,
+        "blood_o2_mol": 0.026144081934978875,
+        "blood_co2_mol": 0.12140810458072857,
         "work_budget_J": 4517.543332557512,
         "requested_work_J": 5553.585032365794,
-        "oxygen_exchange_mol": 0.008262283552818776,
+        "oxygen_exchange_mol": 0.008262283552818767,
         "co2_exchange_mol": 0.00471009703711261
       },
       {
         "time_s": 14.00099999999768,
-        "blood_o2_mol": 0.025928757876174283,
-        "blood_co2_mol": 0.12170048670293336,
+        "blood_o2_mol": 0.025928757876174272,
+        "blood_co2_mol": 0.12170048670293426,
         "work_budget_J": 4551.33244459735,
         "requested_work_J": 5587.374144405632,
-        "oxygen_exchange_mol": 0.008436764885690035,
+        "oxygen_exchange_mol": 0.008436764885690026,
         "co2_exchange_mol": 0.004807520306582906
       },
       {
         "time_s": 14.250999999997541,
-        "blood_o2_mol": 0.025798936033203913,
-        "blood_co2_mol": 0.12190881454085847,
+        "blood_o2_mol": 0.025798936033203906,
+        "blood_co2_mol": 0.12190881454085936,
         "work_budget_J": 4576.222155856798,
         "requested_work_J": 5612.26385566508,
-        "oxygen_exchange_mol": 0.008613834762528744,
+        "oxygen_exchange_mol": 0.008613834762528735,
         "co2_exchange_mol": 0.004906084188467197
       },
       {
         "time_s": 14.500999999997402,
-        "blood_o2_mol": 0.025673565449436334,
-        "blood_co2_mol": 0.1221152756998429,
+        "blood_o2_mol": 0.025673565449436327,
+        "blood_co2_mol": 0.12211527569984376,
         "work_budget_J": 4601.085205959884,
         "requested_work_J": 5637.126905768166,
-        "oxygen_exchange_mol": 0.008795107502703533,
-        "co2_exchange_mol": 0.005006266353425417
+        "oxygen_exchange_mol": 0.008795107502703525,
+        "co2_exchange_mol": 0.005006266353425418
       },
       {
         "time_s": 14.750999999997264,
-        "blood_o2_mol": 0.02561226892892276,
-        "blood_co2_mol": 0.12225886625206803,
+        "blood_o2_mol": 0.02561226892892275,
+        "blood_co2_mol": 0.12225886625206889,
         "work_budget_J": 4619.309628128825,
         "requested_work_J": 5655.351327937107,
-        "oxygen_exchange_mol": 0.008978603735317206,
-        "co2_exchange_mol": 0.0051074685543277204
+        "oxygen_exchange_mol": 0.008978603735317198,
+        "co2_exchange_mol": 0.005107468554327721
       },
       {
         "time_s": 15.000999999997125,
-        "blood_o2_mol": 0.025550309266334947,
-        "blood_co2_mol": 0.12240313848670864,
+        "blood_o2_mol": 0.02555030926633494,
+        "blood_co2_mol": 0.12240313848670949,
         "work_budget_J": 4637.6624294072635,
         "requested_work_J": 5673.704129215545,
-        "oxygen_exchange_mol": 0.00916263290451653,
-        "co2_exchange_mol": 0.005209185151474488
+        "oxygen_exchange_mol": 0.00916263290451652,
+        "co2_exchange_mol": 0.005209185151474489
       },
       {
         "time_s": 15.250999999996987,
-        "blood_o2_mol": 0.02519282835910031,
-        "blood_co2_mol": 0.1228442424565608,
+        "blood_o2_mol": 0.0251928283591003,
+        "blood_co2_mol": 0.12284424245656166,
         "work_budget_J": 4687.981628950346,
         "requested_work_J": 5724.023328758628,
-        "oxygen_exchange_mol": 0.009348964415385993,
-        "co2_exchange_mol": 0.005311893599726025
+        "oxygen_exchange_mol": 0.009348964415385982,
+        "co2_exchange_mol": 0.005311893599726026
       },
       {
         "time_s": 15.500999999996848,
-        "blood_o2_mol": 0.024841319854750583,
-        "blood_co2_mol": 0.12328195575480903,
+        "blood_o2_mol": 0.024841319854750573,
+        "blood_co2_mol": 0.12328195575480991,
         "work_budget_J": 4738.1190855684235,
         "requested_work_J": 5774.1607853767055,
-        "oxygen_exchange_mol": 0.00953957507207511,
-        "co2_exchange_mol": 0.005416299462516192
+        "oxygen_exchange_mol": 0.0095395750720751,
+        "co2_exchange_mol": 0.005416299462516193
       },
       {
         "time_s": 15.75099999999671,
-        "blood_o2_mol": 0.02491327988585078,
-        "blood_co2_mol": 0.12329719710125345,
+        "blood_o2_mol": 0.02491327988585077,
+        "blood_co2_mol": 0.12329719710125434,
         "work_budget_J": 4743.00255386026,
         "requested_work_J": 5779.044253668542,
-        "oxygen_exchange_mol": 0.009732033254961959,
-        "co2_exchange_mol": 0.005521556267858635
+        "oxygen_exchange_mol": 0.009732033254961948,
+        "co2_exchange_mol": 0.005521556267858637
       },
       {
         "time_s": 16.000999999996573,
-        "blood_o2_mol": 0.02498577974877466,
-        "blood_co2_mol": 0.1233117809566199,
+        "blood_o2_mol": 0.024985779748774646,
+        "blood_co2_mol": 0.12331178095662078,
         "work_budget_J": 4747.866821597455,
         "requested_work_J": 5783.908521405737,
-        "oxygen_exchange_mol": 0.009924852382517477,
-        "co2_exchange_mol": 0.0056272916771240005
+        "oxygen_exchange_mol": 0.009924852382517467,
+        "co2_exchange_mol": 0.005627291677124002
       },
       {
         "time_s": 16.25099999999688,
-        "blood_o2_mol": 0.025104862928190506,
-        "blood_co2_mol": 0.1232809218019631,
+        "blood_o2_mol": 0.02510486292819049,
+        "blood_co2_mol": 0.12328092180196396,
         "work_budget_J": 4747.950151228707,
         "requested_work_J": 5783.991851036989,
-        "oxygen_exchange_mol": 0.010119711924957215,
-        "co2_exchange_mol": 0.005733927194805031
+        "oxygen_exchange_mol": 0.010119711924957205,
+        "co2_exchange_mol": 0.005733927194805033
       },
       {
         "time_s": 16.500999999997184,
-        "blood_o2_mol": 0.025227743577390466,
-        "blood_co2_mol": 0.12324858299493077,
+        "blood_o2_mol": 0.02522774357739045,
+        "blood_co2_mol": 0.12324858299493166,
         "work_budget_J": 4748.033378715688,
         "requested_work_J": 5784.07507852397,
-        "oxygen_exchange_mol": 0.010318367985526404,
-        "co2_exchange_mol": 0.005842041413206842
+        "oxygen_exchange_mol": 0.010318367985526393,
+        "co2_exchange_mol": 0.005842041413206844
       },
       {
         "time_s": 16.75099999999749,
-        "blood_o2_mol": 0.025352525855539525,
-        "blood_co2_mol": 0.1232151839343795,
+        "blood_o2_mol": 0.025352525855539515,
+        "blood_co2_mol": 0.1232151839343804,
         "work_budget_J": 4748.091172279116,
         "requested_work_J": 5784.132872087398,
-        "oxygen_exchange_mol": 0.01051868871302351,
-        "co2_exchange_mol": 0.005950978923105704
+        "oxygen_exchange_mol": 0.0105186887130235,
+        "co2_exchange_mol": 0.005950978923105706
       },
       {
         "time_s": 17.000999999997795,
-        "blood_o2_mol": 0.02547710920995518,
-        "blood_co2_mol": 0.12318156466539291,
+        "blood_o2_mol": 0.02547710920995517,
+        "blood_co2_mol": 0.12318156466539383,
         "work_budget_J": 4748.1488950004905,
         "requested_work_J": 5784.190594808772,
-        "oxygen_exchange_mol": 0.010718809856768074,
-        "co2_exchange_mol": 0.006060135981420711
+        "oxygen_exchange_mol": 0.010718809856768064,
+        "co2_exchange_mol": 0.006060135981420713
       },
       {
         "time_s": 17.2509999999981,
-        "blood_o2_mol": 0.025603713773646886,
-        "blood_co2_mol": 0.12314690421876613,
+        "blood_o2_mol": 0.02560371377364687,
+        "blood_co2_mol": 0.12314690421876703,
         "work_budget_J": 4748.188978050443,
         "requested_work_J": 5784.230677858725,
-        "oxygen_exchange_mol": 0.010920787865024154,
-        "co2_exchange_mol": 0.0061701698726131906
+        "oxygen_exchange_mol": 0.010920787865024144,
+        "co2_exchange_mol": 0.006170169872613193
       },
       {
         "time_s": 17.500999999998406,
-        "blood_o2_mol": 0.025733359225236112,
-        "blood_co2_mol": 0.12311112022142291,
+        "blood_o2_mol": 0.0257333592252361,
+        "blood_co2_mol": 0.12311112022142381,
         "work_budget_J": 4748.229011967929,
         "requested_work_J": 5784.270711776211,
-        "oxygen_exchange_mol": 0.011125806303421847,
-        "co2_exchange_mol": 0.006281326856766155
+        "oxygen_exchange_mol": 0.011125806303421837,
+        "co2_exchange_mol": 0.006281326856766158
       },
       {
         "time_s": 17.75099999999871,
-        "blood_o2_mol": 0.025864480169430503,
-        "blood_co2_mol": 0.12307448994647971,
+        "blood_o2_mol": 0.025864480169430486,
+        "blood_co2_mol": 0.1230744899464806,
         "work_budget_J": 4748.256811901079,
         "requested_work_J": 5784.298511709361,
-        "oxygen_exchange_mol": 0.01133218625320424,
-        "co2_exchange_mol": 0.006393216137297167
+        "oxygen_exchange_mol": 0.01133218625320423,
+        "co2_exchange_mol": 0.006393216137297171
       },
       {
         "time_s": 17.999999999999016,
-        "blood_o2_mol": 0.025994449044472966,
-        "blood_co2_mol": 0.12303796802157124,
+        "blood_o2_mol": 0.02599444904447295,
+        "blood_co2_mol": 0.12303796802157213,
         "work_budget_J": 4748.284500634497,
         "requested_work_J": 5784.326200442779,
-        "oxygen_exchange_mol": 0.01153711309781236,
-        "co2_exchange_mol": 0.00650469603177114
+        "oxygen_exchange_mol": 0.01153711309781235,
+        "co2_exchange_mol": 0.0065046960317711455
       }
     ]
   },
@@ -1835,7 +1835,7 @@
       },
       {
         "time_s": 13.502000000001178,
-        "blood_o2_mol": 0.02117926789331175,
+        "blood_o2_mol": 0.021179267893311746,
         "blood_co2_mol": 0.12282073210668766,
         "work_budget_J": 4175.488357782375,
         "requested_work_J": 5518.369328482824,
@@ -1853,7 +1853,7 @@
       },
       {
         "time_s": 14.002000000001345,
-        "blood_o2_mol": 0.020400323083228065,
+        "blood_o2_mol": 0.02040032308322806,
         "blood_co2_mol": 0.12359967691677118,
         "work_budget_J": 4242.995100731287,
         "requested_work_J": 5585.876071431736,
@@ -1862,7 +1862,7 @@
       },
       {
         "time_s": 14.252000000001429,
-        "blood_o2_mol": 0.020093431363418974,
+        "blood_o2_mol": 0.02009343136341897,
         "blood_co2_mol": 0.1239065686365801,
         "work_budget_J": 4267.884811990848,
         "requested_work_J": 5610.765782691297,
@@ -1880,7 +1880,7 @@
       },
       {
         "time_s": 14.752000000001596,
-        "blood_o2_mol": 0.01954274047394957,
+        "blood_o2_mol": 0.019542740473949567,
         "blood_co2_mol": 0.12445725952604905,
         "work_budget_J": 4310.892300793901,
         "requested_work_J": 5653.77327149435,
@@ -1898,7 +1898,7 @@
       },
       {
         "time_s": 15.252000000001763,
-        "blood_o2_mol": 0.018749350988078627,
+        "blood_o2_mol": 0.018749350988078624,
         "blood_co2_mol": 0.12525064901191998,
         "work_budget_J": 4379.949438944027,
         "requested_work_J": 5722.830409644476,
@@ -1916,7 +1916,7 @@
       },
       {
         "time_s": 15.75200000000193,
-        "blood_o2_mol": 0.018091813446448963,
+        "blood_o2_mol": 0.01809181344644896,
         "blood_co2_mol": 0.12590818655355,
         "work_budget_J": 4434.425135078923,
         "requested_work_J": 5777.306105779372,
@@ -1925,7 +1925,7 @@
       },
       {
         "time_s": 16.00200000000201,
-        "blood_o2_mol": 0.01797203084328251,
+        "blood_o2_mol": 0.0179720308432825,
         "blood_co2_mol": 0.1260279691567165,
         "work_budget_J": 4439.231801152078,
         "requested_work_J": 5782.112771852528,
@@ -1943,7 +1943,7 @@
       },
       {
         "time_s": 16.502000000001733,
-        "blood_o2_mol": 0.017820481923853573,
+        "blood_o2_mol": 0.01782048192385357,
         "blood_co2_mol": 0.12617951807614483,
         "work_budget_J": 4439.398051837496,
         "requested_work_J": 5782.279022537945,
@@ -1952,7 +1952,7 @@
       },
       {
         "time_s": 16.752000000001594,
-        "blood_o2_mol": 0.017744943474505497,
+        "blood_o2_mol": 0.017744943474505493,
         "blood_co2_mol": 0.12625505652549301,
         "work_budget_J": 4439.45584540081,
         "requested_work_J": 5782.3368161012595,
@@ -1961,7 +1961,7 @@
       },
       {
         "time_s": 17.002000000001456,
-        "blood_o2_mol": 0.01766940766523396,
+        "blood_o2_mol": 0.017669407665233953,
         "blood_co2_mol": 0.12633059233476474,
         "work_budget_J": 4439.513355595911,
         "requested_work_J": 5782.39432629636,
@@ -1997,7 +1997,7 @@
       },
       {
         "time_s": 18.0,
-        "blood_o2_mol": 0.017368746667997675,
+        "blood_o2_mol": 0.01736874666799767,
         "blood_co2_mol": 0.12663125333200115,
         "work_budget_J": 4439.648702632783,
         "requested_work_J": 5782.5296733332325,
@@ -3263,7 +3263,7 @@
       },
       {
         "time_s": 16.00200000000201,
-        "blood_o2_mol": 0.02200817265365743,
+        "blood_o2_mol": 0.022008172653657426,
         "blood_co2_mol": 0.12498199077795558,
         "work_budget_J": 4667.797385569587,
         "requested_work_J": 5782.112771852528,
@@ -3281,7 +3281,7 @@
       },
       {
         "time_s": 16.502000000001733,
-        "blood_o2_mol": 0.022029974818693388,
+        "blood_o2_mol": 0.022029974818693385,
         "blood_co2_mol": 0.12505864181336313,
         "work_budget_J": 4667.9636362550045,
         "requested_work_J": 5782.279022537945,
@@ -3308,7 +3308,7 @@
       },
       {
         "time_s": 17.252000000001317,
-        "blood_o2_mol": 0.022064966291381806,
+        "blood_o2_mol": 0.022064966291381802,
         "blood_co2_mol": 0.12517287041711733,
         "work_budget_J": 4668.119023063373,
         "requested_work_J": 5782.434409346313,
@@ -3326,7 +3326,7 @@
       },
       {
         "time_s": 17.75200000000104,
-        "blood_o2_mol": 0.02209021160792399,
+        "blood_o2_mol": 0.022090211607923987,
         "blood_co2_mol": 0.12524870725952408,
         "work_budget_J": 4668.186709516607,
         "requested_work_J": 5782.5020957995475,
