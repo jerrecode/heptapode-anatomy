@@ -1,0 +1,9 @@
+import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
+const html=fs.readFileSync(new URL('./viewer45.html',import.meta.url),'utf8'),data=html.match(/<script id="data" type="application\/json">([\s\S]*?)<\/script>/)[1],code=html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];let calls=0;const els=new Map();
+function elem(){return {value:'',checked:false,children:[],style:{},textContent:'',append(...x){this.children.push(...x)},add(x){this.children.push(x)},replaceChildren(){this.children=[]},setPointerCapture(){},getBoundingClientRect(){return {width:380,height:350}},getContext(){return new Proxy({},{get(t,k){return t[k]??(()=>{calls++})},set(t,k,v){t[k]=v;return true}})}}}
+for(let m of html.matchAll(/<([a-z]+)[^>]*?\bid="([^"]+)"[^>]*>/g)){const e=elem();e.checked=/\bchecked\b/.test(m[0]);els.set(m[2],e)}
+els.get('data').textContent=data;els.get('act').value='1';els.get('press').value='0';
+let ctx=vm.createContext({document:{getElementById:id=>els.get(id),createElement:()=>elem()},Option:class{},ResizeObserver:class{observe(){}},devicePixelRatio:1,console,Math});vm.runInContext(code,ctx);
+let count=0;for(let i=0;i<6;i++)for(let a=0;a<3;a++)for(let p=0;p<3;p++)for(let b=0;b<2;b++){els.get('pose').value=String(i);els.get('act').value=String(a);els.get('press').value=String(p);els.get('block').checked=!!b;els.get('pose').onchange();assert(els.get('total').textContent.endsWith('mL/s'));assert(els.get('bars').children.length===7);count++}
+for(let id of ['top','side','iso','rotate'])els.get(id).onclick();assert(calls>1000);
+const r={cases:count,draw_calls:calls,errors:0,scope:'JS execution using mock DOM/canvas; actual browser rendering not verified'};fs.writeFileSync(new URL('./viewer45_report.json',import.meta.url),JSON.stringify(r,null,2));console.log(r);
