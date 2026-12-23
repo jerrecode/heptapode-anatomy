@@ -1,0 +1,6 @@
+{
+  "cases": 108,
+  "draw_calls": 507068,
+  "errors": 0,
+  "scope": "JS execution using mock DOM/canvas; actual browser rendering not verified"
+}

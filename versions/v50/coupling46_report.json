@@ -1,0 +1,14 @@
+{
+  "intervals_s": [
+    0.5,
+    0.25
+  ],
+  "duration_s": 4,
+  "initial_reserve_fraction": 0.35,
+  "max_stage_coordinate_difference": 0.0007065514227807546,
+  "max_stage_contact_difference_N": 1.6321337866235126,
+  "max_stage_oxygen_fraction_difference": 6.225667692721926e-05,
+  "max_oxygen_conservation_residual_mol": 6.938893903907228e-18,
+  "elapsed_s": 14.172763716000077,
+  "scope": "Short lower-oxygen sensitivity only; not a full convergence proof."
+}

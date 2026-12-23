@@ -1,0 +1,9 @@
+{
+  "selected_digit_cases": 49,
+  "timeline_frames": 36,
+  "oracle_points": 100,
+  "max_geometry_error_m": 2.220446049250313e-16,
+  "draw_calls": 863230,
+  "errors": 0,
+  "scope": "JS mock DOM/Canvas execution and Python geometry oracle; browser visuals not verified"
+}

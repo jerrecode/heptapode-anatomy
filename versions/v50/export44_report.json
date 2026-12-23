@@ -1,0 +1,7 @@
+{
+  "mesh_groups": 33,
+  "vertices": 551812,
+  "triangles": 1074916,
+  "bytes": 26174440,
+  "scope": "static overlapping primitive surfaces; not boolean union, not FEM mesh"
+}

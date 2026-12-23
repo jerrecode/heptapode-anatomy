@@ -1,0 +1,15 @@
+{
+  "graph_edges": 257,
+  "digestive_graph_path": true,
+  "respiratory_graph_paths": 7,
+  "vocal_graph_paths": 7,
+  "pulmonary_graph_paths": 7,
+  "centerline_samples": 13236,
+  "centerline_mismatches": 0,
+  "affected_lumens": [],
+  "raw_incompatible_fluid_pairs": [],
+  "retained_intended_join_samples": 564,
+  "retained_unexpected_samples": 0,
+  "retained_unexpected": [],
+  "scope": "sample-based raw fluid interfaces and visible centerline test; topology reachability is not patency proof"
+}

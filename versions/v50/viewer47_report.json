@@ -1,0 +1,7 @@
+{
+  "view_cases": 20,
+  "draw_calls": 72056,
+  "trace_endpoints": 4,
+  "audio_data_present": true,
+  "scope": "Mock DOM/Canvas; not native browser visual or audio playback verification"
+}

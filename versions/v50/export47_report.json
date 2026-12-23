@@ -1,0 +1,11 @@
+{
+  "bytes": 22968404,
+  "unique_meshes": 211,
+  "mesh_instances": 958,
+  "visual_triangles": 3893700,
+  "unique_triangle_data": 911340,
+  "nodes": 972,
+  "scope": "Static spread/rest pose, instanced foot layers, not a boolean-union mesh; mantle removable. V46 mapped tissue paths represented by mesh tubes (width illustrative).",
+  "peak_RSS_MiB": 132.5234375,
+  "elapsed_s": 4.706948624000233
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "path": "models46/spread_neuromuscular.glb",
+    "bytes": 9546292,
+    "nodes": 56,
+    "triangles": 390964,
+    "scope": "Grouped representative centerline display tubes; not complete volumetric muscle tissue or FEM mesh"
+  },
+  {
+    "path": "models46/sealed_neuromuscular.glb",
+    "bytes": 9546328,
+    "nodes": 56,
+    "triangles": 390964,
+    "scope": "Grouped representative centerline display tubes; not complete volumetric muscle tissue or FEM mesh"
+  }
+]

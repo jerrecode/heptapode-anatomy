@@ -1,0 +1,21 @@
+{
+  "junctions": 483,
+  "max_gap_before_mm": 2.7335873865675873,
+  "max_gap_after_mm": 0.0,
+  "centerline_before": 203,
+  "centerline_after": 203,
+  "cross_before": {
+    "tubes": 1029,
+    "samples": 46305,
+    "bad_samples": 1816,
+    "affected_tubes": 237
+  },
+  "cross_after": {
+    "tubes": 1029,
+    "samples": 46305,
+    "bad_samples": 1760,
+    "affected_tubes": 237
+  },
+  "peak_rss_mib": 35.29296875,
+  "agreement": 10000
+}

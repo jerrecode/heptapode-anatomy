@@ -1,0 +1,20 @@
+[
+  {
+    "closure": 0.0,
+    "centerline_samples": 638,
+    "mismatches": 0,
+    "details": {}
+  },
+  {
+    "closure": 0.5,
+    "centerline_samples": 638,
+    "mismatches": 0,
+    "details": {}
+  },
+  {
+    "closure": 1.0,
+    "centerline_samples": 638,
+    "mismatches": 0,
+    "details": {}
+  }
+]

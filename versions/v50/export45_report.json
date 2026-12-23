@@ -1,0 +1,20 @@
+[
+  {
+    "file": "models45/spread_vascular_cutaway.glb",
+    "bytes": 2915840,
+    "mesh_nodes": 79,
+    "triangles": 117552
+  },
+  {
+    "file": "models45/half_closed_vascular_cutaway.glb",
+    "bytes": 2916016,
+    "mesh_nodes": 79,
+    "triangles": 117552
+  },
+  {
+    "file": "models45/sealed_vascular_cutaway.glb",
+    "bytes": 2915448,
+    "mesh_nodes": 79,
+    "triangles": 117552
+  }
+]

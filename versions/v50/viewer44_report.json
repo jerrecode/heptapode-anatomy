@@ -1,0 +1,11 @@
+{
+  "mode_drawing_operations": {
+    "body": 14434,
+    "foot": 37269,
+    "digit": 5,
+    "hub": 40,
+    "flow": 75
+  },
+  "errors": 0,
+  "scope": "Node runtime with mocked DOM/Canvas; not a visual browser render. Chromium executable unavailable."
+}
