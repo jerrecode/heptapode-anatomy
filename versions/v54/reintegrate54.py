@@ -1,6 +1,12 @@
 """V54 shared historical limb geometry and dynamic state adapter. SI units."""
 import numpy as np,json
 from pathlib import Path
+import sys
+# Resolve the preserved baseline relative to this file, not the working directory.
+BASELINE = Path(__file__).resolve().parents[1] / "v50"
+if not (BASELINE / "joints.py").is_file():
+    raise ImportError(f"Missing V50 baseline: {BASELINE}")
+sys.path.insert(0, str(BASELINE))
 import joints,chain,coupled,morph,closure,taper
 from routing33 import center,frame
 ROOT=Path(__file__).parent
