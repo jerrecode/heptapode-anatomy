@@ -1,0 +1,5 @@
+numpy>=2.0
+Pillow>=9.0
+# Optional for older V6/V18 physics, routing and asset rebuilds:
+# scipy>=1.10
+# trimesh>=4
