@@ -1,0 +1,71 @@
+{
+  "stages": [
+    {
+      "stage": "approach",
+      "time_s": 2.99999999999998,
+      "mean_contact_N": 0,
+      "tracking_mae_N": null,
+      "max_contact_N": 0,
+      "mean_closure": 0.47119824892180917,
+      "min_closure": 0.3241011385077248,
+      "max_length_spread": 0.1472907842729837,
+      "sealed_feet": 0,
+      "total_flow_ml_s": 291.3436068405278,
+      "mean_O2": 0.6514058622065725,
+      "max_tendon_extension_mm": 2.624556262139556,
+      "min_muscle_length_m": 0.12140667789246759
+    },
+    {
+      "stage": "hold",
+      "time_s": 8.999999999999853,
+      "mean_contact_N": 269.265561650534,
+      "tracking_mae_N": 0.8568447410436949,
+      "max_contact_N": 449.0761418521874,
+      "mean_closure": 0.6208361164873091,
+      "min_closure": 0.3499880470226922,
+      "max_length_spread": 0.14996104630144658,
+      "sealed_feet": 0,
+      "total_flow_ml_s": 293.5086488867909,
+      "mean_O2": 0.6514803285461186,
+      "max_tendon_extension_mm": 5.456956730629888,
+      "min_muscle_length_m": 0.11967092665351965
+    },
+    {
+      "stage": "release",
+      "time_s": 11.999999999999789,
+      "mean_contact_N": 0,
+      "tracking_mae_N": null,
+      "max_contact_N": 0,
+      "mean_closure": 0.0005870283732149747,
+      "min_closure": 0,
+      "max_length_spread": 0.0014055214474696376,
+      "sealed_feet": 0,
+      "total_flow_ml_s": 279.05617968972115,
+      "mean_O2": 0.6529890411821294,
+      "max_tendon_extension_mm": 1.9188229701384099,
+      "min_muscle_length_m": 0.15325053677002456
+    },
+    {
+      "stage": "seal",
+      "time_s": 18.000000000000014,
+      "mean_contact_N": 0,
+      "tracking_mae_N": null,
+      "max_contact_N": 0,
+      "mean_closure": 1,
+      "min_closure": 1,
+      "max_length_spread": 0,
+      "sealed_feet": 7,
+      "total_flow_ml_s": 323.0255330314524,
+      "mean_O2": 0.6540753091009568,
+      "max_tendon_extension_mm": 4.874999999999987,
+      "min_muscle_length_m": 0.15465110583849706
+    }
+  ],
+  "max_KCL_m3_s": 8.945345549363215e-17,
+  "oxygen_ledger_residual_mol": 1.3877787807814457e-17,
+  "active_mechanical_work_J": 8012.903165982066,
+  "damping_dissipation_J": 6546.588513212003,
+  "peak_RSS_MiB": 29.55078125,
+  "elapsed_s": 17.37096684100004,
+  "scope": "Partitioned model; 0.5 s sample-and-hold vascular updates; no inertial organ-body coupling"
+}
