@@ -1,0 +1,2447 @@
+{
+  "before": {
+    "tubes": 1231,
+    "samples": 55395,
+    "bad_samples": 1658,
+    "affected_tubes": 222,
+    "by_fluid": {
+      "gas": {
+        "tubes": 232,
+        "samples": 10440,
+        "bad_samples": 160,
+        "affected_tubes": 15
+      },
+      "blood": {
+        "tubes": 518,
+        "samples": 23310,
+        "bad_samples": 1038,
+        "affected_tubes": 181
+      },
+      "hydraulic fluid": {
+        "tubes": 259,
+        "samples": 11655,
+        "bad_samples": 315,
+        "affected_tubes": 17
+      },
+      "urine": {
+        "tubes": 7,
+        "samples": 315,
+        "bad_samples": 12,
+        "affected_tubes": 2
+      },
+      "digestive contents": {
+        "tubes": 6,
+        "samples": 270,
+        "bad_samples": 0,
+        "affected_tubes": 0
+      },
+      "ink": {
+        "tubes": 209,
+        "samples": 9405,
+        "bad_samples": 133,
+        "affected_tubes": 7
+      }
+    },
+    "affected": [
+      {
+        "name": "radial0.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 21,
+        "actual": {
+          "muscle": 6,
+          "blood": 15
+        }
+      },
+      {
+        "name": "radial0.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 1,
+        "actual": {
+          "muscle": 1
+        }
+      },
+      {
+        "name": "radial0.limb0.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb1.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb2.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb3.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb4.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb5.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb6.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb7.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb8.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb9.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb10.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb11.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb12.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb13.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb14.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb15.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb16.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial0.limb17.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial0.limb18.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial0.limb19.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial0.limb20.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial0.limb21.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial0.limb22.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial0.limb23.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 3,
+        "actual": {
+          "hydraulic fluid": 3
+        }
+      },
+      {
+        "name": "radial1.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 27,
+        "actual": {
+          "gas": 27
+        }
+      },
+      {
+        "name": "radial1.hydraulic4.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 27,
+        "actual": {
+          "gas": 27
+        }
+      },
+      {
+        "name": "radial1.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 18,
+        "actual": {
+          "muscle": 14,
+          "blood": 4
+        }
+      },
+      {
+        "name": "radial1.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial1.ureter.lumen",
+        "expected": "urine",
+        "bad_samples": 6,
+        "actual": {
+          "fat": 1,
+          "fascia": 5
+        }
+      },
+      {
+        "name": "radial1.limb0.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb1.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb2.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb3.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb4.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb5.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb6.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb7.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb8.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb9.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb10.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb11.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb12.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb13.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb14.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb15.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb16.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial1.limb17.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial1.limb18.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial1.limb19.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial1.limb20.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial1.limb21.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial1.limb22.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial1.limb23.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 3,
+        "actual": {
+          "hydraulic fluid": 3
+        }
+      },
+      {
+        "name": "radial2.hydraulic0.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 11,
+        "actual": {
+          "excretory": 4,
+          "urine": 7
+        }
+      },
+      {
+        "name": "radial2.vein1.lumen",
+        "expected": "blood",
+        "bad_samples": 12,
+        "actual": {
+          "reproductive": 3,
+          "excretory": 9
+        }
+      },
+      {
+        "name": "radial2.vein2.lumen",
+        "expected": "blood",
+        "bad_samples": 22,
+        "actual": {
+          "gland": 11,
+          "reproductive": 11
+        }
+      },
+      {
+        "name": "radial2.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 32,
+        "actual": {
+          "reproductive": 9,
+          "excretory": 22,
+          "urine": 1
+        }
+      },
+      {
+        "name": "radial2.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 36,
+        "actual": {
+          "gland": 18,
+          "reproductive": 18
+        }
+      },
+      {
+        "name": "radial2.artery4.lumen",
+        "expected": "blood",
+        "bad_samples": 35,
+        "actual": {
+          "muscle": 18,
+          "gas": 17
+        }
+      },
+      {
+        "name": "radial2.vein3.lumen",
+        "expected": "blood",
+        "bad_samples": 22,
+        "actual": {
+          "gland": 19,
+          "immune": 3
+        }
+      },
+      {
+        "name": "radial2.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 2,
+        "actual": {
+          "immune": 2
+        }
+      },
+      {
+        "name": "radial2.hydraulic3.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 36,
+        "actual": {
+          "gland": 27,
+          "immune": 9
+        }
+      },
+      {
+        "name": "radial2.hydraulic4.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "immune": 9
+        }
+      },
+      {
+        "name": "radial2.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 13,
+        "actual": {
+          "muscle": 11,
+          "blood": 2
+        }
+      },
+      {
+        "name": "radial2.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial2.limb0.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb1.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb2.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb3.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb4.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb5.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb6.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb7.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb8.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb9.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb10.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb11.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb12.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb13.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb14.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb15.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb16.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial2.limb17.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial2.limb18.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial2.limb19.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial2.limb20.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial2.limb21.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial2.limb22.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial2.limb23.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 3,
+        "actual": {
+          "hydraulic fluid": 3
+        }
+      },
+      {
+        "name": "radial3.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 3,
+        "actual": {
+          "reproductive": 3
+        }
+      },
+      {
+        "name": "radial3.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 18,
+        "actual": {
+          "gland": 15,
+          "reproductive": 3
+        }
+      },
+      {
+        "name": "radial3.artery4.lumen",
+        "expected": "blood",
+        "bad_samples": 10,
+        "actual": {
+          "muscle": 8,
+          "gas": 2
+        }
+      },
+      {
+        "name": "radial3.hydraulic3.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 3,
+        "actual": {
+          "gland": 3
+        }
+      },
+      {
+        "name": "radial3.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 29,
+        "actual": {
+          "muscle": 18,
+          "blood": 11
+        }
+      },
+      {
+        "name": "radial3.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial3.limb0.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb1.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb2.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb3.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb4.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb5.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb6.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb7.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb8.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb9.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb10.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb11.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb12.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb13.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb14.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb15.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb16.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial3.limb17.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial3.limb18.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial3.limb19.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial3.limb20.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial3.limb21.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial3.limb22.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial3.limb23.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 3,
+        "actual": {
+          "hydraulic fluid": 3
+        }
+      },
+      {
+        "name": "radial4.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 10,
+        "actual": {
+          "muscle": 6,
+          "gas": 4
+        }
+      },
+      {
+        "name": "radial4.hydraulic4.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 12,
+        "actual": {
+          "muscle": 12
+        }
+      },
+      {
+        "name": "radial4.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 29,
+        "actual": {
+          "muscle": 18,
+          "blood": 11
+        }
+      },
+      {
+        "name": "radial4.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial4.limb0.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb1.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb2.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb3.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb4.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb5.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb6.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb7.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb8.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb9.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb10.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb11.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb12.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb13.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb14.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb15.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb16.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial4.limb17.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial4.limb18.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial4.limb19.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial4.limb20.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial4.limb21.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial4.limb22.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial4.limb23.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 3,
+        "actual": {
+          "hydraulic fluid": 3
+        }
+      },
+      {
+        "name": "radial5.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 22,
+        "actual": {
+          "excretory": 22
+        }
+      },
+      {
+        "name": "radial5.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 11,
+        "actual": {
+          "gland": 2,
+          "reproductive": 9
+        }
+      },
+      {
+        "name": "radial5.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 34,
+        "actual": {
+          "muscle": 17,
+          "gas": 17
+        }
+      },
+      {
+        "name": "radial5.hydraulic3.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "gland": 9
+        }
+      },
+      {
+        "name": "radial5.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 13,
+        "actual": {
+          "muscle": 11,
+          "blood": 2
+        }
+      },
+      {
+        "name": "radial5.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial5.ureter.lumen",
+        "expected": "urine",
+        "bad_samples": 6,
+        "actual": {
+          "fat": 1,
+          "fascia": 5
+        }
+      },
+      {
+        "name": "radial5.limb0.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb1.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb2.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb3.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb4.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb5.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb6.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb7.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb8.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb9.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb10.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb11.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb12.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb13.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb14.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb15.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb16.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial5.limb17.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial5.limb18.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial5.limb19.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial5.limb20.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial5.limb21.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial5.limb22.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial5.limb23.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 3,
+        "actual": {
+          "hydraulic fluid": 3
+        }
+      },
+      {
+        "name": "radial6.hydraulic0.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "excretory": 3,
+          "urine": 6
+        }
+      },
+      {
+        "name": "radial6.vein1.lumen",
+        "expected": "blood",
+        "bad_samples": 8,
+        "actual": {
+          "reproductive": 6,
+          "excretory": 2
+        }
+      },
+      {
+        "name": "radial6.vein2.lumen",
+        "expected": "blood",
+        "bad_samples": 28,
+        "actual": {
+          "gland": 18,
+          "reproductive": 10
+        }
+      },
+      {
+        "name": "radial6.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 14,
+        "actual": {
+          "reproductive": 11,
+          "excretory": 3
+        }
+      },
+      {
+        "name": "radial6.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 45,
+        "actual": {
+          "gland": 27,
+          "reproductive": 18
+        }
+      },
+      {
+        "name": "radial6.artery4.lumen",
+        "expected": "blood",
+        "bad_samples": 27,
+        "actual": {
+          "gas": 27
+        }
+      },
+      {
+        "name": "radial6.vein3.lumen",
+        "expected": "blood",
+        "bad_samples": 17,
+        "actual": {
+          "gland": 17
+        }
+      },
+      {
+        "name": "radial6.hydraulic3.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 18,
+        "actual": {
+          "gland": 18
+        }
+      },
+      {
+        "name": "radial6.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 18,
+        "actual": {
+          "muscle": 14,
+          "blood": 4
+        }
+      },
+      {
+        "name": "radial6.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial6.limb0.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb1.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb2.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb3.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb4.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb5.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb6.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb7.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb8.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb9.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb10.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb11.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb12.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb13.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb14.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb15.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb16.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 5,
+        "actual": {
+          "hydraulic fluid": 5
+        }
+      },
+      {
+        "name": "radial6.limb17.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial6.limb18.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial6.limb19.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial6.limb20.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial6.limb21.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial6.limb22.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 4,
+        "actual": {
+          "hydraulic fluid": 4
+        }
+      },
+      {
+        "name": "radial6.limb23.artery.lumen",
+        "expected": "blood",
+        "bad_samples": 3,
+        "actual": {
+          "hydraulic fluid": 3
+        }
+      },
+      {
+        "name": "axial acoustic duct.lumen",
+        "expected": "gas",
+        "bad_samples": 6,
+        "actual": {
+          "tendon": 2,
+          "vocal membrane": 4
+        }
+      },
+      {
+        "name": "radial0.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial1.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial2.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial3.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial4.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial5.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial6.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      }
+    ]
+  },
+  "after": {
+    "tubes": 1231,
+    "samples": 55395,
+    "bad_samples": 874,
+    "affected_tubes": 54,
+    "by_fluid": {
+      "gas": {
+        "tubes": 232,
+        "samples": 10440,
+        "bad_samples": 160,
+        "affected_tubes": 15
+      },
+      "blood": {
+        "tubes": 518,
+        "samples": 23310,
+        "bad_samples": 254,
+        "affected_tubes": 13
+      },
+      "hydraulic fluid": {
+        "tubes": 259,
+        "samples": 11655,
+        "bad_samples": 315,
+        "affected_tubes": 17
+      },
+      "urine": {
+        "tubes": 7,
+        "samples": 315,
+        "bad_samples": 12,
+        "affected_tubes": 2
+      },
+      "digestive contents": {
+        "tubes": 6,
+        "samples": 270,
+        "bad_samples": 0,
+        "affected_tubes": 0
+      },
+      "ink": {
+        "tubes": 209,
+        "samples": 9405,
+        "bad_samples": 133,
+        "affected_tubes": 7
+      }
+    },
+    "affected": [
+      {
+        "name": "radial0.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 21,
+        "actual": {
+          "muscle": 6,
+          "blood": 15
+        }
+      },
+      {
+        "name": "radial0.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 1,
+        "actual": {
+          "muscle": 1
+        }
+      },
+      {
+        "name": "radial1.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 27,
+        "actual": {
+          "gas": 27
+        }
+      },
+      {
+        "name": "radial1.hydraulic4.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 27,
+        "actual": {
+          "gas": 27
+        }
+      },
+      {
+        "name": "radial1.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 18,
+        "actual": {
+          "muscle": 14,
+          "blood": 4
+        }
+      },
+      {
+        "name": "radial1.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial1.ureter.lumen",
+        "expected": "urine",
+        "bad_samples": 6,
+        "actual": {
+          "fat": 1,
+          "fascia": 5
+        }
+      },
+      {
+        "name": "radial2.hydraulic0.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 11,
+        "actual": {
+          "excretory": 4,
+          "urine": 7
+        }
+      },
+      {
+        "name": "radial2.vein1.lumen",
+        "expected": "blood",
+        "bad_samples": 12,
+        "actual": {
+          "reproductive": 3,
+          "excretory": 9
+        }
+      },
+      {
+        "name": "radial2.vein2.lumen",
+        "expected": "blood",
+        "bad_samples": 22,
+        "actual": {
+          "gland": 11,
+          "reproductive": 11
+        }
+      },
+      {
+        "name": "radial2.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 32,
+        "actual": {
+          "reproductive": 9,
+          "excretory": 22,
+          "urine": 1
+        }
+      },
+      {
+        "name": "radial2.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 36,
+        "actual": {
+          "gland": 18,
+          "reproductive": 18
+        }
+      },
+      {
+        "name": "radial2.artery4.lumen",
+        "expected": "blood",
+        "bad_samples": 35,
+        "actual": {
+          "muscle": 18,
+          "gas": 17
+        }
+      },
+      {
+        "name": "radial2.vein3.lumen",
+        "expected": "blood",
+        "bad_samples": 22,
+        "actual": {
+          "gland": 19,
+          "immune": 3
+        }
+      },
+      {
+        "name": "radial2.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 2,
+        "actual": {
+          "immune": 2
+        }
+      },
+      {
+        "name": "radial2.hydraulic3.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 36,
+        "actual": {
+          "gland": 27,
+          "immune": 9
+        }
+      },
+      {
+        "name": "radial2.hydraulic4.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "immune": 9
+        }
+      },
+      {
+        "name": "radial2.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 13,
+        "actual": {
+          "muscle": 11,
+          "blood": 2
+        }
+      },
+      {
+        "name": "radial2.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial3.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 3,
+        "actual": {
+          "reproductive": 3
+        }
+      },
+      {
+        "name": "radial3.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 18,
+        "actual": {
+          "gland": 15,
+          "reproductive": 3
+        }
+      },
+      {
+        "name": "radial3.artery4.lumen",
+        "expected": "blood",
+        "bad_samples": 10,
+        "actual": {
+          "muscle": 8,
+          "gas": 2
+        }
+      },
+      {
+        "name": "radial3.hydraulic3.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 3,
+        "actual": {
+          "gland": 3
+        }
+      },
+      {
+        "name": "radial3.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 29,
+        "actual": {
+          "muscle": 18,
+          "blood": 11
+        }
+      },
+      {
+        "name": "radial3.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial4.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 10,
+        "actual": {
+          "muscle": 6,
+          "gas": 4
+        }
+      },
+      {
+        "name": "radial4.hydraulic4.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 12,
+        "actual": {
+          "muscle": 12
+        }
+      },
+      {
+        "name": "radial4.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 29,
+        "actual": {
+          "muscle": 18,
+          "blood": 11
+        }
+      },
+      {
+        "name": "radial4.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial5.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 22,
+        "actual": {
+          "excretory": 22
+        }
+      },
+      {
+        "name": "radial5.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 11,
+        "actual": {
+          "gland": 2,
+          "reproductive": 9
+        }
+      },
+      {
+        "name": "radial5.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 34,
+        "actual": {
+          "muscle": 17,
+          "gas": 17
+        }
+      },
+      {
+        "name": "radial5.hydraulic3.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "gland": 9
+        }
+      },
+      {
+        "name": "radial5.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 13,
+        "actual": {
+          "muscle": 11,
+          "blood": 2
+        }
+      },
+      {
+        "name": "radial5.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "radial5.ureter.lumen",
+        "expected": "urine",
+        "bad_samples": 6,
+        "actual": {
+          "fat": 1,
+          "fascia": 5
+        }
+      },
+      {
+        "name": "radial6.hydraulic0.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "excretory": 3,
+          "urine": 6
+        }
+      },
+      {
+        "name": "radial6.vein1.lumen",
+        "expected": "blood",
+        "bad_samples": 8,
+        "actual": {
+          "reproductive": 6,
+          "excretory": 2
+        }
+      },
+      {
+        "name": "radial6.vein2.lumen",
+        "expected": "blood",
+        "bad_samples": 28,
+        "actual": {
+          "gland": 18,
+          "reproductive": 10
+        }
+      },
+      {
+        "name": "radial6.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 14,
+        "actual": {
+          "reproductive": 11,
+          "excretory": 3
+        }
+      },
+      {
+        "name": "radial6.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 45,
+        "actual": {
+          "gland": 27,
+          "reproductive": 18
+        }
+      },
+      {
+        "name": "radial6.artery4.lumen",
+        "expected": "blood",
+        "bad_samples": 27,
+        "actual": {
+          "gas": 27
+        }
+      },
+      {
+        "name": "radial6.vein3.lumen",
+        "expected": "blood",
+        "bad_samples": 17,
+        "actual": {
+          "gland": 17
+        }
+      },
+      {
+        "name": "radial6.hydraulic3.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 18,
+        "actual": {
+          "gland": 18
+        }
+      },
+      {
+        "name": "radial6.airway4.lumen",
+        "expected": "gas",
+        "bad_samples": 18,
+        "actual": {
+          "muscle": 14,
+          "blood": 4
+        }
+      },
+      {
+        "name": "radial6.airway5.lumen",
+        "expected": "gas",
+        "bad_samples": 2,
+        "actual": {
+          "muscle": 2
+        }
+      },
+      {
+        "name": "axial acoustic duct.lumen",
+        "expected": "gas",
+        "bad_samples": 6,
+        "actual": {
+          "tendon": 2,
+          "vocal membrane": 4
+        }
+      },
+      {
+        "name": "radial0.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial1.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial2.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial3.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial4.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial5.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      },
+      {
+        "name": "radial6.foot.ink outlet.lumen",
+        "expected": "ink",
+        "bad_samples": 19,
+        "actual": {
+          "outside": 9,
+          "dermis": 9,
+          "ink wall": 1
+        }
+      }
+    ]
+  },
+  "raw_wall": [
+    {
+      "limb": 0,
+      "samples": 12168,
+      "bad_samples": 0,
+      "conflicts": {}
+    },
+    {
+      "limb": 1,
+      "samples": 12168,
+      "bad_samples": 0,
+      "conflicts": {}
+    },
+    {
+      "limb": 2,
+      "samples": 12168,
+      "bad_samples": 0,
+      "conflicts": {}
+    },
+    {
+      "limb": 3,
+      "samples": 12168,
+      "bad_samples": 0,
+      "conflicts": {}
+    },
+    {
+      "limb": 4,
+      "samples": 12168,
+      "bad_samples": 0,
+      "conflicts": {}
+    },
+    {
+      "limb": 5,
+      "samples": 12168,
+      "bad_samples": 0,
+      "conflicts": {}
+    },
+    {
+      "limb": 6,
+      "samples": 12168,
+      "bad_samples": 0,
+      "conflicts": {}
+    }
+  ],
+  "layout": {
+    "artery": [
+      0.31,
+      0.53
+    ],
+    "vein": [
+      -0.31,
+      0.53
+    ],
+    "hydraulic": [
+      0.0,
+      0.61
+    ]
+  },
+  "maximum_join_gap_m": 0.0
+}

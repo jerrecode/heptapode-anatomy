@@ -1,0 +1,226 @@
+[
+  {
+    "module": "active_digits",
+    "status": "pass",
+    "code": 0,
+    "seconds": 1.074,
+    "peak_MiB": 24.621,
+    "tail": ""
+  },
+  {
+    "module": "actuate",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.421,
+    "peak_MiB": 21.496,
+    "tail": ""
+  },
+  {
+    "module": "base",
+    "status": "pass",
+    "code": 0,
+    "seconds": 1.979,
+    "peak_MiB": 27.562,
+    "tail": ""
+  },
+  {
+    "module": "bundle",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.217,
+    "peak_MiB": 20.375,
+    "tail": ""
+  },
+  {
+    "module": "chain",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.821,
+    "peak_MiB": 23.379,
+    "tail": ""
+  },
+  {
+    "module": "closure",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.368,
+    "peak_MiB": 26.875,
+    "tail": ""
+  },
+  {
+    "module": "contact",
+    "status": "pass",
+    "code": 0,
+    "seconds": 2.68,
+    "peak_MiB": 33.254,
+    "tail": ""
+  },
+  {
+    "module": "coupled",
+    "status": "pass",
+    "code": 0,
+    "seconds": 1.775,
+    "peak_MiB": 23.125,
+    "tail": ""
+  },
+  {
+    "module": "digits",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.466,
+    "peak_MiB": 56.398,
+    "tail": ""
+  },
+  {
+    "module": "engine",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.417,
+    "peak_MiB": 28.941,
+    "tail": ""
+  },
+  {
+    "module": "foot",
+    "status": "pass",
+    "code": 0,
+    "seconds": 2.852,
+    "peak_MiB": 34.371,
+    "tail": ""
+  },
+  {
+    "module": "gripper",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.235,
+    "peak_MiB": 20.25,
+    "tail": ""
+  },
+  {
+    "module": "hybrid",
+    "status": "pass",
+    "code": 0,
+    "seconds": 1.946,
+    "peak_MiB": 28.828,
+    "tail": ""
+  },
+  {
+    "module": "integrated",
+    "status": "pass",
+    "code": 0,
+    "seconds": 10.226,
+    "peak_MiB": 32.148,
+    "tail": ""
+  },
+  {
+    "module": "joints",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.619,
+    "peak_MiB": 63.457,
+    "tail": ""
+  },
+  {
+    "module": "limb_load",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.673,
+    "peak_MiB": 28.988,
+    "tail": ""
+  },
+  {
+    "module": "mechanics",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.67,
+    "peak_MiB": 28.32,
+    "tail": ""
+  },
+  {
+    "module": "morph",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.275,
+    "peak_MiB": 20.125,
+    "tail": ""
+  },
+  {
+    "module": "network",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.266,
+    "peak_MiB": 23.328,
+    "tail": ""
+  },
+  {
+    "module": "optimize_section",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.219,
+    "peak_MiB": 20.066,
+    "tail": ""
+  },
+  {
+    "module": "plantar",
+    "status": "pass",
+    "code": 0,
+    "seconds": 5.282,
+    "peak_MiB": 31.629,
+    "tail": ""
+  },
+  {
+    "module": "pressure",
+    "status": "pass",
+    "code": 0,
+    "seconds": 3.665,
+    "peak_MiB": 28.602,
+    "tail": ""
+  },
+  {
+    "module": "redesign",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.569,
+    "peak_MiB": 28.93,
+    "tail": ""
+  },
+  {
+    "module": "routing33",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.168,
+    "peak_MiB": 20.75,
+    "tail": ""
+  },
+  {
+    "module": "section_design",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.321,
+    "peak_MiB": 51.004,
+    "tail": ""
+  },
+  {
+    "module": "support",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.518,
+    "peak_MiB": 28.988,
+    "tail": ""
+  },
+  {
+    "module": "taper",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.165,
+    "peak_MiB": 20.496,
+    "tail": ""
+  },
+  {
+    "module": "tendon_opt",
+    "status": "pass",
+    "code": 0,
+    "seconds": 0.818,
+    "peak_MiB": 74.879,
+    "tail": ""
+  }
+]

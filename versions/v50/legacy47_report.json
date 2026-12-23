@@ -1,0 +1,549 @@
+{
+  "previous_54_flags": [
+    {
+      "name": "radial0.airway4.lumen",
+      "previous_bad_samples": 21,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial0.airway5.lumen",
+      "previous_bad_samples": 1,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial1.vein4.lumen",
+      "previous_bad_samples": 27,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial1.hydraulic4.lumen",
+      "previous_bad_samples": 27,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial1.airway4.lumen",
+      "previous_bad_samples": 18,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial1.airway5.lumen",
+      "previous_bad_samples": 2,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial1.ureter.lumen",
+      "previous_bad_samples": 6,
+      "current_bad_samples": 6,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.hydraulic0.lumen",
+      "previous_bad_samples": 11,
+      "current_bad_samples": 11,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.vein1.lumen",
+      "previous_bad_samples": 12,
+      "current_bad_samples": 12,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.vein2.lumen",
+      "previous_bad_samples": 22,
+      "current_bad_samples": 11,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.hydraulic1.lumen",
+      "previous_bad_samples": 32,
+      "current_bad_samples": 32,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.hydraulic2.lumen",
+      "previous_bad_samples": 36,
+      "current_bad_samples": 18,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.artery4.lumen",
+      "previous_bad_samples": 35,
+      "current_bad_samples": 15,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.vein3.lumen",
+      "previous_bad_samples": 22,
+      "current_bad_samples": 3,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.vein4.lumen",
+      "previous_bad_samples": 2,
+      "current_bad_samples": 2,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.hydraulic3.lumen",
+      "previous_bad_samples": 36,
+      "current_bad_samples": 9,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.hydraulic4.lumen",
+      "previous_bad_samples": 9,
+      "current_bad_samples": 9,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial2.airway4.lumen",
+      "previous_bad_samples": 13,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial2.airway5.lumen",
+      "previous_bad_samples": 2,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial3.hydraulic1.lumen",
+      "previous_bad_samples": 3,
+      "current_bad_samples": 3,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial3.hydraulic2.lumen",
+      "previous_bad_samples": 18,
+      "current_bad_samples": 3,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial3.artery4.lumen",
+      "previous_bad_samples": 10,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial3.hydraulic3.lumen",
+      "previous_bad_samples": 3,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial3.airway4.lumen",
+      "previous_bad_samples": 29,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial3.airway5.lumen",
+      "previous_bad_samples": 2,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial4.vein4.lumen",
+      "previous_bad_samples": 10,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial4.hydraulic4.lumen",
+      "previous_bad_samples": 12,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial4.airway4.lumen",
+      "previous_bad_samples": 29,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial4.airway5.lumen",
+      "previous_bad_samples": 2,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial5.hydraulic1.lumen",
+      "previous_bad_samples": 22,
+      "current_bad_samples": 22,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial5.hydraulic2.lumen",
+      "previous_bad_samples": 11,
+      "current_bad_samples": 9,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial5.vein4.lumen",
+      "previous_bad_samples": 34,
+      "current_bad_samples": 14,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial5.hydraulic3.lumen",
+      "previous_bad_samples": 9,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial5.airway4.lumen",
+      "previous_bad_samples": 13,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial5.airway5.lumen",
+      "previous_bad_samples": 2,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial5.ureter.lumen",
+      "previous_bad_samples": 6,
+      "current_bad_samples": 6,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial6.hydraulic0.lumen",
+      "previous_bad_samples": 9,
+      "current_bad_samples": 9,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial6.vein1.lumen",
+      "previous_bad_samples": 8,
+      "current_bad_samples": 8,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial6.vein2.lumen",
+      "previous_bad_samples": 28,
+      "current_bad_samples": 10,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial6.hydraulic1.lumen",
+      "previous_bad_samples": 14,
+      "current_bad_samples": 14,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial6.hydraulic2.lumen",
+      "previous_bad_samples": 45,
+      "current_bad_samples": 18,
+      "status": "open: sampled conflict"
+    },
+    {
+      "name": "radial6.artery4.lumen",
+      "previous_bad_samples": 27,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial6.vein3.lumen",
+      "previous_bad_samples": 17,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial6.hydraulic3.lumen",
+      "previous_bad_samples": 18,
+      "current_bad_samples": 0,
+      "status": "clear in this sampled check"
+    },
+    {
+      "name": "radial6.airway4.lumen",
+      "previous_bad_samples": 18,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial6.airway5.lumen",
+      "previous_bad_samples": 2,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "axial acoustic duct.lumen",
+      "previous_bad_samples": 6,
+      "current_bad_samples": 0,
+      "status": "superseded by V47 respiratory/voice atlas"
+    },
+    {
+      "name": "radial0.foot.ink outlet.lumen",
+      "previous_bad_samples": 19,
+      "current_bad_samples": 0,
+      "status": "superseded by V45 plantar assembly"
+    },
+    {
+      "name": "radial1.foot.ink outlet.lumen",
+      "previous_bad_samples": 19,
+      "current_bad_samples": 0,
+      "status": "superseded by V45 plantar assembly"
+    },
+    {
+      "name": "radial2.foot.ink outlet.lumen",
+      "previous_bad_samples": 19,
+      "current_bad_samples": 0,
+      "status": "superseded by V45 plantar assembly"
+    },
+    {
+      "name": "radial3.foot.ink outlet.lumen",
+      "previous_bad_samples": 19,
+      "current_bad_samples": 0,
+      "status": "superseded by V45 plantar assembly"
+    },
+    {
+      "name": "radial4.foot.ink outlet.lumen",
+      "previous_bad_samples": 19,
+      "current_bad_samples": 0,
+      "status": "superseded by V45 plantar assembly"
+    },
+    {
+      "name": "radial5.foot.ink outlet.lumen",
+      "previous_bad_samples": 19,
+      "current_bad_samples": 0,
+      "status": "superseded by V45 plantar assembly"
+    },
+    {
+      "name": "radial6.foot.ink outlet.lumen",
+      "previous_bad_samples": 19,
+      "current_bad_samples": 0,
+      "status": "superseded by V45 plantar assembly"
+    }
+  ],
+  "current": {
+    "tubes": 993,
+    "samples": 44685,
+    "bad_samples": 244,
+    "affected_tubes": 22,
+    "by_fluid": {
+      "blood": {
+        "tubes": 518,
+        "samples": 23310,
+        "bad_samples": 75,
+        "affected_tubes": 8
+      },
+      "hydraulic fluid": {
+        "tubes": 259,
+        "samples": 11655,
+        "bad_samples": 157,
+        "affected_tubes": 12
+      },
+      "urine": {
+        "tubes": 7,
+        "samples": 315,
+        "bad_samples": 12,
+        "affected_tubes": 2
+      },
+      "ink": {
+        "tubes": 209,
+        "samples": 9405,
+        "bad_samples": 0,
+        "affected_tubes": 0
+      }
+    },
+    "affected": [
+      {
+        "name": "radial1.ureter.lumen",
+        "expected": "urine",
+        "bad_samples": 6,
+        "actual": {
+          "fat": 1,
+          "fascia": 5
+        }
+      },
+      {
+        "name": "radial2.hydraulic0.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 11,
+        "actual": {
+          "excretory": 4,
+          "urine": 7
+        }
+      },
+      {
+        "name": "radial2.vein1.lumen",
+        "expected": "blood",
+        "bad_samples": 12,
+        "actual": {
+          "reproductive": 3,
+          "excretory": 9
+        }
+      },
+      {
+        "name": "radial2.vein2.lumen",
+        "expected": "blood",
+        "bad_samples": 11,
+        "actual": {
+          "reproductive": 11
+        }
+      },
+      {
+        "name": "radial2.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 32,
+        "actual": {
+          "reproductive": 9,
+          "excretory": 22,
+          "urine": 1
+        }
+      },
+      {
+        "name": "radial2.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 18,
+        "actual": {
+          "reproductive": 18
+        }
+      },
+      {
+        "name": "radial2.artery4.lumen",
+        "expected": "blood",
+        "bad_samples": 15,
+        "actual": {
+          "muscle": 15
+        }
+      },
+      {
+        "name": "radial2.vein3.lumen",
+        "expected": "blood",
+        "bad_samples": 3,
+        "actual": {
+          "immune": 3
+        }
+      },
+      {
+        "name": "radial2.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 2,
+        "actual": {
+          "immune": 2
+        }
+      },
+      {
+        "name": "radial2.hydraulic3.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "immune": 9
+        }
+      },
+      {
+        "name": "radial2.hydraulic4.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "immune": 9
+        }
+      },
+      {
+        "name": "radial3.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 3,
+        "actual": {
+          "reproductive": 3
+        }
+      },
+      {
+        "name": "radial3.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 3,
+        "actual": {
+          "reproductive": 3
+        }
+      },
+      {
+        "name": "radial5.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 22,
+        "actual": {
+          "excretory": 22
+        }
+      },
+      {
+        "name": "radial5.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "reproductive": 9
+        }
+      },
+      {
+        "name": "radial5.vein4.lumen",
+        "expected": "blood",
+        "bad_samples": 14,
+        "actual": {
+          "muscle": 14
+        }
+      },
+      {
+        "name": "radial5.ureter.lumen",
+        "expected": "urine",
+        "bad_samples": 6,
+        "actual": {
+          "fat": 1,
+          "fascia": 5
+        }
+      },
+      {
+        "name": "radial6.hydraulic0.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 9,
+        "actual": {
+          "excretory": 3,
+          "urine": 6
+        }
+      },
+      {
+        "name": "radial6.vein1.lumen",
+        "expected": "blood",
+        "bad_samples": 8,
+        "actual": {
+          "reproductive": 6,
+          "excretory": 2
+        }
+      },
+      {
+        "name": "radial6.vein2.lumen",
+        "expected": "blood",
+        "bad_samples": 10,
+        "actual": {
+          "reproductive": 10
+        }
+      },
+      {
+        "name": "radial6.hydraulic1.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 14,
+        "actual": {
+          "reproductive": 11,
+          "excretory": 3
+        }
+      },
+      {
+        "name": "radial6.hydraulic2.lumen",
+        "expected": "hydraulic fluid",
+        "bad_samples": 18,
+        "actual": {
+          "reproductive": 18
+        }
+      }
+    ]
+  },
+  "newly_flagged": [],
+  "scope": "retained V44 conduit cross-section test on composed V47 query; replaced structures tested separately; material priority may mask overlaps"
+}

@@ -1,0 +1,90 @@
+{
+  "stages": [
+    {
+      "stage": "rest",
+      "time_s": 4.0,
+      "total_flow_ml_s": 297.7395764976995,
+      "mean_O2": 0.589391428334747,
+      "min_O2": 0.569874698089006,
+      "unmet_mol": 0.0,
+      "conservation_mol": 5.273559366969494e-16,
+      "KCL_m3_s": 3.260060407392351e-17
+    },
+    {
+      "stage": "grip",
+      "time_s": 9.0,
+      "total_flow_ml_s": 478.5735392031724,
+      "mean_O2": 0.4165030432636627,
+      "min_O2": 0.3740759069621907,
+      "unmet_mol": 0.0,
+      "conservation_mol": 4.718447854656915e-16,
+      "KCL_m3_s": 3.6022617180830885e-17
+    },
+    {
+      "stage": "sealed",
+      "time_s": 14.0,
+      "total_flow_ml_s": 481.80597724163863,
+      "mean_O2": 0.2122452872471731,
+      "min_O2": 0.14735283842529084,
+      "unmet_mol": 0.0,
+      "conservation_mol": 1.339206523454095e-15,
+      "KCL_m3_s": 5.07000040908534e-17
+    },
+    {
+      "stage": "recovery",
+      "time_s": 22.0,
+      "total_flow_ml_s": 277.14219377179177,
+      "mean_O2": 0.14397762311490148,
+      "min_O2": 0.052746480036967025,
+      "unmet_mol": 0.0,
+      "conservation_mol": 1.1934897514720433e-15,
+      "KCL_m3_s": 6.848091971961567e-17
+    }
+  ],
+  "candidate_demand_scale": 0.17702883167499361,
+  "candidate_stages": [
+    {
+      "stage": "rest",
+      "time_s": 4.0,
+      "total_flow_ml_s": 297.7395764976995,
+      "mean_O2": 0.6516091915995267,
+      "min_O2": 0.6499999999084226,
+      "unmet_mol": 0.0,
+      "conservation_mol": 0.0,
+      "KCL_m3_s": 3.260060407392351e-17
+    },
+    {
+      "stage": "grip",
+      "time_s": 9.0,
+      "total_flow_ml_s": 478.5735392031724,
+      "mean_O2": 0.6441476641725729,
+      "min_O2": 0.6395424025929622,
+      "unmet_mol": 0.0,
+      "conservation_mol": 7.494005416219807e-16,
+      "KCL_m3_s": 3.6022617180830885e-17
+    },
+    {
+      "stage": "sealed",
+      "time_s": 14.0,
+      "total_flow_ml_s": 481.80597724163863,
+      "mean_O2": 0.6292144376306299,
+      "min_O2": 0.620705015200399,
+      "unmet_mol": 0.0,
+      "conservation_mol": 4.85722573273506e-16,
+      "KCL_m3_s": 5.07000040908534e-17
+    },
+    {
+      "stage": "recovery",
+      "time_s": 22.0,
+      "total_flow_ml_s": 277.14219377179177,
+      "mean_O2": 0.6352396675637115,
+      "min_O2": 0.6247225790428671,
+      "unmet_mol": 0.0,
+      "conservation_mol": -1.734723475976807e-15,
+      "KCL_m3_s": 6.848091971961567e-17
+    }
+  ],
+  "timestep_halving": 5.171832554244656e-09,
+  "peak_RSS_MiB": 23.70703125,
+  "elapsed_s": 2.6143635099999756
+}

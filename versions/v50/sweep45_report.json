@@ -1,0 +1,84 @@
+{
+  "training_poses": 26,
+  "heldout_mixed_poses": 12,
+  "baseline": {
+    "samples": 199056,
+    "rigid": 54494,
+    "ink": 0,
+    "outside_legacy_hub": 0,
+    "cross_network": 0
+  },
+  "optimization": [
+    {
+      "width_m": 0.032,
+      "samples": 199056,
+      "rigid": 86,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "width_m": 0.036,
+      "samples": 199056,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    }
+  ],
+  "minimum_tested_width_m": 0.036,
+  "installed_width_m": 0.038,
+  "installed_training": {
+    "samples": 199056,
+    "rigid": 0,
+    "ink": 0,
+    "outside_legacy_hub": 0,
+    "cross_network": 0
+  },
+  "validation": {
+    "samples": 91872,
+    "rigid": 0,
+    "ink": 0,
+    "outside_legacy_hub": 0,
+    "cross_network": 0
+  },
+  "fractions": {
+    "collar": 0.6128867968763159,
+    "dorsal_plate": 0.5453639640935133
+  },
+  "support_estimates": [
+    {
+      "remaining_area_fraction": 0.6128867968763159,
+      "axial_stiffness_N_m": 12052453.075993175,
+      "compression_m": 0.0005807946279370326,
+      "margin_m": 0.017419205372062967,
+      "nominal_bone_stress_Pa": 51641.07122198147,
+      "legacy_compression_m": 0.0005802523966892018
+    },
+    {
+      "remaining_area_fraction": 0.6128867968763159,
+      "axial_stiffness_N_m": 12052453.075993175,
+      "compression_m": 0.0011615892558740652,
+      "margin_m": 0.016838410744125933,
+      "nominal_bone_stress_Pa": 103282.14244396293,
+      "legacy_compression_m": 0.0011605047933784037
+    },
+    {
+      "remaining_area_fraction": 0.6128867968763159,
+      "axial_stiffness_N_m": 12052453.075993175,
+      "compression_m": 0.004065562395559229,
+      "margin_m": 0.01393443760444077,
+      "nominal_bone_stress_Pa": 361487.4985538703,
+      "legacy_compression_m": 0.004061766776824413
+    },
+    {
+      "remaining_area_fraction": 0.6128867968763159,
+      "axial_stiffness_N_m": 12052453.075993175,
+      "compression_m": 0.008131124791118457,
+      "margin_m": 0.009868875208881541,
+      "nominal_bone_stress_Pa": 722974.9971077406,
+      "legacy_compression_m": 0.008123533553648825
+    }
+  ],
+  "scope": "Baseline uses dorsal cuff with zero-width radial passages. Sampled outer-wall contacts on two fixed-coordinate candidate networks; exterior samples are reported, not assumed contained; same-network collisions not tested; no anatomical packing certification."
+}

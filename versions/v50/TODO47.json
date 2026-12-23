@@ -1,0 +1,815 @@
+{
+  "tasks": [
+    {
+      "id": "A01",
+      "priority": "P0",
+      "system": "Geometry",
+      "status": "open",
+      "acceptance": "Resolve all 22 retained conduit flags; repeat 45-point tube cross-section audit with 0 mismatches apart from deliberate verified interfaces."
+    },
+    {
+      "id": "A02",
+      "priority": "P0",
+      "system": "Geometry",
+      "status": "open",
+      "acceptance": "Certify continuous raw surface packing at all organ junctions, not just sampled lumen centerlines; bounded collision or exact SDF checks."
+    },
+    {
+      "id": "A03",
+      "priority": "P0",
+      "system": "Geometry",
+      "status": "open",
+      "acceptance": "Replace overlapping primitive display surfaces by verified volumetric tissue interfaces; manifold watertight cavity boundaries and material volumes agree."
+    },
+    {
+      "id": "A04",
+      "priority": "P1",
+      "system": "Symmetry",
+      "status": "open",
+      "acceptance": "Compare elliptical mantle vs truly seven-radial profile; choose lifestyle-appropriate shape, reroute and retest every organ."
+    },
+    {
+      "id": "A05",
+      "priority": "P1",
+      "system": "Geometry",
+      "status": "open",
+      "acceptance": "Measure material volume, mass, center of mass and inertia for each region without double-counting overlaps."
+    },
+    {
+      "id": "A06",
+      "priority": "P1",
+      "system": "Geometry",
+      "status": "open",
+      "acceptance": "Build stable organ-local coordinates and attachment maps, verify continuity as trunk and limbs deform."
+    },
+    {
+      "id": "A07",
+      "priority": "P1",
+      "system": "Geometry",
+      "status": "open",
+      "acceptance": "Explicitly distinguish support tissue, loose coelomic spaces, organ suspensory mesenteries and pressure barriers."
+    },
+    {
+      "id": "M01",
+      "priority": "P0",
+      "system": "Locomotion",
+      "status": "open",
+      "acceptance": "Replace fixed roots with complete seven-limb rigid/soft multibody dynamics; validate gravity, force and moment equilibrium."
+    },
+    {
+      "id": "M02",
+      "priority": "P0",
+      "system": "Contact",
+      "status": "open",
+      "acceptance": "Solve 3D terrain contact for 49 digits with friction, rolling, adhesion and unilateral nonpenetration."
+    },
+    {
+      "id": "M03",
+      "priority": "P0",
+      "system": "Closure",
+      "status": "open",
+      "acceptance": "Replace idealized seal projection with pressure/contact-based apposition; measure actual gaps and energy cost."
+    },
+    {
+      "id": "M04",
+      "priority": "P1",
+      "system": "Gait",
+      "status": "open",
+      "acceptance": "Independently controlled steps, stance scheduling, center-of-mass stability, turning, load redistribution and fall recovery."
+    },
+    {
+      "id": "M05",
+      "priority": "P1",
+      "system": "Muscle",
+      "status": "open",
+      "acceptance": "Hill-like force\u2013length and force\u2013velocity response, shortening-dependent work, fatigue and relaxation."
+    },
+    {
+      "id": "M06",
+      "priority": "P1",
+      "system": "Muscle",
+      "status": "open",
+      "acceptance": "Map 294 effective channels onto anatomical motor bundles and realistic proximal limb actuators."
+    },
+    {
+      "id": "M07",
+      "priority": "P1",
+      "system": "Tendon",
+      "status": "open",
+      "acceptance": "Viscoelastic, nonlinear tendon strain/recoil, anchoring and sliding sheaths; bound stress and hysteresis."
+    },
+    {
+      "id": "M08",
+      "priority": "P1",
+      "system": "Bone",
+      "status": "open",
+      "acceptance": "Cartilage joints, ligaments, bone microstructure, load concentration, failure margins with validated continuum approximation."
+    },
+    {
+      "id": "M09",
+      "priority": "P1",
+      "system": "Hydrostat",
+      "status": "open",
+      "acceptance": "Distinguish muscle hydrostat volume constraints from gas or incompressible hydraulic cavities; solve controlled pressure, tissue stress and energy."
+    },
+    {
+      "id": "M10",
+      "priority": "P1",
+      "system": "Skin",
+      "status": "open",
+      "acceptance": "Layered anisotropic skin, dynamic mucus, fold wrinkling, ventable dermal pockets, shear and dehydration."
+    },
+    {
+      "id": "M11",
+      "priority": "P1",
+      "system": "Foot",
+      "status": "open",
+      "acceptance": "Cushion/collar stress, fatigue, dynamic reservoir isolation and vascular vessel compression under real terrain load."
+    },
+    {
+      "id": "M12",
+      "priority": "P1",
+      "system": "Interlimb",
+      "status": "open",
+      "acceptance": "Swept inter-foot/inter-digit collision, independent lift and rotation; verify no overlap in gait."
+    },
+    {
+      "id": "I01",
+      "priority": "P0",
+      "system": "Ink",
+      "status": "open",
+      "acceptance": "Check newly repaired distal feed continuously against protected structures and vessel walls across actual poses."
+    },
+    {
+      "id": "I02",
+      "priority": "P1",
+      "system": "Ink",
+      "status": "open",
+      "acceptance": "Drive central pigment synthesis with precursor pool, blending, mucus/rheology, energy and replenishment ledger."
+    },
+    {
+      "id": "I03",
+      "priority": "P1",
+      "system": "Ink",
+      "status": "open",
+      "acceptance": "Dynamic one-way valve mechanics, local muscular reservoir pressure, nozzle shape and wet deposition/jet control."
+    },
+    {
+      "id": "I04",
+      "priority": "P1",
+      "system": "Ink",
+      "status": "open",
+      "acceptance": "Under load, quantify reservoir pressure leakage sensitivity and shutoff; no direct body weight on ink gland."
+    },
+    {
+      "id": "I05",
+      "priority": "P2",
+      "system": "Ink",
+      "status": "open",
+      "acceptance": "Model cleaning, clog recovery, seal maintenance and surface pattern formation."
+    },
+    {
+      "id": "C01",
+      "priority": "P0",
+      "system": "Blood",
+      "status": "open",
+      "acceptance": "Repair 8 flagged retained blood segments (individual list below); exact patency across junctions."
+    },
+    {
+      "id": "C02",
+      "priority": "P0",
+      "system": "Blood",
+      "status": "open",
+      "acceptance": "Global venous return and arterial distribution graph with connected systemic and pulmonary pumps; check closed-loop mass conservation."
+    },
+    {
+      "id": "C03",
+      "priority": "P1",
+      "system": "Blood",
+      "status": "open",
+      "acceptance": "Realistic compliance, pulsatile pumps, independently controlled valves and regurgitation."
+    },
+    {
+      "id": "C04",
+      "priority": "P1",
+      "system": "Blood",
+      "status": "open",
+      "acceptance": "Link pulmonary gas-exchange blood outflow to V45/V46 oxygen reserves, use conserved oxygen and carbon dioxide in both phases."
+    },
+    {
+      "id": "C05",
+      "priority": "P1",
+      "system": "Blood",
+      "status": "open",
+      "acceptance": "Resolve arterial/venous identities, local mesovascular branching and capillary exchange, avoid artery-vein short circuits."
+    },
+    {
+      "id": "C06",
+      "priority": "P1",
+      "system": "Blood",
+      "status": "open",
+      "acceptance": "Lymph/interstitial drainage, osmotic fluid exchange, edema and tissue perfusion."
+    },
+    {
+      "id": "C07",
+      "priority": "P1",
+      "system": "Blood",
+      "status": "open",
+      "acceptance": "Connect intestinal mesenteric collectors to transport and nutrient ledger; no blood/digesta leakage."
+    },
+    {
+      "id": "C08",
+      "priority": "P1",
+      "system": "Blood",
+      "status": "open",
+      "acceptance": "Circulatory redistribution with exercise and organ demand; quantify whole-body energy/O2 sufficiency."
+    },
+    {
+      "id": "H01",
+      "priority": "P0",
+      "system": "Hydraulic",
+      "status": "open",
+      "acceptance": "Repair 12 flagged retained hydraulic segments (individual list below)."
+    },
+    {
+      "id": "H02",
+      "priority": "P1",
+      "system": "Hydraulic",
+      "status": "open",
+      "acceptance": "Full closed hydraulic loops, reservoirs, valves, muscle-driven pumps, actuator force, pressure/volume conservation."
+    },
+    {
+      "id": "H03",
+      "priority": "P1",
+      "system": "Hydraulic",
+      "status": "open",
+      "acceptance": "Compression-driven vessel/duct collapse, separation from ink and blood, rupture and fatigue sensitivity."
+    },
+    {
+      "id": "D01",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "Move from illustrative lumen to realistic oral opening, lips, grinding hard structures, food sorting and swallowing with anti-reflux."
+    },
+    {
+      "id": "D02",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "Validate continuous esophagus-crop-stomach-pylorus-caecum-intestine-rectum topology with true open interfaces and deforming walls."
+    },
+    {
+      "id": "D03",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "Compartment and material-consistent organ mass/volume; eliminate duplicate chamber/duct overlap from capacity estimates."
+    },
+    {
+      "id": "D04",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "True anisotropic longitudinal/circular muscle peristalsis with bolus contact, compliance, mixing and sphincter dynamics."
+    },
+    {
+      "id": "D05",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "Diet-dependent intestinal length, surface folding, villous/ciliated epithelia, mucus and nutrient absorption kinetics."
+    },
+    {
+      "id": "D06",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "Digestive gland microarchitecture, enzyme precursor/recycling, secretory ducts and chemical pH buffering."
+    },
+    {
+      "id": "D07",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "Add protein, lipid, carbohydrate and electrolyte mass ledgers; endocrine controls and waste separation."
+    },
+    {
+      "id": "D08",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "Intestinal capillary/lymphatic network with verified junctions and transported nutrient delivery."
+    },
+    {
+      "id": "D09",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "Distinct anus opening, closure, protective lining and waste transport; verify skin portal segmentation."
+    },
+    {
+      "id": "D10",
+      "priority": "P1",
+      "system": "Digestive",
+      "status": "open",
+      "acceptance": "Couple digestion, respiration and locomotion through a metabolic energy/oxygen budget; no invented metabolic calibration."
+    },
+    {
+      "id": "R01",
+      "priority": "P0",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Validate complete raw blood/gas interface with continuous clearance and realistic wall barrier; current mesoscopic channel count is not actual capillary count."
+    },
+    {
+      "id": "R02",
+      "priority": "P1",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Derive true gas volumes by union of parallel channels/manifolds (current sum corrected by heuristic factor)."
+    },
+    {
+      "id": "R03",
+      "priority": "P1",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Explicit pressure-driven deformable bellows with muscle fibers, diaphragms, elastic return and stress/volume constraints."
+    },
+    {
+      "id": "R04",
+      "priority": "P1",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Physical inlet/exhaust valve leaflets, finite leakage and inertance; determine flow direction mechanically."
+    },
+    {
+      "id": "R05",
+      "priority": "P1",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Detailed airway mucus, cilia, mucous membranes, filtering, moisture balance, protective lids and closure reflex."
+    },
+    {
+      "id": "R06",
+      "priority": "P1",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Source actual gas exchange membrane dimensions, gas composition hypotheses, diffusion and partial-pressure transfer."
+    },
+    {
+      "id": "R07",
+      "priority": "P1",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Match pulmonary pump geometry to realistic pressure head and conductance; verify actual blood pressure circuit."
+    },
+    {
+      "id": "R08",
+      "priority": "P1",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Replace atmospheric boundary fixed constants by parameterized external atmosphere and temperature."
+    },
+    {
+      "id": "R09",
+      "priority": "P1",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Optimize bellows pressure peaks/stroke for stress and active energy; modeled 15 kPa gauge needs anatomical justification."
+    },
+    {
+      "id": "R10",
+      "priority": "P1",
+      "system": "Respiration",
+      "status": "open",
+      "acceptance": "Simulate apnea, exercise, obstruction, controlled vocal exhalation, and recovery; verify gas balance."
+    },
+    {
+      "id": "V01",
+      "priority": "P1",
+      "system": "Vocal",
+      "status": "open",
+      "acceptance": "Couple oscillator equations to gas pressure/flow and true variable aperture; refine independent oscillator pairs and phase coupling."
+    },
+    {
+      "id": "V02",
+      "priority": "P1",
+      "system": "Vocal",
+      "status": "open",
+      "acceptance": "Build nonlinear flexible tissue, paired membranes, tensioners, tendons, cartilage hinges, protective wet mucosa."
+    },
+    {
+      "id": "V03",
+      "priority": "P1",
+      "system": "Vocal",
+      "status": "open",
+      "acceptance": "Explicit hammer/reed impact and resonating membrane dynamics with compliant contact and impulsive energy."
+    },
+    {
+      "id": "V04",
+      "priority": "P1",
+      "system": "Vocal",
+      "status": "open",
+      "acceptance": "Thin-walled adjustable resonator chambers, variable neck apertures and realistic acoustic impedance."
+    },
+    {
+      "id": "V05",
+      "priority": "P1",
+      "system": "Vocal",
+      "status": "open",
+      "acceptance": "Bidirectional acoustic feedback on respiratory/pump pressure and oscillator opening."
+    },
+    {
+      "id": "V06",
+      "priority": "P1",
+      "system": "Vocal",
+      "status": "open",
+      "acceptance": "Model branched acoustic duct with wave propagation, losses, radiation, directionality and exterior outlet."
+    },
+    {
+      "id": "V07",
+      "priority": "P1",
+      "system": "Vocal",
+      "status": "open",
+      "acceptance": "Validate spectral convergence and distinguish sound synthesis from acoustic propagation/SPL; improve step-size sensitivity."
+    },
+    {
+      "id": "V08",
+      "priority": "P2",
+      "system": "Vocal",
+      "status": "open",
+      "acceptance": "Expand original repertoire (bursts, drones, biphonation, subharmonic transitions, rhythmic impacts) using physiological controls."
+    },
+    {
+      "id": "N01",
+      "priority": "P1",
+      "system": "Neural",
+      "status": "open",
+      "acceptance": "Route central-to-limb and hub nerve bundles continuously, protect from high strain and duct collision."
+    },
+    {
+      "id": "N02",
+      "priority": "P1",
+      "system": "Neural",
+      "status": "open",
+      "acceptance": "Peripheral neural reflexes, conduction delays, motor recruitment, ganglion organization; go beyond logical graph."
+    },
+    {
+      "id": "N03",
+      "priority": "P1",
+      "system": "Neural",
+      "status": "open",
+      "acceptance": "Central brain region differentiation, sensory fusion, proprioception and motor planning."
+    },
+    {
+      "id": "N04",
+      "priority": "P1",
+      "system": "Neural",
+      "status": "open",
+      "acceptance": "Digestive, respiratory, vocal, ink and cardiovascular autonomic regulation with feedback."
+    },
+    {
+      "id": "S01",
+      "priority": "P1",
+      "system": "Sensory",
+      "status": "open",
+      "acceptance": "Optical chamber/lens/retina arrangement, aperture/lid, fields of view and phototransduction."
+    },
+    {
+      "id": "S02",
+      "priority": "P1",
+      "system": "Sensory",
+      "status": "open",
+      "acceptance": "Acoustic receptor ears, impedance matching, hammer/ossicle and fluid sensory structure; frequency sensitivity."
+    },
+    {
+      "id": "S03",
+      "priority": "P1",
+      "system": "Sensory",
+      "status": "open",
+      "acceptance": "Olfactory, taste and pheromone chambers with mucus lining, airflow/fluid sampling and receptor maps."
+    },
+    {
+      "id": "S04",
+      "priority": "P1",
+      "system": "Sensory",
+      "status": "open",
+      "acceptance": "Infrared receptor thermal isolation, pupil/optics, spatial response and thermal noise."
+    },
+    {
+      "id": "S05",
+      "priority": "P1",
+      "system": "Sensory",
+      "status": "open",
+      "acceptance": "Distributed plantar touch, stretch and pressure receptors, tissue thresholds and local signal processing."
+    },
+    {
+      "id": "S06",
+      "priority": "P2",
+      "system": "Sensory",
+      "status": "open",
+      "acceptance": "Vestibular gravity/acceleration sensing, body orientation and balance."
+    },
+    {
+      "id": "E01",
+      "priority": "P0",
+      "system": "Excretory",
+      "status": "open",
+      "acceptance": "Repair 2 flagged ureter segments; continuous connection and separate urine outlets."
+    },
+    {
+      "id": "E02",
+      "priority": "P1",
+      "system": "Excretory",
+      "status": "open",
+      "acceptance": "Filtration organs, reabsorption and electrolyte/osmolarity budget, reservoirs and sphincters."
+    },
+    {
+      "id": "E03",
+      "priority": "P1",
+      "system": "Excretory",
+      "status": "open",
+      "acceptance": "Separate fecal, urinary, ink, respiratory and reproductive routes at exterior."
+    },
+    {
+      "id": "P01",
+      "priority": "P1",
+      "system": "Reproductive",
+      "status": "open",
+      "acceptance": "Define original life history, gonadal maturation, gamete pathways and reproductive opening(s)."
+    },
+    {
+      "id": "P02",
+      "priority": "P2",
+      "system": "Reproductive",
+      "status": "open",
+      "acceptance": "Model reproductive endocrine control and organ growth with distinct developmental states."
+    },
+    {
+      "id": "G01",
+      "priority": "P1",
+      "system": "Endocrine/immune",
+      "status": "open",
+      "acceptance": "Define chemical signaling glands, target receptors, stress regulation and systemic transport."
+    },
+    {
+      "id": "G02",
+      "priority": "P1",
+      "system": "Endocrine/immune",
+      "status": "open",
+      "acceptance": "Immune/lymphatic tissue, barrier repair, infection response and wound regeneration proxies."
+    },
+    {
+      "id": "G03",
+      "priority": "P1",
+      "system": "Thermal",
+      "status": "open",
+      "acceptance": "Heat generation and transport, skin heat exchange, temperature-dependent physical properties."
+    },
+    {
+      "id": "X01",
+      "priority": "P0",
+      "system": "Integration",
+      "status": "open",
+      "acceptance": "Replace isolated organ demonstrations with staged checkpoint exchange governed by shared state schema; verify conserved quantities across subsystem boundaries."
+    },
+    {
+      "id": "X02",
+      "priority": "P1",
+      "system": "Integration",
+      "status": "open",
+      "acceptance": "Develop equivalent organ mechanical surrogate tissues with matched mass, stiffness, damping and volume constraints."
+    },
+    {
+      "id": "X03",
+      "priority": "P1",
+      "system": "Integration",
+      "status": "open",
+      "acceptance": "Temporal multirate coupling convergence, checkpoint/restart and reproducibility on low-memory devices."
+    },
+    {
+      "id": "X04",
+      "priority": "P1",
+      "system": "Integration",
+      "status": "open",
+      "acceptance": "Independent numerical oracles, randomized boundary cases and test matrix for all anatomical subsystems."
+    },
+    {
+      "id": "X05",
+      "priority": "P1",
+      "system": "Resources",
+      "status": "open",
+      "acceptance": "Actual Termux Android peak RSS, disk, run-time and GPU benchmarks at 512 MiB/128 MiB constraints."
+    },
+    {
+      "id": "X06",
+      "priority": "P2",
+      "system": "Visualization",
+      "status": "open",
+      "acceptance": "Interactive full-body deformation and organ-layer picking on Android; current atlas is a static/projection replay, GLB static spread."
+    },
+    {
+      "id": "X07",
+      "priority": "P2",
+      "system": "Visualization",
+      "status": "open",
+      "acceptance": "LOD for muscle fibers, vessels and tissues, lazy per-system GPU upload and streaming."
+    },
+    {
+      "id": "X08",
+      "priority": "P2",
+      "system": "Documentation",
+      "status": "open",
+      "acceptance": "Versioned parameter provenance, uncertainty ranges, anatomy reference schema, asset hashes and regeneration commands."
+    }
+  ],
+  "conduit_flags": [
+    {
+      "name": "radial1.ureter.lumen",
+      "expected": "urine",
+      "bad_samples": 6,
+      "actual": {
+        "fat": 1,
+        "fascia": 5
+      }
+    },
+    {
+      "name": "radial2.hydraulic0.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 11,
+      "actual": {
+        "excretory": 4,
+        "urine": 7
+      }
+    },
+    {
+      "name": "radial2.vein1.lumen",
+      "expected": "blood",
+      "bad_samples": 12,
+      "actual": {
+        "reproductive": 3,
+        "excretory": 9
+      }
+    },
+    {
+      "name": "radial2.vein2.lumen",
+      "expected": "blood",
+      "bad_samples": 11,
+      "actual": {
+        "reproductive": 11
+      }
+    },
+    {
+      "name": "radial2.hydraulic1.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 32,
+      "actual": {
+        "reproductive": 9,
+        "excretory": 22,
+        "urine": 1
+      }
+    },
+    {
+      "name": "radial2.hydraulic2.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 18,
+      "actual": {
+        "reproductive": 18
+      }
+    },
+    {
+      "name": "radial2.artery4.lumen",
+      "expected": "blood",
+      "bad_samples": 15,
+      "actual": {
+        "muscle": 15
+      }
+    },
+    {
+      "name": "radial2.vein3.lumen",
+      "expected": "blood",
+      "bad_samples": 3,
+      "actual": {
+        "immune": 3
+      }
+    },
+    {
+      "name": "radial2.vein4.lumen",
+      "expected": "blood",
+      "bad_samples": 2,
+      "actual": {
+        "immune": 2
+      }
+    },
+    {
+      "name": "radial2.hydraulic3.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 9,
+      "actual": {
+        "immune": 9
+      }
+    },
+    {
+      "name": "radial2.hydraulic4.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 9,
+      "actual": {
+        "immune": 9
+      }
+    },
+    {
+      "name": "radial3.hydraulic1.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 3,
+      "actual": {
+        "reproductive": 3
+      }
+    },
+    {
+      "name": "radial3.hydraulic2.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 3,
+      "actual": {
+        "reproductive": 3
+      }
+    },
+    {
+      "name": "radial5.hydraulic1.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 22,
+      "actual": {
+        "excretory": 22
+      }
+    },
+    {
+      "name": "radial5.hydraulic2.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 9,
+      "actual": {
+        "reproductive": 9
+      }
+    },
+    {
+      "name": "radial5.vein4.lumen",
+      "expected": "blood",
+      "bad_samples": 14,
+      "actual": {
+        "muscle": 14
+      }
+    },
+    {
+      "name": "radial5.ureter.lumen",
+      "expected": "urine",
+      "bad_samples": 6,
+      "actual": {
+        "fat": 1,
+        "fascia": 5
+      }
+    },
+    {
+      "name": "radial6.hydraulic0.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 9,
+      "actual": {
+        "excretory": 3,
+        "urine": 6
+      }
+    },
+    {
+      "name": "radial6.vein1.lumen",
+      "expected": "blood",
+      "bad_samples": 8,
+      "actual": {
+        "reproductive": 6,
+        "excretory": 2
+      }
+    },
+    {
+      "name": "radial6.vein2.lumen",
+      "expected": "blood",
+      "bad_samples": 10,
+      "actual": {
+        "reproductive": 10
+      }
+    },
+    {
+      "name": "radial6.hydraulic1.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 14,
+      "actual": {
+        "reproductive": 11,
+        "excretory": 3
+      }
+    },
+    {
+      "name": "radial6.hydraulic2.lumen",
+      "expected": "hydraulic fluid",
+      "bad_samples": 18,
+      "actual": {
+        "reproductive": 18
+      }
+    }
+  ],
+  "scope": "Known open requirements, not empirically complete"
+}

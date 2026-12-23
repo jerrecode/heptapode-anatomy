@@ -1,0 +1,191 @@
+[
+  {
+    "file": "heptapod_v5_combined.glb",
+    "bytes": 7635612,
+    "meshes": 1688,
+    "nodes": 1689,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_skeleton.glb",
+    "bytes": 578628,
+    "meshes": 415,
+    "nodes": 416,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_hydraulic.glb",
+    "bytes": 232216,
+    "meshes": 19,
+    "nodes": 20,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_neural.glb",
+    "bytes": 228220,
+    "meshes": 11,
+    "nodes": 12,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_exterior.glb",
+    "bytes": 849696,
+    "meshes": 57,
+    "nodes": 58,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_connective.glb",
+    "bytes": 2132644,
+    "meshes": 948,
+    "nodes": 949,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_fat.glb",
+    "bytes": 1172304,
+    "meshes": 57,
+    "nodes": 58,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_respiratory.glb",
+    "bytes": 44388,
+    "meshes": 21,
+    "nodes": 22,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_cutaway.glb",
+    "bytes": 5135896,
+    "meshes": 1566,
+    "nodes": 1567,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_vascular.glb",
+    "bytes": 395860,
+    "meshes": 20,
+    "nodes": 21,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_digestive.glb",
+    "bytes": 53596,
+    "meshes": 5,
+    "nodes": 6,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_fascia.glb",
+    "bytes": 662904,
+    "meshes": 8,
+    "nodes": 9,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_vocal.glb",
+    "bytes": 52120,
+    "meshes": 12,
+    "nodes": 13,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_muscles.glb",
+    "bytes": 1587560,
+    "meshes": 115,
+    "nodes": 116,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "heptapod_v5_skin.glb",
+    "bytes": 1172648,
+    "meshes": 57,
+    "nodes": 58,
+    "source": "heptapod_v5"
+  },
+  {
+    "file": "digestive_detail.glb",
+    "bytes": 250456,
+    "meshes": 7,
+    "nodes": 8,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "excretory.glb",
+    "bytes": 30956,
+    "meshes": 4,
+    "nodes": 5,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "sensory.glb",
+    "bytes": 128692,
+    "meshes": 16,
+    "nodes": 17,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "reproductive.glb",
+    "bytes": 30992,
+    "meshes": 4,
+    "nodes": 5,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "circulation.glb",
+    "bytes": 378240,
+    "meshes": 56,
+    "nodes": 57,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "airways.glb",
+    "bytes": 430772,
+    "meshes": 96,
+    "nodes": 97,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "phonation.glb",
+    "bytes": 252700,
+    "meshes": 38,
+    "nodes": 39,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "ink.glb",
+    "bytes": 113084,
+    "meshes": 35,
+    "nodes": 36,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "base_v5_combined.glb",
+    "bytes": 7635612,
+    "meshes": 1688,
+    "nodes": 1689,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "combined.glb",
+    "bytes": 9379904,
+    "meshes": 1974,
+    "nodes": 1975,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "exterior.glb",
+    "bytes": 849696,
+    "meshes": 57,
+    "nodes": 58,
+    "source": "heptapod_v6"
+  },
+  {
+    "file": "neural_detail.glb",
+    "bytes": 162856,
+    "meshes": 30,
+    "nodes": 31,
+    "source": "heptapod_v6"
+  }
+]

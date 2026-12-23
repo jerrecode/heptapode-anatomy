@@ -1,0 +1,263 @@
+{
+  "foot_stage_configurations": 28,
+  "samples": 214368,
+  "rigid": 0,
+  "ink": 0,
+  "outside_legacy_hub": 0,
+  "cross_network": 0,
+  "details": [
+    {
+      "stage": "approach",
+      "foot": 0,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "approach",
+      "foot": 1,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "approach",
+      "foot": 2,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "approach",
+      "foot": 3,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "approach",
+      "foot": 4,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "approach",
+      "foot": 5,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "approach",
+      "foot": 6,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "hold",
+      "foot": 0,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "hold",
+      "foot": 1,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "hold",
+      "foot": 2,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "hold",
+      "foot": 3,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "hold",
+      "foot": 4,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "hold",
+      "foot": 5,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "hold",
+      "foot": 6,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "release",
+      "foot": 0,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "release",
+      "foot": 1,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "release",
+      "foot": 2,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "release",
+      "foot": 3,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "release",
+      "foot": 4,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "release",
+      "foot": 5,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "release",
+      "foot": 6,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "seal",
+      "foot": 0,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "seal",
+      "foot": 1,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "seal",
+      "foot": 2,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "seal",
+      "foot": 3,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "seal",
+      "foot": 4,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "seal",
+      "foot": 5,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    },
+    {
+      "stage": "seal",
+      "foot": 6,
+      "samples": 7656,
+      "rigid": 0,
+      "ink": 0,
+      "outside_legacy_hub": 0,
+      "cross_network": 0
+    }
+  ],
+  "scope": "28 actual motor end-stage foot poses; sampled flat fixed-hub conditions, no dynamic tissue collision guarantee."
+}
