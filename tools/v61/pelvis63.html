@@ -1,0 +1,50 @@
+<dialog id="pelvis63" style="background:#10232b;color:#effafa;border:1px solid #47737e;border-radius:16px;width:min(88vw,480px);max-height:88vh;overflow:auto;margin:auto;padding:16px;font:14px system-ui">
+<form method="dialog"><button style="float:right">Close</button></form>
+<small style="letter-spacing:2px;color:#8ce4cf">V63 · LOCAL RECONSTRUCTION</small>
+<h2 style="margin:10px 0">Pelvic venous junction</h2>
+<div>Right gonadal vein and radial vein 3 enter the pelvic ring.</div>
+<canvas id="cut63" width="402" height="402" style="display:block;position:static;width:100%;height:auto;margin:12px 0;background:#09171e;touch-action:auto"></canvas>
+<div style="display:flex;justify-content:space-between"><span style="color:#ffb184">■ Wall</span><span style="color:#65cee2">■ Lumen</span><span>1 mm grid · 200 mm field</span></div>
+<p><label>Plane <select id="plane63"><option value="1">XZ</option><option value="0">YZ</option><option value="2">XY</option></select></label> <output id="mm63"></output></p>
+<input aria-label="Section offset in millimetres" id="slice63" type="range" min="-100" max="100" value="0" style="width:100%">
+<div id="marks63" style="display:flex;flex-wrap:wrap;gap:6px;margin:12px 0"></div>
+<small>Choose a vessel to section through its test point. The whole-body mesh still shows the original overlapping walls.</small>
+</dialog>
+<script>
+(()=>{
+const id=k=>document.getElementById(k+'63'), c=id('cut').getContext('2d'),
+plane=id('plane'),slider=id('slice'),ports=PORTS63, runs=atob('RLE63');
+let data;
+function paint(){
+ if(!data){
+   data=new Uint8Array(201**3);
+   let pos=0;
+   for(let i=0;i<runs.length;i+=3){
+     const n=runs.charCodeAt(i)+256*runs.charCodeAt(i+1);
+     data.fill(runs.charCodeAt(i+2),pos,pos+n);pos+=n;
+   }
+   if(pos!==data.length)throw Error('Invalid volume');
+ }
+ const axis=+plane.value,[u,v]=[0,1,2].filter(i=>i!==axis),p=[0,0,0];
+ p[axis]=100+Number(slider.value);
+ id('mm').textContent='XYZ'[axis]+' = '+slider.value+' mm';
+ c.fillStyle='#09171e';c.fillRect(0,0,402,402);
+ for(p[u]=0;p[u]<=200;p[u]++)for(p[v]=0;p[v]<=200;p[v]++){
+   let k=data[(p[0]*201+p[1])*201+p[2]];
+   if(k){c.fillStyle=k===1?'#ffb184':'#65cee2';c.fillRect(2*p[u],400-2*p[v],2,2)}
+ }
+ c.fillStyle='#fff';c.fillRect(16,380,40,2);c.font='12px system-ui';c.fillText('20 mm',16,375);
+ ports.forEach((q,i)=>{if(q[axis]===p[axis]){
+   const x=q[u]*2+1,y=401-2*q[v];c.fillStyle='#10232b';c.beginPath();c.arc(x,y,9,0,7);c.fill();
+   c.fillStyle='white';c.fillText(String(i+1),x-3,y+4)
+ }});
+}
+['Gonadal','Radial 3','Ring A','Ring B'].forEach((name,i)=>{
+ const b=document.createElement('button');b.textContent=(i+1)+' · '+name;
+ b.onclick=()=>{slider.value=ports[i][+plane.value]-100;paint()};id('marks').append(b)
+});
+plane.onchange=slider.oninput=paint;
+id('open').onclick=()=>{id('pelvis').showModal();paint()};
+id('pelvis').onclose=()=>{data=null};
+})();
+</script>

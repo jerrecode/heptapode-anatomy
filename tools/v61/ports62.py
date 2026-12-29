@@ -41,7 +41,8 @@ register('pelvis/confluence',a[-1:],b[-1:])
 d = c[1:]-c[:-1]
 t = np.clip(((a[-1]-c[:-1])*d).sum(1)/np.maximum((d*d).sum(1),1e-18),0,1)
 near = c[:-1]+t[:,None]*d
-print(json.dumps(dict(limb_template_contacts=len(records)-1,
-    max_gap_mm=max(r['gap_mm'] for r in records.values()),
-    pelvic_ring_axis_distance_mm=float(np.linalg.norm(near-a[-1],axis=1).min()*1000),
-    contacts=records),indent=2))
+if __name__ == "__main__":
+    print(json.dumps(dict(limb_template_contacts=len(records)-1,
+        max_gap_mm=max(r['gap_mm'] for r in records.values()),
+        pelvic_ring_axis_distance_mm=float(np.linalg.norm(near-a[-1],axis=1).min()*1000),
+        contacts=records),indent=2))

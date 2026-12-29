@@ -22,3 +22,20 @@ python -m unittest discover -s tests -p test_route62.py
 - Local integrated baseline subset. verify60.py passed inventory and restart checks with 0.77% work refinement change. Geometry has its own gate. Initial discovery ran 66 tests with 3 skips and 4 import errors under relative PYTHONPATH. Rerunning the affected test_regression.py suite with absolute PYTHONPATH passed all 19. Full rebuild and complete remote checkout regression remain unverified.
 
 Next implement a pelvic branch junction with explicit ports and a connected fluid domain, then audit trans-wall motion before replacing historical routes.
+
+## 62d and 63b local confluence experiment
+
+From repository root after installing the V61 prerequisites run
+
+```bash
+python tools/v61/make61.py
+python tools/v61/junction63.py
+python tools/v61/view63.py
+node tools/v61/check63.js
+```
+
+Open Genesis-V63-Pelvis.html and select Pelvic junction. The panel loads a 201 cubed uint8 volume on demand. outputs/v63/pelvis.npz uses XYZ order, origin and spacing in metres, tube tables in local mm with outer and inner radii. Labels 0, 1 and 2 mean exterior, aggregate wall and lumen.
+
+The union of swept lumens takes precedence over wall at the three named vessels only. The 1 mm and 2 mm grids connected four probes even after four mm of six-neighbor erosion. Blocking the plane at +60 mm disconnected them. Sampled lumen volumes were 1570.445 and 1576.888 mL. The coarse grid left 108 exterior voxels face-adjacent to lumen versus zero on the fine grid. Use the fine grid only. The erosion test is a discrete check, not an exact inscribed radius.
+
+Node tested 12 combinations plus reopening using mock DOM and canvas. GLES programs linked. Local Chromium launcher lacked its executable. Browser layout and Android memory remain untested. This is a separate local volume. It does not update the global GLB, establish clearance to other tissues, or prove valve function. The original overlap remains open pending stitched interfaces and whole-body re-audit.
