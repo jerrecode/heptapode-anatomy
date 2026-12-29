@@ -80,15 +80,18 @@ function visit(i){""")
 sub('only=new Set(q);hid.clear()',"""only=new Set(q);H.parts.forEach((p,j)=>{if(context61(t,p))only.add(j)});hid.clear()""")
 sub("const TOUR=[","const TOUR=[['Bellows',/^(Intake|Exhaust) sac 1$|^Lung 1$/,1.15],")
 # Identical coordinate map for triangle surfaces and encoded branch nodes.
+from pump64 import motion
+period, samples = motion()
+sub("function setup(now){", "const cardiac64="+json.dumps(samples.round(6).tolist())+";function phase64(program,t){const z=t/"+str(period)+"%1*cardiac64.length,i=Math.floor(z),a=cardiac64[i],b=cardiac64[(i+1)%cardiac64.length];gl.uniform2f(gl.getUniformLocation(program,'beat64'),a[0]+(b[0]-a[0])*(z-i),a[1]+(b[1]-a[1])*(z-i))}function setup(now){")
 warp="""uniform vec3 cycle61;
+uniform vec2 beat64;
 vec3 warp61(vec3 x){
  if(x.z<4.4||x.z>9.6)return x;
  vec3 y=x;
  if(cycle61.x>0. && abs(x.z-7.15)<.84){
  vec3 d=x-vec3(.035,.015,7.15);
- float u=cycle61.z*2.09648;
- float atrial=pow(.5+.5*cos(u),4.);
- float vent=pow(.5+.5*cos(u-1.62),3.);
+ float atrial=beat64.x;
+ float vent=beat64.y;
  float wave=mix(vent,atrial,smoothstep(-.08,.12,d.y));
  y-=vec3(.075,.055,.048)*d*wave*(1.-smoothstep(.24,.76,length(d)));
  }
@@ -109,7 +112,7 @@ sub('live?(m?.022:h?.02:0):0','0')
 sub('if(live||swing)dirty=true','if(live||swing||pulse61)dirty=true')
 sub('function setup(now){','let sec61=0;function setup(now){sec61=(now||0)*.001;')
 for a in ['pr','pt']:
- sub('gl.uniformMatrix4fv('+('u' if a=='pr' else 'w')+'.VP',f"gl.uniform3f(gl.getUniformLocation({a},'cycle61'),+pulse61,+live,sec61);gl.uniformMatrix4fv("+('u' if a=='pr' else 'w')+'.VP')
+ sub('gl.uniformMatrix4fv('+('u' if a=='pr' else 'w')+'.VP',f"phase64({a},sec61);gl.uniform3f(gl.getUniformLocation({a},'cycle61'),+pulse61,+live,sec61);gl.uniformMatrix4fv("+('u' if a=='pr' else 'w')+'.VP')
 sub('>Breathe</button>','>Bellows motion</button>')
 sub('Drag to turn. Pinch or scroll to zoom. Tap a part.','V61 · Heart beat and Bellows motion are illustrative. Use Slice for internal detail.')
 s=s.replace("Heptapod anatomy V59","Heptapod anatomy V61");s=re.sub(r'<link rel="stylesheet" href="https://fonts[^>]+>',"",s)

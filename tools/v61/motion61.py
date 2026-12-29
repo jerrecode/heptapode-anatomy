@@ -13,10 +13,13 @@ def smooth(a,b,x):
  t=np.clip((x-a)/(b-a),0,1);return t*t*(3-2*t)
 N=normal(q);area=np.linalg.norm(N,axis=1);good=area>1e-12
 lo=1;flips=0
+from pump64 import motion
+period,samples=motion()
 for mode in (1,2,3):
  for t in np.arange(0,21,.25):
-  d=q-[.035,.015,7.15];u=t*2.09648;w=smooth(-.08,.12,d[:,1])
-  wave=w*(.5+.5*np.cos(u))**4+(1-w)*(.5+.5*np.cos(u-1.62))**3
+  d=q-[.035,.015,7.15];u=t/period%1*len(samples);w=smooth(-.08,.12,d[:,1])
+  atr,vent=samples[int(u)]*(1-u%1)+samples[(int(u)+1)%len(samples)]*(u%1)
+  wave=w*atr+(1-w)*vent
   y=q-(mode&1)*d*[.075,.055,.048]*(wave*(1-smooth(.24,.76,np.linalg.norm(d,axis=1))))[:,None]
   up=q[:,2]>=7;d=q.copy();d[:,2]-=5.94+2*up
   w=(1-smooth(.54,.96,abs(d[:,2])))*(1-smooth(.68,1.29,np.linalg.norm(d[:,:2],axis=1)))
