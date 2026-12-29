@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "heptapode-anatomy"
-version = "0.54.1"
+version = "0.60.0"
 description = "Heptapod Genesis anatomical simulation"
 requires-python = ">=3.10"
 dependencies = ["numpy>=2.0", "Pillow>=9.0"]
@@ -14,3 +14,9 @@ where = ["src"]
 
 [project.scripts]
 heptapod = "heptapod.cli:main"
+
+[tool.setuptools.package-data]
+"heptapod.genesis55" = ["*.html"]
+"heptapod.genesis56" = ["*.html"]
+"heptapod.genesis59" = ["*.html", "*.json"]
+"heptapod.voice57" = ["*.html", "*.c", "*.wasm"]

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Heptapod voice organ</title>
+<meta name="claude:search" content="Interactive sound page for a simulated heptapod vocal organ. Tap one of 16 calls to hear it and watch the moving cutaway of folds, bubble pool, flute slit and wet lips with a spectrogram, or set breath and muscles yourself and let the physics make a new sound. Dark plum ground, flesh pink organ, teal liquid.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Ink plum ground, living flesh, wet teal, one coral signal. One palette in both themes: the inside of a body is dark. */
+:root{color-scheme:dark;--bg:#1a141f;--deep:#251c2c;--ink:#f6eee6;--soft:#cdbfcd;--flesh:#e9a79d;--wet:#48c4b2;--hot:#ff7a64}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h2{font-size:30px}p{margin:0;max-width:62ch}
+button,select{font:inherit;color:inherit;min-height:44px;border:0;border-radius:10px;background:var(--deep);padding:0 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:#231829;font-weight:700}
+:focus-visible{outline:3px solid var(--wet);outline-offset:2px}
+main{max-width:1240px;margin:auto;padding:0 16px 48px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+#top{display:grid;gap:14px;padding-top:16px}
+h1{font-size:clamp(32px,8vw,52px)}
+#stage{width:100%;height:min(46vh,440px);display:block;border-radius:14px;background:radial-gradient(circle at 50% 40%,#33243a,#1d1622 75%)}
+#spec{width:100%;height:96px;display:block;border-radius:10px;background:#120d16}
+#now{min-height:112px;display:grid;gap:6px;align-content:start}
+#now b{font:600 24px/1.1 Fraunces,Georgia,serif}
+#now small{color:var(--soft);font-size:15px}
+#pads{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+#pads button{text-align:left;padding:10px 12px;line-height:1.2;min-height:58px}
+#pads i{display:block;font-style:normal;font-size:14px;color:var(--soft)}
+#pads button[aria-pressed=true] i{color:#5b4a5e}
+.bar{display:flex;gap:8px;flex-wrap:wrap}
+@media(min-width:900px){#top{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:32px}#left{grid-row:1/3}#stage{height:560px}}
+#left,#right{display:grid;gap:12px;align-content:start}
+</style>
+<section id="top">
+  <div id="left"><h1>Heptapod voice organ</h1><canvas id="stage" role="img" aria-label="Moving cutaway of the voice organ"></canvas><canvas id="spec" role="img" aria-label="Spectrogram of the current sound"></canvas></div>
+  <div id="right">
+    <div id="now" aria-live="polite"><b>Tap a sound</b><p>Every sound is calculated from breath pressure, muscle, gas and liquid. Nothing was recorded.</p><small>Use headphones. The deepest notes are too low for a phone speaker.</small></div>
+    <div class="bar"><button id="stop">Stop</button><button id="echo" aria-pressed="false">Echo of a big hall</button></div>
+    <div id="pads"></div>
+  </div>
+</section>
+<style>
+#make{margin-top:44px;padding:24px 0;display:grid;gap:14px;border-top:6px solid var(--wet)}
+#knobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:4px 28px}
+#knobs label{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;padding-top:6px}
+#knobs output{color:var(--wet);font-weight:700}
+#knobs input{grid-column:1/3;width:100%;height:44px;margin:0;accent-color:var(--hot)}
+#go{background:var(--hot);color:#2a1010;font-weight:700;font-size:20px;min-height:54px;padding:0 28px}
+#go:disabled{opacity:.6}
+#say{color:var(--soft)}
+</style>
+<section id="make">
+  <h2>Make your own sound</h2>
+  <p>Move the muscles, then press Speak. Your device runs the full simulation, so it can take a few seconds. Some settings stay silent, just like a real throat.</p>
+  <div class="bar" id="starts"></div>
+  <div id="knobs"></div>
+  <div class="bar"><button id="go">Speak</button><select id="gas" aria-label="Gas"><option value="air">Air</option><option value="dense fog">Dense, heavy gas</option><option value="helium mix">Light helium mix</option></select></div>
+  <p id="say" role="status"></p>
+</section>
+<style>
+#facts{border-top:6px solid var(--flesh);padding-top:24px;display:grid;gap:14px}
+#facts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:6px 28px}
+#facts li::before{content:"✓ ";color:var(--wet);font-weight:700}
+#facts li.no::before{content:"✗ ";color:var(--hot)}
+</style>
+<section id="facts">
+  <h2>What was checked</h2>
+  <ul id="checks"></ul>
+  <p>No one has published measurements of the film voices. So this page copies the kinds of sound that the makers named, not their exact sound. Clicks appear only in a copy of the script. The ratchet, the throat drone and the scream are extras of this organ.</p>
+</section>
+</main>
+<script id="wasm" type="text/plain">/*WASM*/</script>
+<script>
+{
+const H=/*HEAD*/null,$=i=>document.getElementById(i),FS=48000,basis={film:'Idea from the film makers',claim:'Second-hand claim only',novella:'Described in the novella',script:'From a copy of the script',extra:'Extra, not documented'};
+let ac,src=null,t0=0,cur=null,wet=false,ir;const cache={};
+const ctx=()=>{ac??=new(window.AudioContext||webkitAudioContext)();ac.resume();return ac};
+const bytes=s=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u};
+function hall(a){if(ir)return ir;const n=a.sampleRate*3.2|0;ir=a.createBuffer(2,n,a.sampleRate);for(let c=0;c<2;c++){const d=ir.getChannelData(c);let l=0;for(let i=0;i<n;i++){const t=i/n;l+=(.05+.5*(1-t)**3)*((Math.random()*2-1)-l);d[i]=l*Math.exp(-5.5*t)}}return ir}
+function stop(){if(src){src.onended=null;try{src.stop()}catch{}src=null}}
+function play(buf,item){const a=ctx();stop();src=a.createBufferSource();src.buffer=buf;const g=a.createGain();g.gain.value=.9;src.connect(g);g.connect(a.destination);if(wet){const c=a.createConvolver(),w=a.createGain();c.buffer=hall(a);w.gain.value=.55;g.gain.value=.55;src.connect(c);c.connect(w);w.connect(a.destination)}src.start();t0=a.currentTime;src.onended=()=>{src=null};cur=item;spectro(buf.getChannelData(0),buf.sampleRate);tell(item)}
+function tell(s){const n=$('now');n.replaceChildren();const e=(t,x)=>{const k=document.createElement(t);k.textContent=x;n.append(k)};e('b',s.title);e('p',s.mech);if(s.why)e('p',s.why);e('small',[s.basis&&basis[s.basis],s.dB>0?`about ${s.dB} dB at 5 metres`:''].filter(Boolean).join(' · '));document.querySelectorAll('#pads button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==s.key))}
+$('pads').append(...H.sounds.map(s=>{const b=document.createElement('button'),i=document.createElement('i');b.dataset.k=s.key;b.append(s.title,i);i.textContent=basis[s.basis];b.setAttribute('aria-pressed',false);b.onclick=async()=>{const a=ctx();cache[s.key]??=await a.decodeAudioData(bytes(s.mp3).buffer);play(cache[s.key],s)};return b}));
+$('stop').onclick=stop;$('echo').onclick=e=>{wet=!wet;e.target.setAttribute('aria-pressed',wet);if(src&&cur)play(src.buffer,cur)};
+$('checks').append(...Object.entries(H.checks).map(([k,v])=>{const l=document.createElement('li');l.textContent=k[0].toUpperCase()+k.slice(1);if(!v)l.className='no';return l}));
+// ---- spectrogram, logarithmic pitch axis
+let pic=null;function spectro(x,fs){const N=4096,W=480,R=110,re=new Float32Array(N),im=new Float32Array(N),c=document.createElement('canvas');c.width=W;c.height=R;const g=c.getContext('2d'),I=g.createImageData(W,R),M=[];let top=1e-9;const step=Math.max(1,fs/24000|0);
+ for(let i=0;i<W;i++){const o=i/W*x.length-N*step/2|0;for(let j=0;j<N;j++){const k=o+j*step;re[j]=(k>=0&&k<x.length?x[k]:0)*(.5-.5*Math.cos(6.28318*j/N));im[j]=0}fft(re,im);const m=new Float32Array(R);for(let r=0;r<R;r++){const f=18*Math.pow(5000/18,1-r/R),b=f*N*step/fs,k=b|0,w=b-k;m[r]=Math.hypot(re[k],im[k])*(1-w)+Math.hypot(re[k+1],im[k+1])*w;top=Math.max(top,m[r])}M.push(m)}
+ for(let i=0;i<W;i++)for(let r=0;r<R;r++){const v=Math.min(1,Math.max(0,(20*Math.log10(M[i][r]/top+1e-6)+60)/56)),q=(r*W+i)*4;I.data[q]=18+237*Math.min(1,v*1.25);I.data[q+1]=13+225*Math.max(0,v*1.5-.5)**1.4;I.data[q+2]=22+110*Math.sin(v*2.6)+90*Math.max(0,v-.8)*5*.2;I.data[q+3]=255}g.putImageData(I,0,0);pic=c}
+function fft(a,b){const n=a.length;for(let i=1,j=0;i<n;i++){let k=n>>1;for(;j&k;k>>=1)j^=k;j^=k;if(i<j){let t=a[i];a[i]=a[j];a[j]=t;t=b[i];b[i]=b[j];b[j]=t}}for(let l=2;l<=n;l<<=1){const w=-6.283185307/l;for(let k=0;k<l/2;k++){const c=Math.cos(w*k),s=Math.sin(w*k);for(let i=k;i<n;i+=l){const j=i+l/2,x=a[j]*c-b[j]*s,y=a[j]*s+b[j]*c;a[j]=a[i]-x;b[j]=b[i]-y;a[i]+=x;b[i]+=y}}}}
+// ---- moving cutaway
+const cv=$('stage'),sp=$('spec'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;const fit=(c)=>{const r=Math.min(devicePixelRatio||1,2),w=c.clientWidth*r|0,h=c.clientHeight*r|0;if(c.width!=w||c.height!=h){c.width=w;c.height=h}return[c.getContext('2d'),r]};
+const zero={p:0,a1:3,b1:0,a2:3,b2:0,l:12,m:0,r:12,o:0,u:0,j:0,s:0},bub=[];let last=0;
+function at(){if(!src||!cur?.t)return zero;const x=(ac.currentTime-t0)*40,i=x|0,w=x-i,o={};for(const k in cur.t){const v=cur.t[k];o[k]=i+1<v.length?v[i]*(1-w)+v[i+1]*w:zero[k]??0}return o}
+function draw(ms){requestAnimationFrame(draw);const dt=Math.min(.05,(ms-last)/1e3);last=ms;const v=at(),[g,R]=fit(cv),W=cv.width,Hh=cv.height,S=Math.min(W/400,Hh/470),T=still?0:ms/1e3,on=!!src;g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,W,Hh);g.setTransform(S,0,0,S,W/2-200*S,Hh/2-235*S);
+ const flesh='#e9a79d',dark='#7d3f4a',gas='#43304b',P=(c,f)=>{g.beginPath();f();g.fillStyle=c;g.fill()},L=(c,w,f)=>{g.beginPath();f();g.strokeStyle=c;g.lineWidth=w;g.lineCap='round';g.lineJoin='round';g.stroke()},el=(x,y,a,b)=>g.ellipse(x,y,a,b,0,0,7);
+ const k=1+v.p*.012;
+ // tubes: wall then inside
+ const tubes=()=>{g.moveTo(200,395);g.lineTo(200,120)},outs=s=>{g.moveTo(200,122);g.bezierCurveTo(200,78,200+s*40,72,200+s*78,70);g.lineTo(200+s*150,58)};
+ L(dark,62,tubes);for(const s of[-1,1])L(dark,46,()=>outs(s));
+ for(const s of[-1,1]){P(dark,()=>el(200+s*(s<0?112:104),s<0?232:226,(s<0?62:52)*(1+v.p*.004),s<0?82:68));P(gas,()=>el(200+s*(s<0?112:104),s<0?232:226,s<0?54:44,s<0?74:60))}
+ P(dark,()=>el(200,410,74*k,50*k));P(gas,()=>el(200,410,66*k,42*k));
+ L(dark,24,()=>{g.moveTo(170,178);g.lineTo(140,178);g.moveTo(230,178);g.lineTo(262,178)});L(gas,12,()=>{g.moveTo(170,178);g.lineTo(140,178);g.moveTo(230,178);g.lineTo(262,178)});
+ L(gas,48,tubes);for(const s of[-1,1])L(gas,32,()=>outs(s));
+ // pool with nozzles
+ g.save();g.beginPath();el(88,232,54,74);g.clip();P('#1f8f84',()=>{g.moveTo(20,310);for(let x=20;x<=160;x+=10)g.lineTo(x,262+(v.u>.02?Math.sin(x*.16+T*9)*Math.min(5,1+v.u*2):Math.sin(x*.1+T)*.8));g.lineTo(160,320);g.lineTo(20,320)});
+ if(v.u>.02&&Math.random()<Math.min(.95,.12+v.u*.35))bub.push({x:66+Math.random()*44,y:302,r:1.5+Math.random()*3+v.u*1.6});for(let i=bub.length;i--;){const b=bub[i];b.y-=dt*(38+b.r*7);b.x+=Math.sin(T*8+i)*.35;if(b.y<262)bub.splice(i,1);else{L('#dffaf5',1.4,()=>el(b.x,b.y,b.r,b.r*.88))}}g.restore();
+ L(dark,9,()=>{g.moveTo(150,388);g.quadraticCurveTo(92,372,88,304)});L(v.u>.02?'#48c4b2':gas,4,()=>{g.moveTo(150,388);g.quadraticCurveTo(92,372,88,304)});
+ // flute slit
+ L(dark,8,()=>{g.moveTo(248,384);g.quadraticCurveTo(300,340,252,206)});if(v.j>.4){const a=Math.sin(T*22)*7;L('#ff7a64',2.4,()=>{g.moveTo(248,384);g.quadraticCurveTo(300,340,252,206);g.quadraticCurveTo(247,190,247+a,168)})}P(flesh,()=>el(251,203,8,4));
+ // folds: slow motion of the simulated opening
+ const pair=(y,h,a,b,f)=>{const o=Math.max(0,Math.min(20,(a+b*.5*Math.sin(T*f))*(y>300?2.2:2.8)));for(const s of[-1,1])P(b>.05?'#ff9c8a':flesh,()=>{g.moveTo(200+s*26,y+h*1.5);g.quadraticCurveTo(200+s*(o+4),y+h*.9,200+s*(o+.6),y);g.quadraticCurveTo(200+s*(o+5),y-h*.4,200+s*26,y-h*.7)})};pair(318,17,v.a1,v.b1,9);pair(246,10,v.a2,v.b2,17);
+ // throat rings and lips
+ for(const s of[-1,1]){const x=200+s*64,q=v.s*11;for(const d of[-1,1])P('#b9474e',()=>el(x,72+d*(22-q*.5),17,5+q*.55));const a=s<0?v.l:v.r,b=s<0?v.m:v.o,o=Math.max(0,Math.min(13,(a+b*.5*Math.sin(T*12+s))*.75));for(const d of[-1,1])P(b>.05?'#ff7a64':'#d9665f',()=>el(352-(s<0?304:0),58+d*(o+7),9,8));
+  if(on){const e=Math.min(1,(v.b1+v.b2+(s<0?v.m:v.o)*.4+v.u*.4+v.j*1.4)*.35);for(let i=0;i<3;i++){const r=14+((T*26+i*17)%51);g.globalAlpha=e*(1-r/66);L('#f6eee6',2,()=>g.arc(200+s*156,58,r,s<0?2.5:-.65,s<0?3.8:.65));g.globalAlpha=1}}}
+ // moving gas
+ if(on&&v.p>.05&&!still){g.globalAlpha=.55;for(let i=0;i<14;i++){const y=400-((T*(30+v.p*12)+i*21)%280);P('#f6eee6',()=>el(200+Math.sin(i*2.4)*13,y,1.5,3))}g.globalAlpha=1}
+ g.fillStyle='#f6eee6';g.font='15px "Atkinson Hyperlegible",sans-serif';const tx=(t,x,y,a)=>{g.textAlign=a;g.fillText(t,x,y)};tx('Air chest',200,413,'center');if(v.p>.05)tx(v.p.toFixed(1)+' kPa',200,432,'center');tx('Deep folds',338,350,'center');L('#cdbfcd',1,()=>{g.moveTo(300,345);g.lineTo(230,320)});tx('Upper folds',318,300,'center');L('#cdbfcd',1,()=>{g.moveTo(276,295);g.lineTo(232,250)});tx('Bubble pool',52,340,'center');tx('Flute slit',330,196,'left');L('#cdbfcd',1,()=>{g.moveTo(327,192);g.lineTo(262,202)});tx('Wet lips',48,96,'center');tx('Throat ring',300,112,'center');
+ const[q,r2]=fit(sp),w=sp.width,h=sp.height;q.clearRect(0,0,w,h);if(pic){q.drawImage(pic,0,0,w,h);q.font=13*r2+'px sans-serif';q.fillStyle='#f6eee6';for(const f of[50,200,1000]){const y=h*(1-Math.log(f/18)/Math.log(5000/18));q.fillRect(0,y,6*r2,r2);q.fillText(f+' Hz',9*r2,y+4*r2)}if(src){const x=(ac.currentTime-t0)/src.buffer.duration*w;q.fillStyle='#48c4b2';q.fillRect(x,0,2*r2,h)}}else{q.fillStyle='#cdbfcd';q.font=15*r2+'px sans-serif';q.fillText('The sound picture appears here',14*r2,h/2+5*r2)}}
+requestAnimationFrame(draw);
+// ---- own sounds: the same solver, compiled for the browser
+const K=[['breath','Breath',0,9,.1,3.5,'kPa'],['f1','Deep folds, pitch',8,70,1,24,'Hz'],['c1','Deep folds, closing',0,100,1,0,'%'],['f2','Upper folds, pitch',40,300,2,130,'Hz'],['c2','Upper folds, closing',0,100,1,0,'%'],['fl','Lips, tension',6,60,1,20,'Hz'],['cl','Lips, closing',0,100,1,0,'%'],['bub','Bubble valve',0,100,1,0,'%'],['jet','Flute jet',0,100,1,0,'%'],['sq','Throat ring',0,90,1,10,'%'],['vr','Right sac size',15,100,1,50,'%'],['gl','Pitch glide',-60,60,2,0,'%'],['sec','Length',1,5,.5,2.5,'s']];
+const START={'Rumble':{breath:4.2,f1:20,c1:95},'Call':{breath:4.6,f2:130,c2:95,gl:30},'Flutter':{breath:1.8,fl:14,cl:88,sq:30},'Gurgle':{breath:4,c1:100,f1:60,c2:100,f2:200,bub:45},'Flute':{breath:2,c1:100,f1:60,c2:100,f2:200,jet:100,vr:40},'Growl':{breath:7,f1:34,c1:97,f2:95,c2:93,sq:40}};
+const val={};function setK(o){for(const[k,,a,b,,d]of K){val[k]=o[k]??d;const e=$('k-'+k);e.value=val[k];show(k)}}const show=k=>{const q=K.find(x=>x[0]==k);$('o-'+k).textContent=(+val[k]).toLocaleString('en')+' '+q[6]};
+$('knobs').append(...K.map(([k,n,a,b,st,d])=>{const l=document.createElement('label'),o=document.createElement('output'),i=document.createElement('input');o.id='o-'+k;i.id='k-'+k;i.type='range';i.min=a;i.max=b;i.step=st;i.value=d;i.oninput=()=>{val[k]=+i.value;show(k)};l.append(n,o,i);return l}));
+$('starts').append(...Object.keys(START).map(n=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>setK(START[n]);return b}));setK(START.Call);
+const code=`let E;onmessage=async e=>{try{const{wasm,par,ctrl,nc}=e.data;if(!E){const m=await WebAssembly.instantiate(wasm,{});E=m.instance.exports;E._initialize&&E._initialize()}
+const hop=96,N=(nc-1)*hop,dh=48,nd=Math.floor(N/dh)+1,a=E.malloc(par.length*8),b=E.malloc(ctrl.length*8),c=E.malloc(N*32),d=E.malloc(nd*160);new Float64Array(E.memory.buffer,a,par.length).set(par);new Float64Array(E.memory.buffer,b,ctrl.length).set(ctrl);
+const bad=E.run(a,b,nc,hop,c,d,dh,20),o=new Float64Array(E.memory.buffer,c,N*4),M=N>>1,x=new Float32Array(M);for(let i=2;i<M-2;i++){const j=i*8+3;x[i]=(o[j-12]*-.03+o[j-4]*.28+o[j]*.5+o[j+4]*.28+o[j+12]*-.03)}
+const g=new Float64Array(E.memory.buffer,d,nd*20),n=Math.floor(nd/50),t={p:[],a1:[],b1:[],a2:[],b2:[],l:[],m:[],r:[],o:[],u:[]};for(let i=0;i<n;i++){const f=(k,s,c=9)=>{let u=0,lo=1e9,hi=-1e9;for(let j=0;j<50;j++){const v=Math.min(c,g[(i*50+j)*20+k]);u+=v;lo=Math.min(lo,v);hi=Math.max(hi,v)}return[u/50*s,(hi-lo)*s]};let q=f(0,1e-3,1e9);t.p.push(q[0]);q=f(1,1e4);t.a1.push(q[0]);t.b1.push(q[1]);q=f(2,1e4);t.a2.push(q[0]);t.b2.push(q[1]);q=f(5,1e4,.0029);t.l.push(q[0]);t.m.push(q[1]);q=f(6,1e4,.0029);t.r.push(q[0]);t.o.push(q[1]);t.u.push(f(10,1e3)[0])}
+for(const q of[a,b,c,d])E.free(q);postMessage({x,t,bad:Number(bad)},[x.buffer])}catch(r){postMessage({err:String(r)})}}`;
+let wk;function engine(){wk??=new Worker(URL.createObjectURL(new Blob([code],{type:'text/javascript'})));return wk}
+$('go').onclick=()=>{ctx();const v=val,T=v.sec,nc=T*1000+1,C=H.controls,n=C.length,c=new Float64Array(nc*n),lerp=(a,b,w)=>a+(b-a)*w,set={};let r1=0,r2=0,r3=0;
+ for(let i=0;i<nc;i++){const t=i/1000,q=t/T,e=Math.min(1,t/.18)*Math.min(1,Math.max(0,(T-t-.05)/.25)),gl=1+v.gl/100*(q-.5)*2;if(i%90==0){r1=Math.random()-.5;r2=Math.random()-.5}r3+=(r1-r3)*.02;for(let k=0;k<n;k++)c[i*n+k]=H.rest[k];
+  Object.assign(set,{p_res:v.breath*1000*e*(1+.06*r3),a_feed:6e-4,f1:v.f1*gl*(1+.04*r3),gap1:lerp(.009,v.c1>=99?-.003:.0002,v.c1/100),f2:v.f2*gl*(1-.03*r3),gap2:lerp(.008,v.c2>=99?-.0025:.0001,v.c2/100),f_lip:v.fl*gl,lip_l:lerp(.010,v.cl>=99?-.0006:0,v.cl/100),lip_r:lerp(.010,v.cl>=99?-.0006:.0002,v.cl/100),a_bub:v.bub*1e-6,a_jet:v.jet*8e-7,neck_l:v.bub>0||v.c1>50?1.25e-3:0,neck_r:v.jet>0?1.25e-3:0,vol_r:v.vr/100,squeeze:v.sq/100});for(const k in set)c[i*n+C.indexOf(k)]=set[k]}
+ const go=$('go'),s0=performance.now();go.disabled=true;$('say').textContent='The organ is working…';const w=engine();w.onmessage=e=>{go.disabled=false;const d=e.data;if(d.err||d.bad){$('say').textContent=d.err?'This browser cannot run the simulation: '+d.err:'These settings tore the model apart. Try less breath.';return}
+  let pk=0,sq=0;for(const y of d.x){pk=Math.max(pk,Math.abs(y));sq+=y*y}const dB=Math.round(20*Math.log10(Math.sqrt(sq/d.x.length)/2e-5+1e-9)),b=ac.createBuffer(1,d.x.length,FS),ch=b.getChannelData(0),g=.89/Math.max(pk,2e-3);for(let i=0;i<ch.length;i++)ch[i]=d.x[i]*g;d.t.j=d.t.p.map(()=>v.jet>0?1:0);d.t.s=d.t.p.map(()=>v.sq/100);
+  play(b,{key:'own',title:'Your sound',mech:'Made on your device from the muscle settings below.',t:d.t,dB});$('say').textContent=(dB<45?'Almost silent. Try more breath, or close one pair of folds or the lips to about 90 %. ':'')+`Calculated in ${((performance.now()-s0)/1000).toFixed(1)} s.`};
+ w.postMessage({wasm:bytes($('wasm').textContent.trim()),par:new Float64Array(H.media[$('gas').value]),ctrl:c,nc})};
+window.VX={get src(){return src},get cur(){return cur},val,setK};
+}
+</script>
+</body>
+</html>

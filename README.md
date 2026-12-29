@@ -16,6 +16,54 @@ python -m heptapod --version
 python -m unittest discover -s tests -v
 ```
 
+## V60 physiology
+
+Run `python run60.py all` or `python -m heptapod v60 all` from an editable checkout.
+Open Heptapod-V60.html offline. Use `python run60.py init` once, then
+`python run60.py cycle` to advance outputs/v60/state60.json. Use --file to select an existing checkpoint.
+The older cycle60.py standalone command still defaults to the current directory.
+See START.md for model limitations. The V59 hammer compatibility values use the saved drum report and GLB plate thickness. The smallest plate density assumes the minimum allowed thickness.
+
+## V59 one body
+
+Open `versions/v59/viewer59.html` in a browser. It works offline and on a phone.
+The voice organ with its hammers now sits inside the body. Tap "Drum hammers", press "Hear", and they swing.
+
+```sh
+python -m heptapod v59                 # or: python run59.py   (about 7 minutes, NumPy + Pillow)
+HEPTAPOD_FULL=1 python -m unittest tests.test_v59 -v
+```
+
+Details, results and limits: [versions/v59/README_v59.md](versions/v59/README_v59.md).
+
+## V57 voice
+
+Run `python run57.py` for the V57 model. The V59 viewer uses its stored clips for hammer sounds unavailable in the V57 catalogue.
+
+## V56 fine anatomy
+
+Open `versions/v56/viewer56.html` in a browser. It works offline and on a phone.
+Zoom in and finer branches appear. "Look closer" jumps into a lung, a valve, the ink works and more.
+
+```sh
+python -m heptapod v56                 # or: python run56.py   (about 5 minutes, NumPy + Pillow)
+HEPTAPOD_FULL=1 python -m unittest tests.test_v56 -v
+```
+
+Details, results and limits: [versions/v56/README_v56.md](versions/v56/README_v56.md).
+
+## V55 whole-body anatomy
+
+Open `versions/v55/viewer55.html` in a browser. It works offline and on a phone.
+Peel layers, slice the body, tap a part to read what it does and why it has that size.
+
+```sh
+python -m heptapod v55                 # or: python run55.py   (about 2 minutes, NumPy + Pillow)
+HEPTAPOD_FULL=1 python -m unittest tests.test_v55 -v
+```
+
+Details, results and limits: [versions/v55/README_v55.md](versions/v55/README_v55.md).
+
 ## Run the simulations
 
 ```sh
@@ -64,13 +112,16 @@ resource directory explicitly when using those functions.
 
 ## Status
 
-Version 0.54.1 is an architecture and regression checkpoint, **not V55**.
+Version 0.59.0 puts the voice organ into the body and corrects organ sizes in `heptapod.genesis59`. Version 0.58.0 added hammers and drums to the simulated voice organ in `heptapod.voice57`. Version 0.56.0 added the V56 fine anatomy in `heptapod.genesis56`. It builds on the V55 body in
+`heptapod.genesis55`, which still builds and passes its own checks. The text below describes
+the retained V54.1 package, which V55 and V56 leave unchanged.
+
 The V50 baseline and original V54 exports remain available under `versions/`.
 The new package contains 30 migrated reusable model modules as well as a shared
 V54 integration API. Legacy whole-body geometry, exports and atlas generation
 remain on the historical runner pending safe migration of their mutable global
 state. V53 is not asserted to be imported by this change.
 
-V54 still has overlapping proximal limb roots, fixed roots, unverified
+V54 (not V55) still has overlapping proximal limb roots, fixed roots, unverified
 deformed volume preservation and no whole-body physiology coupling.
 See [ARCHITECTURE.md](docs/ARCHITECTURE.md) and [tests](tests/README.md).

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Heptapod anatomy V55</title>
+<meta name="claude:search" content="Interactive 3D anatomy atlas of a speculative seven-legged organism. Peel off layers, slice the body open, tap any part to read what it does and why it has that size, and search parts by name. Teal surgical-drape background with coloured organs, vessels and bones.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap">
+<style>
+/* Surgical drape teal, bone white, arterial red. One palette in both themes. */
+:root{color-scheme:dark;--drape:#0d5552;--deep:#083f3d;--bone:#f6f0e2;--soft:#b9d6d0;--red:#e8434a}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--drape);color:var(--bone);font:16px/1.45 Barlow,system-ui,sans-serif;overflow:hidden}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;border:0;border-radius:8px;background:var(--deep);padding:0 14px;cursor:pointer;white-space:nowrap}
+button[aria-pressed=true]{background:var(--bone);color:#0b3f3d;font-weight:600}
+:focus-visible{outline:3px solid var(--bone);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#app{display:grid;height:100%;grid-template:minmax(0,1fr) auto/minmax(0,1fr)}
+#stage{position:relative;overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+header{position:absolute;left:16px;right:16px;top:12px;display:flex;gap:8px;align-items:flex-start;justify-content:space-between;pointer-events:none}
+header>*{pointer-events:auto}
+h1{margin:0;font:600 30px/1.02 "Barlow Condensed",Barlow,sans-serif;pointer-events:none}
+h1 small{display:block;font:500 14px/1.35 Barlow,sans-serif;color:var(--soft);margin-top:4px}
+#load{position:absolute;left:16px;bottom:16px;font-weight:500}
+#panel{background:var(--deep);padding:10px 0 max(10px,env(safe-area-inset-bottom,0px));max-height:46vh;overflow-y:auto}
+.row{display:flex;gap:8px;overflow-x:auto;padding:4px 16px;scrollbar-width:none}
+.row button{flex:none;background:#0d5552}
+.row button[aria-pressed=true]{background:var(--bone)}
+#systems button{padding:0 12px;border-radius:22px}
+#systems i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+#systems button[aria-pressed=false]{opacity:.62}
+.tool{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;padding:4px 16px}
+input[type=range]{width:100%;height:44px;accent-color:var(--red);margin:0}
+input[type=search]{width:100%;height:44px;border:0;border-radius:8px;background:#0d5552;padding:0 12px}
+input::placeholder{color:var(--soft)}
+#card{padding:6px 16px 4px}
+#card h2{margin:0 0 2px;font:600 24px/1.1 "Barlow Condensed",Barlow,sans-serif}
+#card p{margin:4px 0;max-width:62ch}
+#card .meta{color:var(--soft);font-size:14px}
+#card .acts{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+#card .acts button{background:#0d5552}
+#hits{list-style:none;margin:0;padding:0 16px}
+#hits button{width:100%;text-align:left;background:none;border-bottom:1px solid #1a6a66;border-radius:0;padding:0;white-space:normal}
+#facts{padding:6px 16px}
+#facts h2{margin:0 0 6px;font:600 24px/1.1 "Barlow Condensed",Barlow,sans-serif}
+#facts div{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 14px;padding:8px 0;border-bottom:1px solid #1a6a66;align-items:baseline}
+#facts s{text-decoration:none;color:var(--soft)}
+#facts b{font:600 24px/1 "Barlow Condensed",Barlow,sans-serif}
+[hidden]{display:none!important}
+@media(min-width:860px){#app{grid-template:minmax(0,1fr)/minmax(0,1fr) 380px}#panel{max-height:none;padding-top:16px}.row{flex-wrap:wrap}h1{font-size:44px}}
+</style>
+<main id="app">
+  <section id="stage" aria-label="3D model">
+    <canvas id="view" tabindex="0" aria-label="Rotatable anatomy model"></canvas>
+    <header><h1>Heptapod anatomy<small id="sub">Drag to turn. Pinch or scroll to zoom. Tap a part.</small></h1><button id="reset">Reset</button></header>
+    <div id="load" role="status">Unpacking the model…</div>
+  </section>
+  <section id="panel" aria-label="Controls">
+    <div class="row" id="presets" aria-label="Views"></div>
+    <div class="row" id="systems" aria-label="Systems"></div>
+    <div class="tool"><button id="axis" aria-label="Slice direction">Slice: front</button><input id="cut" type="range" min="0" max="1000" value="0" aria-label="Slice position"></div>
+    <div class="tool" style="grid-template-columns:minmax(0,1fr) auto auto"><input id="find" type="search" placeholder="Find a part" aria-label="Find a part"><button id="live" aria-pressed="false">Breathe</button><button id="more" aria-pressed="false">Old vs new</button></div>
+    <ul id="hits" hidden></ul>
+    <div id="facts" hidden></div>
+    <div id="card" aria-live="polite"><h2>Tap anything</h2><p>Every part tells you what it does and why it has that size.</p></div>
+  </section>
+</main>
+<script id="data" type="text/plain">/*DATA*/</script>
+<script type="module">
+const H=/*HEAD*/null;
+const $=i=>document.getElementById(i),cv=$('view'),gl=cv.getContext('webgl2',{antialias:true,powerPreference:'high-performance'});
+const S=H.systems,NP=H.parts.length,sysColor={};
+H.parts.forEach(p=>sysColor[p[1]]??=H.colors[p[2]]);Object.assign(sysColor,{[S.indexOf('respiratory')]:'bcd9e2',[S.indexOf('digestive')]:'d39c78',[S.indexOf('skin')]:'8f8a86',[S.indexOf('sensory')]:'86c5d8'});
+const label={'wall muscle':'Wall muscle','deep muscle':'Deep muscle','limb muscle':'Leg muscle','store':'Fat stores','ink':'Ink','arterial':'Arteries','venous':'Veins','nervous':'Nerves','sensory':'Senses','respiratory':'Breathing','digestive':'Digestion','vocal':'Voice','hydraulic':'Hydraulics','skeleton':'Skeleton','heart':'Hearts','skin':'Skin','excretory':'Kidneys','reproductive':'Reproduction','endocrine':'Glands','immune':'Immune'};
+const PRE={Skin:['skin'],Muscle:['wall muscle','deep muscle','limb muscle','skeleton','sensory'],Skeleton:['skeleton'],Organs:['digestive','heart','excretory','reproductive','endocrine','immune','hydraulic','ink','vocal','nervous','sensory','arterial','venous','respiratory'],Digestion:['digestive','excretory'],Blood:['heart','arterial','venous'],Breath:['respiratory','vocal','heart'],Nerves:['nervous','sensory'],Everything:S};
+let on=new Set(PRE.Organs),ghost=true,sel=-1,only=null,hid=new Set(),axis=1,cut=0,live=false,dirty=true,ready=false;
+const cam={a:-.55,e:.12,d:17,t:[0,0,5]};
+// ---- shaders: one state texel per part decides visibility, colour and motion
+const VS=`#version 300 es
+precision highp float;precision highp sampler2D;precision highp int;
+layout(location=0)in vec3 p;layout(location=1)in uint id;layout(location=2)in vec3 n;layout(location=3)in vec2 rot;
+uniform mat4 VP;uniform vec3 lo,hi;uniform sampler2D st;uniform float time;uniform int inst;
+flat out vec4 col;flat out uint pid;out vec3 wp,wn;
+void main(){int i=int(id);vec4 s=texelFetch(st,ivec2(i%64,i/64*2),0),c=texelFetch(st,ivec2(i%64,i/64*2+1),0);
+vec3 q=mix(lo,hi,p);float k=c.w*sin(time+s.a*6.2832);q=mix(c.xyz,q,1.+k);
+vec3 m=n;if(inst==1){q.xy=vec2(rot.x*q.x-rot.y*q.y,rot.y*q.x+rot.x*q.y);m.xy=vec2(rot.x*m.x-rot.y*m.y,rot.y*m.x+rot.x*m.y);}
+wp=q;wn=m;pid=id+1u;col=vec4(s.rgb<vec3(0.)?vec3(0.):s.rgb,1.);gl_Position=s.r<0.?vec4(2.,2.,2.,1.):VP*vec4(q,1.);}`.replace('s.rgb<vec3(0.)?vec3(0.):s.rgb','max(s.rgb,vec3(0.))');
+const FS=`#version 300 es
+precision highp float;precision highp int;flat in vec4 col;flat in uint pid;in vec3 wp,wn;uniform vec3 eye;uniform vec4 clip;uniform int mode;uniform uint pick;out vec4 o;
+void main(){if(dot(wp,clip.xyz)>clip.w)discard;if(mode==2){o=vec4(float(pid&255u),float(pid>>8),0.,255.)/255.;return;}
+vec3 v=normalize(eye-wp),n=normalize(wn);bool back=!gl_FrontFacing;if(dot(n,v)<0.)n=-n;
+if(mode==1){float r=pow(1.-abs(dot(n,v)),2.4);o=vec4(vec3(.80,.92,.90),r*.62);return;}
+vec3 L=normalize(v+vec3(.35,-.1,.75));float d=max(dot(n,L),0.),sky=.5+.5*n.z,sp=pow(max(dot(reflect(-L,n),v),0.),26.);
+vec3 c=back?col.rgb*.62:col.rgb*(.30+.22*sky+.62*d)+sp*.13;if(pid==pick)c=mix(c,vec3(1.,.93,.62),back?.35:.45);
+float f=smoothstep(12.,34.,length(eye-wp));o=vec4(mix(c,vec3(.05,.33,.32),f*.5),1.);}`;
+const sh=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(x));return x};
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
+const U=n=>gl.getUniformLocation(pr,n),u=Object.fromEntries(['VP','lo','hi','st','time','inst','eye','clip','mode','pick'].map(n=>[n,U(n)]));
+// ---- part state
+const rows=Math.ceil(NP/64)*2,state=new Float32Array(64*rows*4),tex=gl.createTexture();
+gl.bindTexture(gl.TEXTURE_2D,tex);for(const k of[gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.NEAREST);
+const hex=s=>[0,2,4].map(i=>parseInt(s.slice(i,i+2),16)/255),visible=i=>only?only.has(i):on.has(H.parts[i][1])&&!hid.has(i);
+function sync(){for(let i=0;i<NP;i++){const p=H.parts[i],a=((i>>6)*2*64+(i&63))*4,b=a+256,c=hex(H.colors[p[2]]),v=visible(i)||(ghost&&!only&&S[p[1]]=='skin'&&p[0].startsWith('Skin'));
+ const m=/^(Intake|Exhaust) sac (\d)/.exec(p[0]),h=S[p[1]]=='heart'&&!/Limb/.test(p[0]);
+ state.set([v?c[0]:-1,c[1],c[2],m?m[2]/7+(m[1]=='Exhaust'?.5:0):0],a);state.set([p[5],p[6],p[7],live?(m?.022:h?.02:0):0],b)}
+ gl.bindTexture(gl.TEXTURE_2D,tex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA32F,64,rows,0,gl.RGBA,gl.FLOAT,state);dirty=true}
+// ---- unpack geometry
+const G={};
+async function load(){const s=atob($('data').textContent),z=new Uint8Array(s.length);for(let i=0;i<s.length;i++)z[i]=s.charCodeAt(i);$('data').remove();
+ const raw=new Uint8Array(await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer());let at=0,k=0;const take=()=>{const b=raw.subarray(at,at+=H.sizes[k++]);return b};
+ for(const g of['body','limb']){const m=H.groups[g],N=m.nv,qb=take(),ib=take().slice(),xb=take(),pos=new Uint16Array(N*3),idx=new Uint32Array(m.ni),L=N*3;
+  for(let a=0;a<3;a++){let v=0;for(let i=0;i<N;i++){const j=a*N+i;v=(v+(qb[j]|qb[j+L]<<8))&65535;pos[i*3+a]=v}}
+  let v=0;const M=m.ni;for(let i=0;i<M;i++){const x=(xb[i]|xb[i+M]<<8|xb[i+2*M]<<16|xb[i+3*M]<<24)>>>0;v+=x&1?-((x+1)/2):x/2;idx[i]=v}
+  const sc=[0,1,2].map(a=>(m.hi[a]-m.lo[a])/65535),nr=new Float32Array(N*3);
+  for(let i=0;i<M;i+=3){const a=idx[i]*3,b=idx[i+1]*3,c=idx[i+2]*3,ux=(pos[b]-pos[a])*sc[0],uy=(pos[b+1]-pos[a+1])*sc[1],uz=(pos[b+2]-pos[a+2])*sc[2],wx=(pos[c]-pos[a])*sc[0],wy=(pos[c+1]-pos[a+1])*sc[1],wz=(pos[c+2]-pos[a+2])*sc[2],x=uy*wz-uz*wy,y=uz*wx-ux*wz,q=ux*wy-uy*wx;for(const j of[a,b,c]){nr[j]+=x;nr[j+1]+=y;nr[j+2]+=q}}
+  const nb=new Int8Array(N*4);for(let i=0;i<N;i++){const x=nr[i*3],y=nr[i*3+1],q=nr[i*3+2],l=127/(Math.hypot(x,y,q)||1);nb[i*4]=x*l;nb[i*4+1]=y*l;nb[i*4+2]=q*l}
+  const va=gl.createVertexArray();gl.bindVertexArray(va);const buf=(d,t=gl.ARRAY_BUFFER)=>{gl.bindBuffer(t,gl.createBuffer());gl.bufferData(t,d,gl.STATIC_DRAW)};
+  buf(pos);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.UNSIGNED_SHORT,true,0,0);buf(ib);gl.enableVertexAttribArray(1);gl.vertexAttribIPointer(1,1,gl.UNSIGNED_SHORT,0,0);buf(nb);gl.enableVertexAttribArray(2);gl.vertexAttribPointer(2,3,gl.BYTE,true,4,0);
+  if(g=='limb'){buf(new Float32Array(H.ang.flatMap(a=>[Math.cos(a),Math.sin(a)])));gl.enableVertexAttribArray(3);gl.vertexAttribPointer(3,2,gl.FLOAT,false,0,0);gl.vertexAttribDivisor(3,1)}
+  buf(idx,gl.ELEMENT_ARRAY_BUFFER);G[g]={va,m};await new Promise(r=>setTimeout(r))}
+ ready=true;$('load').remove();sync()}
+// ---- camera and drawing
+const sub=(a,b)=>a.map((x,i)=>x-b[i]),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]],norm=a=>{const l=Math.hypot(...a);return a.map(x=>x/l)};
+function eye(){const c=Math.cos(cam.e);return[cam.t[0]+cam.d*c*Math.sin(cam.a),cam.t[1]-cam.d*c*Math.cos(cam.a),cam.t[2]+cam.d*Math.sin(cam.e)]}
+function matrix(){const E=eye(),f=norm(sub(cam.t,E)),r=norm(cross(f,[0,0,1])),q=cross(r,f),w=cv.width/cv.height,fy=1/Math.tan(.30),fx=fy/w,n=Math.max(.05,cam.d*.02),F=80,V=[r[0],q[0],-f[0],0,r[1],q[1],-f[1],0,r[2],q[2],-f[2],0,-dot(r,E),-dot(q,E),dot(f,E),1],P=[fx,0,0,0,0,fy,0,0,0,0,-(F+n)/(F-n),-1,0,0,-2*F*n/(F-n),0],M=new Float32Array(16);for(let i=0;i<4;i++)for(let j=0;j<4;j++){let s=0;for(let k=0;k<4;k++)s+=P[k*4+j]*V[i*4+k];M[i*4+j]=s}return[M,E]}
+function clipv(){if(!cut)return[0,0,1,99];const t=cut/1000;return axis==0?[0,-1,0,1.35-2.7*t]:axis==1?[1,0,0,1.35-2.7*t]:[0,0,1,10.1-10.1*t]}
+function pass(mode,want){gl.uniform1i(u.mode,mode);const near=cam.d<11;
+ for(const g of['body','limb']){const{va,m}=G[g];gl.bindVertexArray(va);gl.uniform1i(u.inst,g=='limb'?1:0);gl.uniform3fv(u.lo,m.lo);gl.uniform3fv(u.hi,m.hi);let a=-1,n=0;
+  const flush=()=>{if(n)g=='limb'?gl.drawElementsInstanced(gl.TRIANGLES,n,gl.UNSIGNED_INT,a*4,7):gl.drawElements(gl.TRIANGLES,n,gl.UNSIGNED_INT,a*4);n=0};
+  for(const[s,fine,at,cnt]of m.ranges){if(!want(s)||(fine&&!near&&!only&&on.has(0))){flush();continue}if(!n)a=at;n+=cnt}flush()}}
+function draw(now){requestAnimationFrame(draw);if(live)dirty=true;if(!dirty||!ready)return;dirty=false;
+ const r=Math.min(devicePixelRatio||1,1.75),w=Math.round(cv.clientWidth*r),h=Math.round(cv.clientHeight*r);if(cv.width!=w||cv.height!=h){cv.width=w;cv.height=h}
+ gl.viewport(0,0,w,h);gl.clearColor(.051,.333,.322,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.disable(gl.BLEND);gl.depthMask(true);
+ setup(now);const sk=S.indexOf('skin');pass(0,s=>only?true:on.has(s));
+ if(ghost&&!on.has(sk)&&!only&&!cut){gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);pass(1,s=>s==sk);gl.depthMask(true)}}
+function setup(now){const[M,E]=matrix();gl.useProgram(pr);gl.uniformMatrix4fv(u.VP,false,M);gl.uniform3fv(u.eye,E);gl.uniform4fv(u.clip,clipv());gl.uniform1ui(u.pick,sel+1);gl.uniform1f(u.time,(now||0)/1000*1.6);gl.uniform1i(u.st,0);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tex)}
+function pickAt(x,y){if(!ready)return-1;const f=gl.createFramebuffer(),t=gl.createTexture(),d=gl.createRenderbuffer(),W=cv.width,Hh=cv.height;gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,W,Hh,0,gl.RGBA,gl.UNSIGNED_BYTE,null);gl.bindRenderbuffer(gl.RENDERBUFFER,d);gl.renderbufferStorage(gl.RENDERBUFFER,gl.DEPTH_COMPONENT24,W,Hh);gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.RENDERBUFFER,d);
+ const b=cv.getBoundingClientRect(),px=Math.round((x-b.left)/b.width*W),py=Math.round((1-(y-b.top)/b.height)*Hh),R=6;gl.viewport(0,0,W,Hh);gl.enable(gl.SCISSOR_TEST);gl.scissor(px-R,py-R,2*R+1,2*R+1);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);setup(0);pass(2,s=>only?true:on.has(s));
+ const q=new Uint8Array((2*R+1)**2*4);gl.readPixels(px-R,py-R,2*R+1,2*R+1,gl.RGBA,gl.UNSIGNED_BYTE,q);gl.disable(gl.SCISSOR_TEST);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.deleteFramebuffer(f);gl.deleteTexture(t);gl.deleteRenderbuffer(d);dirty=true;
+ let best=-1,bd=1e9;for(let j=0;j<=2*R;j++)for(let i=0;i<=2*R;i++){const k=(j*(2*R+1)+i)*4,id=q[k]+q[k+1]*256,e=(i-R)**2+(j-R)**2;if(id&&e<bd){bd=e;best=id-1}}return best}
+// ---- interface
+const size=l=>l<.01?'':l<1?`${(l*1000).toFixed(0)} ml`:l<1000?`${l<10?l.toFixed(1):l.toFixed(0)} litres`:`${(l/1000).toFixed(1)} m³`;
+function show(i){sel=i;const c=$('card');c.replaceChildren();const el=(t,s,k)=>{const e=document.createElement(t);e.textContent=s;if(k)e.className=k;c.append(e);return e};dirty=true;
+ if(i<0){el('h2','Tap anything');el('p','Every part tells you what it does and why it has that size.');return}
+ const p=H.parts[i],n=H.notes[p[3]],hollow=/sac|chest|Stomach|Crop|ladder|atrium|ventricle|heart|Resonator/.test(p[0])&&!/contents|contents$/.test(p[0]);el('h2',p[0]);const z=S[p[1]]=='skin'?'':size(p[4]);el('p',[label[S[p[1]]],z&&(hollow?`${z} of wall`:z)].filter(Boolean).join(' · '),'meta');el('p',n[0]);el('p',n[1]);
+ const a=el('div','','acts'),b=(t,f)=>{const x=document.createElement('button');x.textContent=t;x.onclick=f;a.append(x)};
+ b(only?'Show all again':'Show only this',()=>{if(only)only=null;else{const k=p[0].replace(/ contents$/,'');only=new Set(H.parts.map((q,j)=>j).filter(j=>H.parts[j][3]==p[3]&&S[H.parts[j][1]]==S[p[1]]));focus(p)}sync();show(i)});b('Hide',()=>{hid.add(i);sel=-1;sync();show(-1)});b('Go there',()=>focus(p))}
+function focus(p){own=true;cam.t=[p[5],p[6],p[7]];cam.d=Math.min(cam.d,Math.max(1.6,Math.cbrt(p[4]/1000)*7));dirty=true}
+function buttons(){$('presets').replaceChildren(...Object.keys(PRE).map(k=>{const b=document.createElement('button');b.textContent=k;b.setAttribute('aria-pressed',PRE[k].length==on.size&&PRE[k].every(s=>on.has(S.indexOf(s))));b.onclick=()=>{on=new Set(PRE[k].map(s=>S.indexOf(s)));only=null;hid.clear();sync();buttons();show(-1)};return b}));
+ $('systems').replaceChildren(...S.map((s,i)=>{const b=document.createElement('button'),d=document.createElement('i');d.style.background='#'+sysColor[i];b.append(d,label[s]);b.setAttribute('aria-pressed',on.has(i));b.onclick=()=>{on.has(i)?on.delete(i):on.add(i);only=null;const x=$('systems').scrollLeft;sync();buttons();$('systems').scrollLeft=x};return b}))}
+on=new Set(PRE.Organs.map(s=>S.indexOf(s)));buttons();
+const names=['front','side','top'];axis=0;$('axis').onclick=()=>{axis=(axis+1)%3;$('axis').textContent='Slice: '+names[axis];dirty=true};$('cut').oninput=e=>{cut=+e.target.value;dirty=true};
+$('live').onclick=e=>{live=!live;e.target.setAttribute('aria-pressed',live);sync()};
+$('reset').onclick=()=>{cam.a=-.55;cam.e=.12;fit();cut=0;$('cut').value=0;only=null;hid.clear();sync();show(-1)};
+$('find').oninput=e=>{const q=e.target.value.trim().toLowerCase(),l=$('hits');l.hidden=!q;if(!q)return;const seen=new Set(),r=[];H.parts.forEach((p,i)=>{const n=p[0].toLowerCase(),k=p[0].replace(/[\d.]+/g,'#');if(n.includes(q)&&!seen.has(k)&&!n.endsWith('contents')){seen.add(k);r.push([n.startsWith(q)?0:1,i])}});r.sort((a,b)=>a[0]-b[0]);
+ l.replaceChildren(...r.slice(0,8).map(([,i])=>{const li=document.createElement('li'),b=document.createElement('button');b.textContent=H.parts[i][0];b.onclick=()=>{on.add(H.parts[i][1]);only=null;hid.delete(i);sync();buttons();focus(H.parts[i]);show(i);l.hidden=true;$('find').value=''};li.append(b);return li}));if(!r.length){const li=document.createElement('li');li.textContent='Nothing by that name.';l.append(li)}};
+$('more').onclick=e=>{const f=$('facts');f.hidden=!f.hidden;e.target.setAttribute('aria-pressed',!f.hidden);if(!f.childElementCount){const h=document.createElement('h2');h.textContent='Old model and V55';f.append(h,...H.facts.map(([n,un,a,b])=>{const d=document.createElement('div');const x=document.createElement('span'),y=document.createElement('s'),z=document.createElement('b');x.textContent=n;y.textContent=`${a} ${un}`;z.textContent=`${b.toLocaleString('en')} ${un}`;d.append(x,y,z);return d}))}};
+let own=false;function fit(){own=false;const a=cv.clientWidth/cv.clientHeight;cam.t=[0,0,a<1?5.75:5.35];cam.d=Math.max(a<1?22.5:19.2,13.4/a)}
+const ptr=new Map;let moved=0,pin=0;
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);ptr.set(e.pointerId,[e.clientX,e.clientY]);if(ptr.size==1)moved=0};
+cv.onpointermove=e=>{const o=ptr.get(e.pointerId);if(!o)return;const dx=e.clientX-o[0],dy=e.clientY-o[1],k=cam.d*.62/cv.clientHeight;
+ if(ptr.size==2){own=true;const a=[...ptr.values()],b=Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]);ptr.set(e.pointerId,[e.clientX,e.clientY]);const c=[...ptr.values()],d=Math.hypot(c[0][0]-c[1][0],c[0][1]-c[1][1]);cam.d=Math.min(34,Math.max(.7,cam.d*b/d));cam.t[2]=Math.min(10,Math.max(0,cam.t[2]+dy*k*.5));cam.t[0]-=dx*k*.5*Math.cos(cam.a);cam.t[1]-=dx*k*.5*Math.sin(cam.a);moved=99}
+ else if(e.buttons==2||e.shiftKey){cam.t[2]=Math.min(10,Math.max(0,cam.t[2]+dy*k));cam.t[0]-=dx*k*Math.cos(cam.a);cam.t[1]-=dx*k*Math.sin(cam.a)}
+ else{cam.a-=dx*.008;cam.e=Math.min(1.5,Math.max(-1.2,cam.e+dy*.008))}
+ moved+=Math.abs(dx)+Math.abs(dy);ptr.set(e.pointerId,[e.clientX,e.clientY]);dirty=true};
+cv.onpointerup=cv.onpointercancel=e=>{const n=ptr.size;ptr.delete(e.pointerId);if(e.type=='pointerup'&&n==1&&moved<8){const i=pickAt(e.clientX,e.clientY);show(i)}};
+cv.oncontextmenu=e=>e.preventDefault();cv.addEventListener('wheel',e=>{e.preventDefault();own=true;cam.d=Math.min(34,Math.max(.7,cam.d*Math.exp(e.deltaY*.0012)));dirty=true},{passive:false});
+cv.onkeydown=e=>{const k={ArrowLeft:['a',.12],ArrowRight:['a',-.12],ArrowUp:['e',.1],ArrowDown:['e',-.1],'+':['d',-1],'-':['d',1]}[e.key];if(k){cam[k[0]]+=k[1];cam.d=Math.max(.7,cam.d);dirty=true;e.preventDefault()}};
+const ro=new ResizeObserver(()=>{if(!own)fit();dirty=true});ro.observe(cv);fit();requestAnimationFrame(draw);window.V={show,cam,H,pickAt,get ready(){return ready},set(o){if(o.on){on=new Set(o.on.map(s=>S.indexOf(s)));only=null}if('cut'in o)cut=o.cut;if('axis'in o)axis=o.axis;if(o.cam)own=true;Object.assign(cam,o.cam||{});sync();buttons()}};
+if(!gl)$('load').textContent='This browser has no WebGL 2, so the model cannot be shown.';else load().catch(e=>{$('load').textContent='The model could not be unpacked: '+e.message});
+</script>
+</body>
+</html>

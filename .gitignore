@@ -6,3 +6,9 @@ dist/
 .venv/
 outputs/
 .pytest_cache/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+outputs/
+state60.json

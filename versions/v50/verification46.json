@@ -6,10 +6,10 @@
   "max_projected_residual": 8.604228440844963e-16,
   "max_positive_fixed_activation_energy_violation_J": 0.0,
   "benchmark_s": {
-    "implicit_bisection": 1.5225640000135172,
-    "implicit_step": 0.380828922992805
+    "implicit_bisection": 1.519378538010642,
+    "implicit_step": 0.38235592300770804
   },
-  "speedup": 3.9980261689374967,
+  "speedup": 3.973728263600123,
   "mechanical_dt_halving_max_coordinate_difference": 0.0005239901933598023,
   "mechanical_dt_halving_max_force_difference_N": 0.024065366625336537,
   "grip_MAE_N": 0.8568447410436949,
@@ -21,7 +21,7 @@
   "normal_capacity_grip_N": 346.33337141247205,
   "hypoxic_capacity_grip_N": 0.0,
   "max_vascular_KCL_m3_s": 2.805373121306243e-17,
-  "elapsed_s": 18.729841230990132,
-  "peak_RSS_MiB": 38.6171875,
+  "elapsed_s": 18.526340309006628,
+  "peak_RSS_MiB": 38.48046875,
   "scope": "Numerical solver verification; energy test excludes ideal seal projection. Not biological validation."
 }

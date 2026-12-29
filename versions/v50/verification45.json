@@ -24,6 +24,6 @@
   "ring_edge_occluded_ml_s": 33.39972104586065,
   "externally_compressed_ml_s": 31.168255241903726,
   "zero_head_max_flow_m3_s": 3.491021939408782e-21,
-  "peak_RSS_MiB": 39.65234375,
-  "elapsed_s": 12.426927077001892
+  "peak_RSS_MiB": 39.84375,
+  "elapsed_s": 11.228182232007384
 }

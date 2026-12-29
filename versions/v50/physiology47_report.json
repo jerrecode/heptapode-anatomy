@@ -212,7 +212,7 @@
     ],
     "zero_mechanical_drive_flow_L_s": 0.0
   },
-  "elapsed_s": 19.46643761600717,
-  "peak_RSS_MiB": 33.23828125,
+  "elapsed_s": 19.55805177098955,
+  "peak_RSS_MiB": 32.6015625,
   "scope": "Lumped active bellows; no empirical gas exchange capacity, no whole-body blood oxygen coupling; illustrative digestion kinetics and directed flow, no deforming intestine mechanics"
 }

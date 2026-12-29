@@ -1,0 +1,520 @@
+{
+ "version": "0.57.0",
+ "checks": {
+  "tube resonances in three gases within 8 %": true,
+  "bubbles ring at the Minnaert pitch within 5 %": true,
+  "human-sized folds within 20 % of the classic model": true,
+  "elephant-sized folds within 5 Hz of the measured 27 Hz": true,
+  "deep folds start to beat below 0.6 kPa": true,
+  "pitch hardly changes with the gas": true,
+  "gas in equals gas out within 2 %": true,
+  "sound power below 2 % of breath power": true,
+  "same pitch at twice the time resolution": true
+ },
+ "all_passed": true,
+ "measurements": {
+  "tube resonances": {
+   "gases": {
+    "air": {
+     "theory_Hz": [
+      133.25,
+      262.0,
+      421.75,
+      589.5,
+      753.5000000000001
+     ],
+     "simulated_Hz": [
+      131.8359375,
+      260.7421875,
+      418.9453125,
+      583.0078125,
+      750.0
+     ],
+     "worst_error": 0.011013040712468225
+    },
+    "dense fog": {
+     "theory_Hz": [
+      131.31798866855524,
+      222.81798866855524,
+      294.81798866855524,
+      367.56798866855524,
+      439.31798866855524
+     ],
+     "simulated_Hz": [
+      140.625,
+      216.796875,
+      292.96875,
+      363.28125,
+      436.5234375
+     ],
+     "worst_error": 0.07087384924037732
+    },
+    "helium mix": {
+     "theory_Hz": [
+      171.72450424929175,
+      418.22450424929184,
+      699.4745042492918,
+      989.474504249292,
+      1270.9745042492918
+     ],
+     "simulated_Hz": [
+      175.78125,
+      407.2265625,
+      694.3359375,
+      978.515625,
+      1265.625
+     ],
+     "worst_error": 0.02629674167235374
+    }
+   },
+   "worst_error": 0.07087384924037732
+  },
+  "bubble pitch": {
+   "rows": [
+    {
+     "nozzle_mm": 1.0,
+     "simulated_Hz": 1393.6473104540214,
+     "theory_range_Hz": [
+      1367.7925149103908,
+      1889.5366803983445
+     ],
+     "error": 0.0
+    },
+    {
+     "nozzle_mm": 3.0,
+     "simulated_Hz": 968.6532131498174,
+     "theory_range_Hz": [
+      948.3743611855282,
+      1310.131560653264
+     ],
+     "error": 0.0
+    },
+    {
+     "nozzle_mm": 6.6,
+     "simulated_Hz": 745.3229816252552,
+     "theory_range_Hz": [
+      729.186989105192,
+      1007.3352118568616
+     ],
+     "error": 0.0
+    }
+   ],
+   "worst_error": 0.0
+  },
+  "human folds at 0.8 kPa": {
+   "pitch_Hz": 148.91276740286006,
+   "classic_model_Hz": 136,
+   "mean_flow_L_s": 0.2602183856656095
+  },
+  "elephant folds": {
+   "tension_kPa": 30.3,
+   "string_Hz": 25.950235869702958,
+   "pitch_Hz": 30.299733843731683,
+   "measured_Hz": [
+    15,
+    27
+   ]
+  },
+  "onset pressure": {
+   "chest_Pa": 151.4069041567565,
+   "lions_and_tigers_Pa": [
+    200,
+    600
+   ]
+  },
+  "gas change": {
+   "air": {
+    "pitch_Hz": 133.30930909741545,
+    "pitch_ratio": 1.0
+   },
+   "dense fog": {
+    "pitch_Hz": 132.61994299737376,
+    "pitch_ratio": 0.9948288224977752
+   },
+   "helium mix": {
+    "pitch_Hz": 127.53067532556788,
+    "pitch_ratio": 0.956652436270412
+   }
+  },
+  "gas balance": {
+   "in_L_s": 11.897169525973935,
+   "out_L_s": 11.895218324904837,
+   "error": 0.00016400548591322117
+  },
+  "efficiency": {
+   "sound_W": 0.005610378042415389,
+   "breath_W": 35.69150857792181,
+   "share": 0.00015719083518610021
+  },
+  "time step": {
+   "pitch_96k_Hz": 31.2871325486935,
+   "pitch_192k_Hz": 31.28278763873757,
+   "change": 0.00013887210498331193
+  }
+ },
+ "sounds": [
+  {
+   "key": "rumble",
+   "title": "Deep rumble",
+   "basis": "film",
+   "idea": "Low, alive body sound. The makers wanted a very low, frightening but smooth voice.",
+   "mechanism": "Breath pushes the heavy lower folds apart, tissue tension pulls them shut.",
+   "seconds": 5.0,
+   "peak_Pa_at_5m": 0.3553360656298366,
+   "wav_gain": 2.5046711721267765,
+   "level_dB_at_5m": 74.2,
+   "loudest_Hz": 29.8,
+   "half_energy_below_Hz": 29.8,
+   "ninety_percent_below_Hz": 901.0,
+   "deep_folds_Hz": 29.3,
+   "upper_folds_Hz": null,
+   "lips_Hz": null
+  },
+  {
+   "key": "lament",
+   "title": "Resonant lament",
+   "basis": "film",
+   "idea": "The editor describes one deep, resonant call when Louise touches the glass.",
+   "mechanism": "Both fold pairs speak together while the throat ring slowly opens.",
+   "seconds": 8.0,
+   "peak_Pa_at_5m": 1.478646598236951,
+   "wav_gain": 0.601901766832712,
+   "level_dB_at_5m": 81.3,
+   "loudest_Hz": 435.8,
+   "half_energy_below_Hz": 439.9,
+   "ninety_percent_below_Hz": 1761.2,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": 131.4,
+   "lips_Hz": null
+  },
+  {
+   "key": "reed",
+   "title": "Bagpipe call",
+   "basis": "film",
+   "idea": "Breath through bagpipes was one of the source sounds.",
+   "mechanism": "The air sacs act as the bag, the tight upper folds as the reed.",
+   "seconds": 4.5,
+   "peak_Pa_at_5m": 1.217560398118823,
+   "wav_gain": 0.730969897982132,
+   "level_dB_at_5m": 81.9,
+   "loudest_Hz": 133.8,
+   "half_energy_below_Hz": 541.8,
+   "ninety_percent_below_Hz": 1259.1,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": 44.8,
+   "lips_Hz": null
+  },
+  {
+   "key": "hoot",
+   "title": "Flute call",
+   "basis": "film",
+   "idea": "A Maori flute and the organ-like kokako bird were source sounds.",
+   "mechanism": "Both fold pairs stay shut. A thin air jet blows across the mouth of the right resonator, like a bottle.",
+   "seconds": 5.0,
+   "peak_Pa_at_5m": 0.36084335688536723,
+   "wav_gain": 2.4664441869792695,
+   "level_dB_at_5m": 75.5,
+   "loudest_Hz": 285.8,
+   "half_energy_below_Hz": 284.4,
+   "ninety_percent_below_Hz": 286.2,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": null,
+   "lips_Hz": null
+  },
+  {
+   "key": "two",
+   "title": "Two voices at once",
+   "basis": "film",
+   "idea": "Kokako and tui birds sing with two sources. The film used both.",
+   "mechanism": "The upper folds sing through the right opening while the left lips beat slowly.",
+   "seconds": 5.0,
+   "peak_Pa_at_5m": 0.8739734007083226,
+   "wav_gain": 1.0183376282146441,
+   "level_dB_at_5m": 78.8,
+   "loudest_Hz": 406.2,
+   "half_energy_below_Hz": 407.8,
+   "ninety_percent_below_Hz": 1263.6,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": 184.5,
+   "lips_Hz": 15.7
+  },
+  {
+   "key": "gurgle",
+   "title": "Wet gurgle",
+   "basis": "film",
+   "idea": "Camel gurgling and a water-filled paper lung were source sounds.",
+   "mechanism": "Gas bubbles through the liquid pool of the left resonator. Each bubble rings by itself.",
+   "seconds": 4.5,
+   "peak_Pa_at_5m": 1.2588515755320004,
+   "wav_gain": 0.7069935942399557,
+   "level_dB_at_5m": 75.0,
+   "loudest_Hz": 759.1,
+   "half_energy_below_Hz": 589.3,
+   "ninety_percent_below_Hz": 766.7,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": 190.6,
+   "lips_Hz": null
+  },
+  {
+   "key": "grunt",
+   "title": "Grunt and snort",
+   "basis": "film",
+   "idea": "Pigs were a source sound.",
+   "mechanism": "Pressed, lopsided folds and high pressure drive the tissue into rough, irregular beating.",
+   "seconds": 3.2,
+   "peak_Pa_at_5m": 1.7772001481493331,
+   "wav_gain": 0.5007877142744959,
+   "level_dB_at_5m": 83.3,
+   "loudest_Hz": 247.5,
+   "half_energy_below_Hz": 607.2,
+   "ninety_percent_below_Hz": 1260.6,
+   "deep_folds_Hz": 131.5,
+   "upper_folds_Hz": 122.4,
+   "lips_Hz": null
+  },
+  {
+   "key": "breath",
+   "title": "Breath in, breath out",
+   "basis": "film",
+   "idea": "The water-filled paper lung was built to simulate breathing.",
+   "mechanism": "No fold touches. Fast air tears into turbulence at the narrow places.",
+   "seconds": 5.5,
+   "peak_Pa_at_5m": 0.09689337033912972,
+   "wav_gain": 9.185354961696277,
+   "level_dB_at_5m": 55.5,
+   "loudest_Hz": 1935.5,
+   "half_energy_below_Hz": 1584.4,
+   "ninety_percent_below_Hz": 4042.5,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": null,
+   "lips_Hz": null
+  },
+  {
+   "key": "moan",
+   "title": "Whale-like moan",
+   "basis": "film",
+   "idea": "The sound editor calls the voices whale-like. Real whale recordings are not confirmed.",
+   "mechanism": "The lips almost close, so most of the sound leaves through the skin over the sacs.",
+   "seconds": 6.0,
+   "peak_Pa_at_5m": 0.811878769998984,
+   "wav_gain": 1.0962227772024558,
+   "level_dB_at_5m": 73.9,
+   "loudest_Hz": 291.0,
+   "half_energy_below_Hz": 564.5,
+   "ninety_percent_below_Hz": 2469.8,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": 106.9,
+   "lips_Hz": null
+  },
+  {
+   "key": "flutter",
+   "title": "Flutter of the novella",
+   "basis": "novella",
+   "idea": "The book has no larynx sound at all. A puckered opening flutters, like a wet dog shaking itself.",
+   "mechanism": "Both fold pairs stay wide open. Breath makes the wet lips beat, as in a horse snort.",
+   "seconds": 4.0,
+   "peak_Pa_at_5m": 6.687327465483482,
+   "wav_gain": 0.13308754574883894,
+   "level_dB_at_5m": 75.6,
+   "loudest_Hz": 24.0,
+   "half_energy_below_Hz": 231.5,
+   "ninety_percent_below_Hz": 3999.5,
+   "deep_folds_Hz": 24.3,
+   "upper_folds_Hz": null,
+   "lips_Hz": 24.1
+  },
+  {
+   "key": "speech",
+   "title": "Heptapod A, a made-up sentence",
+   "basis": "novella",
+   "idea": "Shows how one opening could carry speech: rate, tightness, throat shape and breath all change. The words mean nothing.",
+   "mechanism": "Wet lips only, with fast muscle changes.",
+   "seconds": 6.5,
+   "peak_Pa_at_5m": 5.868323419314565,
+   "wav_gain": 0.15166171603131484,
+   "level_dB_at_5m": 76.0,
+   "loudest_Hz": 39.7,
+   "half_energy_below_Hz": 72.9,
+   "ninety_percent_below_Hz": 2139.1,
+   "deep_folds_Hz": 26.0,
+   "upper_folds_Hz": null,
+   "lips_Hz": 24.4
+  },
+  {
+   "key": "click",
+   "title": "Double click",
+   "basis": "script",
+   "idea": "A copy of the script gives 'time' as a double click.",
+   "mechanism": "The wet lips are pressed shut. Pressure builds up until the film tears, then muscle shuts them again.",
+   "seconds": 2.2,
+   "peak_Pa_at_5m": 2.0492168356542924,
+   "wav_gain": 0.4343122623799022,
+   "level_dB_at_5m": 62.9,
+   "loudest_Hz": 235.9,
+   "half_energy_below_Hz": 270.5,
+   "ninety_percent_below_Hz": 4135.9,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": null,
+   "lips_Hz": 5.9
+  },
+  {
+   "key": "ratchet",
+   "title": "Ratchet",
+   "basis": "extra",
+   "idea": "Not documented for heptapods. Sperm whales make click trains with lips like these.",
+   "mechanism": "Slack, sticky lips: they tear open, leak, and stick again. The leak through the folds sets how fast the pressure returns.",
+   "seconds": 4.0,
+   "peak_Pa_at_5m": 1.109155002536654,
+   "wav_gain": 0.8024126456307339,
+   "level_dB_at_5m": 61.8,
+   "loudest_Hz": 31.5,
+   "half_energy_below_Hz": 44.8,
+   "ninety_percent_below_Hz": 3137.5,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": 225.4,
+   "lips_Hz": null
+  },
+  {
+   "key": "purr",
+   "title": "Purr",
+   "basis": "claim",
+   "idea": "Cat purrs are named by one second-hand source only.",
+   "mechanism": "A muscle opens and closes the deep folds about 23 times a second.",
+   "seconds": 4.5,
+   "peak_Pa_at_5m": 0.07481348694276432,
+   "wav_gain": 11.896250747955245,
+   "level_dB_at_5m": 58.0,
+   "loudest_Hz": 23.1,
+   "half_energy_below_Hz": 48.9,
+   "ninety_percent_below_Hz": 901.3,
+   "deep_folds_Hz": 23.9,
+   "upper_folds_Hz": null,
+   "lips_Hz": null
+  },
+  {
+   "key": "throat",
+   "title": "Throat drone",
+   "basis": "extra",
+   "idea": "Human throat singers use a second fold pair at half speed. The film score has this, the alien voices do not.",
+   "mechanism": "Every second beat of the upper folds comes out different, so the tone drops to half the pitch. The model does this by itself.",
+   "seconds": 6.0,
+   "peak_Pa_at_5m": 1.219388350040877,
+   "wav_gain": 0.7298741208821331,
+   "level_dB_at_5m": 76.2,
+   "loudest_Hz": 162.8,
+   "half_energy_below_Hz": 487.2,
+   "ninety_percent_below_Hz": 2632.0,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": 163.0,
+   "lips_Hz": null
+  },
+  {
+   "key": "scream",
+   "title": "Rising scream",
+   "basis": "extra",
+   "idea": "The upper limit of this organ.",
+   "mechanism": "The upper folds are stretched to about 2 MPa, near the limit of living tissue.",
+   "seconds": 3.5,
+   "peak_Pa_at_5m": 3.875186224503218,
+   "wav_gain": 0.229666382062476,
+   "level_dB_at_5m": 85.5,
+   "loudest_Hz": 342.3,
+   "half_energy_below_Hz": 320.6,
+   "ninety_percent_below_Hz": 921.1,
+   "deep_folds_Hz": null,
+   "upper_folds_Hz": 328.9,
+   "lips_Hz": null
+  }
+ ],
+ "organ": {
+  "fs": 96000.0,
+  "gamma_p": 0.0,
+  "g": 9.81,
+  "rho_l": 1030.0,
+  "c_l": 1480.0,
+  "sig_l": 0.055,
+  "mu_l": 0.004,
+  "v_chest": 0.0188,
+  "v_resL": 0.0171,
+  "v_resR": 0.0103,
+  "l_t1": 0.24,
+  "l_t2": 0.19,
+  "l_t3": 0.21,
+  "r_trachea": 0.049,
+  "l_out": 0.8,
+  "r_out": 0.0305,
+  "l_feed": 0.1,
+  "l_neck": 0.03,
+  "L1": 0.072,
+  "d1a": 0.013,
+  "d1b": 0.0036,
+  "dep1": 0.015,
+  "L2": 0.072,
+  "d2a": 0.0048,
+  "d2b": 0.0014,
+  "dep2": 0.0028,
+  "z1": 0.1,
+  "z2": 0.07,
+  "lip_w": 0.075,
+  "lip_da": 0.011,
+  "lip_db": 0.0035,
+  "lip_dep": 0.01,
+  "lip_z": 0.1,
+  "lip_adh": 1500.0,
+  "lip_film": 4e-05,
+  "wall_m": 16.0,
+  "wall_b": 9000.0,
+  "wall_k": 3000000.0,
+  "sac_m": 40.0,
+  "sac_b": 1200.0,
+  "sac_k": 150000.0,
+  "s_chest": 0.12,
+  "s_res": 0.11,
+  "noise": 0.11,
+  "re_c": 1700.0,
+  "trap_h": 0.085,
+  "jet_h": 0.003,
+  "jet_len": 0.02,
+  "jet_gain": 0.3,
+  "mic": 5.0,
+  "seed": 1.0,
+  "contact": 3.0
+ },
+ "nozzles_m": [
+  0.001,
+  0.0016,
+  0.0024,
+  0.0034,
+  0.0048,
+  0.0066
+ ],
+ "media": {
+  "air": {
+   "rho": 1.14,
+   "c": 353.0,
+   "mu": 1.9e-05,
+   "p0": 101325.0
+  },
+  "dense fog": {
+   "rho": 5.5,
+   "c": 165.0,
+   "mu": 1.6e-05,
+   "p0": 101325.0
+  },
+  "helium mix": {
+   "rho": 0.42,
+   "c": 600.0,
+   "mu": 2.1e-05,
+   "p0": 101325.0
+  }
+ },
+ "parts": 69,
+ "limits": [
+  "no measured data of heptapod voices exist, so likeness to the film is a design aim and not a test result",
+  "one-dimensional air flow with two-mass folds; no 3D flow and no 3D tissue waves",
+  "bubbles do not touch, merge or deform",
+  "muscle commands are written by hand; no brain or language is modelled",
+  "the flute jet, noise strength and wall data are textbook-style estimates",
+  "the new parts have the body coordinates of V56 but are not packed into the whole-body model yet"
+ ]
+}

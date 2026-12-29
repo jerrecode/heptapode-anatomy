@@ -1,0 +1,737 @@
+{
+  "version": "0.55.0",
+  "design_mass_kg": 21000.0,
+  "checks": {
+    "no point belongs to two organs": true,
+    "at most three vessel touches, none deeper than 15 mm": true,
+    "hip and column parts do not collide": true,
+    "limb roots are apart": true,
+    "limb cross-section has no overlap": true,
+    "median organ volume error below 6 %": true,
+    "lungs cover full effort": true,
+    "gut holds a day of food": true,
+    "brain perfusion above 10 kPa": true,
+    "legs still perfused at full effort": true,
+    "heart wall stress below 30 kPa": true,
+    "walking on five feet: cartilage below 6 MPa": true,
+    "walking on five feet: bone below 50 MPa": true,
+    "walking on five feet: ligament below 40 MPa": true,
+    "leg can be lifted": true,
+    "stable on five feet": true,
+    "retina in focus": true,
+    "eyes at the surface": true
+  },
+  "all_passed": true,
+  "mass": {
+    "total_kg": 20805.610971109032,
+    "gas_in_sacs_L": 3729.2175004685314,
+    "com_m": [
+      0.0015156579208631116,
+      0.0030404035616467635,
+      4.728037324430842
+    ],
+    "by_system_kg": {
+      "connective tissue and small vessels": 6991.650090262475,
+      "limbs": 4196.261269371473,
+      "muscle": 4038.041632656653,
+      "skin": 2095.2847455398364,
+      "digestive": 746.7326402624323,
+      "skeleton": 673.4016467219217,
+      "store": 610.2377784499672,
+      "respiratory": 434.8160094910711,
+      "heart": 223.14508493213546,
+      "arterial": 168.89118834945154,
+      "hydraulic": 167.65777128818132,
+      "venous": 151.950675749666,
+      "nervous": 87.29522724073033,
+      "excretory": 75.26362398972415,
+      "immune": 48.74516250125998,
+      "reproductive": 31.526058022371146,
+      "vocal": 28.397006072518852,
+      "ink": 28.09668965615739,
+      "deep muscle": 11.232329037376024,
+      "sensory": 3.8453495202265526,
+      "endocrine": 3.3409615071313645,
+      "gas": -10.201969513723888
+    },
+    "trunk_volume_m3": 19.628675999999995,
+    "limb_volume_each_m3": 0.50764588396027,
+    "trunk_named_fraction": 0.6575041296006808
+  },
+  "physiology": {
+    "demand": {
+      "rest_W": 5913.766451934467,
+      "max_W": 47310.13161547574,
+      "o2_rest_mmol_s": 13.126493995478276,
+      "co_rest_L_s": 5.8843447282930015,
+      "co_max_L_s": 15.691585942114672,
+      "hr_rest": 20.01991452333483,
+      "hr_max": 46.422990199037294,
+      "stroke_L": 17.635474081872793,
+      "blood_L": 1307.5471698113206,
+      "food_kg_day": 319.3433884044613,
+      "urine_L_day": 137.63898910254554,
+      "air_max_L_s": 37.36091890979684
+    },
+    "lung": {
+      "area_m2": 15150.294424265863,
+      "needed_at_max_m2": 1607.4307550458934,
+      "reserve": 9.425161473803772
+    },
+    "standing": {
+      "7": {
+        "limbs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "worst_foot_kN": 29.23176957116988,
+        "stay_MPa": 8.337,
+        "bone_MPa": 8.108,
+        "joint_MPa": 2.816,
+        "hip_moment_kNm": 11.4
+      },
+      "6": {
+        "limbs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "worst_foot_kN": 52.303615656159295,
+        "stay_MPa": 14.916,
+        "bone_MPa": 14.508,
+        "joint_MPa": 5.038,
+        "hip_moment_kNm": 20.398
+      },
+      "5": {
+        "limbs": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "worst_foot_kN": 53.009884067407356,
+        "stay_MPa": 15.118,
+        "bone_MPa": 14.704,
+        "joint_MPa": 5.106,
+        "hip_moment_kNm": 20.673
+      },
+      "4": {
+        "limbs": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "worst_foot_kN": 69.3331089589266,
+        "stay_MPa": 19.773,
+        "bone_MPa": 19.231,
+        "joint_MPa": 6.678,
+        "hip_moment_kNm": 27.039
+      }
+    },
+    "swing": {
+      "needed_Nm": 6513.760626762402,
+      "levator_fan_Nm": 6835.977697529175,
+      "mean_arm_m": 0.2584069651132672,
+      "margin": 1.049467134153336
+    },
+    "stability": {
+      "margin_five_feet_m": 1.6654284424978574,
+      "tilt_limit_deg": 19.404567549351494
+    },
+    "circulation": {
+      "rest": {
+        "friction_to_crown_kPa": 0.02274078417254854,
+        "friction_to_foot_kPa": 1.1744892603534782
+      },
+      "max": {
+        "friction_to_crown_kPa": 0.025459841916047308,
+        "friction_to_foot_kPa": 12.95682390903411
+      },
+      "mean_pressure_kPa": 38.04866799999999,
+      "crown_kPa": 13.277259215827453,
+      "leg_driving_pressure_at_max_kPa": 22.99184409096588,
+      "foot_artery_kPa": 108.239218,
+      "foot_vein_no_valves_kPa": 30.675870000000003,
+      "foot_vein_with_valves_kPa": 2.0797200000000005
+    },
+    "left_ventricle": {
+      "cavity_L": 30.86209731882252,
+      "muscle_kg": 69.39640122486988,
+      "wall_stress_kPa": 26.1868525143381
+    },
+    "airway": {
+      "peak_speed_m_s": 7.020277358854348,
+      "drop_kPa": 0.04797805614774773
+    },
+    "nerve": {
+      "brain_to_foot_ms": 141.54071348746587,
+      "local_loop_ms": 106.42857142857143,
+      "fall_time_ms": 699.497416782669
+    },
+    "heat": {
+      "area_m2": 99.93575782027085,
+      "rest_W_m2": 59.17568026621724,
+      "max_W_m2": 378.72435370379037
+    },
+    "vision": {
+      "focal_mm": 66.3,
+      "cycles_per_degree": 192.85888234537342,
+      "diffraction_cpd": 1650.1294746128206
+    },
+    "gut": {
+      "capacity_L": 366.14554418717717,
+      "daily_food_L": 307.06095038890504,
+      "residence_h": 28.618074194594065
+    },
+    "gas": {
+      "volume_L": 3729.2175004685314,
+      "share_of_body": 0.16086557586714245,
+      "body_density": 897.4822706679598
+    },
+    "eyes": [
+      {
+        "depth_of_front_m": -0.009946927422809324,
+        "focal_error_m": 0.0
+      },
+      {
+        "depth_of_front_m": -0.009943724135154835,
+        "focal_error_m": 0.0
+      },
+      {
+        "depth_of_front_m": -0.009945771317155475,
+        "focal_error_m": 0.0
+      },
+      {
+        "depth_of_front_m": -0.009945739836677353,
+        "focal_error_m": 0.0
+      },
+      {
+        "depth_of_front_m": -0.009945739836677485,
+        "focal_error_m": 0.0
+      },
+      {
+        "depth_of_front_m": -0.009945771317155627,
+        "focal_error_m": 0.0
+      },
+      {
+        "depth_of_front_m": -0.009943724135154697,
+        "focal_error_m": 0.0
+      }
+    ]
+  },
+  "audit": {
+    "organ_volume": {
+      "count": 76,
+      "worst": "gall bladder",
+      "worst_error": -0.38274831748709703,
+      "median_abs_error": 0.032513429459971044
+    },
+    "exclusive_space": {
+      "samples": 94825,
+      "in_two_organs": 0,
+      "organ_and_fixed_part": 0,
+      "organ_and_vessel": 0,
+      "filled_fraction": 0.7753440548378592
+    },
+    "vessel_vessel": {
+      "pairs_overlapping": 1,
+      "deepest_m": -0.00031575417918296156,
+      "list": [
+        [
+          "Pulmonary artery \u00b7 lung 2",
+          "Pulmonary vein \u00b7 lung 1",
+          -0.0003
+        ]
+      ]
+    },
+    "vessel_fixed": {
+      "pairs_overlapping": 1,
+      "list": [
+        [
+          "Pulmonary vein \u00b7 lung 4",
+          "aorta",
+          -0.011
+        ]
+      ]
+    },
+    "vessel_root_to_socket_bone_m": 0.007765491486301398,
+    "fixed_fixed": {
+      "pairs_overlapping": 0,
+      "list": []
+    },
+    "deepest_protrusion_m": [
+      0.01849572420658161,
+      "Anal sphincter 1"
+    ],
+    "limb_root_clearance_m": 0.17156933215279524,
+    "limb_section_clearance_m": 0.0008700000000000127,
+    "limb_section_worst": [
+      "inner stay 1",
+      "bone"
+    ]
+  },
+  "organs": {
+    "brain": {
+      "target_L": 41.34615384615385,
+      "mesh_L": 38.99173828354034
+    },
+    "buccal mass": {
+      "target_L": 46.0,
+      "mesh_L": 46.04941735806478
+    },
+    "salivary gland L": {
+      "target_L": 3.5,
+      "mesh_L": 3.3880220711439377
+    },
+    "salivary gland R": {
+      "target_L": 3.5,
+      "mesh_L": 3.3879065615880015
+    },
+    "crop": {
+      "target_L": 60.29203173076229,
+      "mesh_L": 56.62806882167523,
+      "lumen_L": 44.69215789836576,
+      "wall_m": 0.01
+    },
+    "stomach": {
+      "target_L": 149.64431180633056,
+      "mesh_L": 144.39278813737081,
+      "lumen_L": 92.8344527103518,
+      "wall_m": 0.024
+    },
+    "liver R": {
+      "target_L": 103.98408020294623,
+      "mesh_L": 103.16690924326242
+    },
+    "liver L": {
+      "target_L": 75.29881669868521,
+      "mesh_L": 71.33753940894317
+    },
+    "gall bladder": {
+      "target_L": 4.5,
+      "mesh_L": 2.777632571308063,
+      "lumen_L": 3.2360757650214813,
+      "wall_m": 0.004
+    },
+    "pancreas": {
+      "target_L": 13.0,
+      "mesh_L": 12.371432777738786
+    },
+    "kidney L": {
+      "target_L": 15.808450717625758,
+      "mesh_L": 15.318562889147092
+    },
+    "adrenal gland L": {
+      "target_L": 0.6,
+      "mesh_L": 0.49792346677822885
+    },
+    "gonad L": {
+      "target_L": 15.0,
+      "mesh_L": 14.45711648349463
+    },
+    "kidney R": {
+      "target_L": 15.808450717625758,
+      "mesh_L": 14.919470368568474
+    },
+    "adrenal gland R": {
+      "target_L": 0.6,
+      "mesh_L": 0.5022379318450019
+    },
+    "gonad R": {
+      "target_L": 15.0,
+      "mesh_L": 14.80806401028014
+    },
+    "bladder": {
+      "target_L": 41.97989167627639,
+      "mesh_L": 41.186253901469904,
+      "lumen_L": 37.75746884536446,
+      "wall_m": 0.007
+    },
+    "ink gland": {
+      "target_L": 12.0,
+      "mesh_L": 11.283044319993056
+    },
+    "ink sac": {
+      "target_L": 14.5,
+      "mesh_L": 13.92999294288418,
+      "lumen_L": 12.593545481934525,
+      "wall_m": 0.006
+    },
+    "hydraulic bladder 1": {
+      "target_L": 24.0,
+      "mesh_L": 23.27826506228921,
+      "lumen_L": 20.149296346891475,
+      "wall_m": 0.01
+    },
+    "limb heart 1": {
+      "target_L": 3.0,
+      "mesh_L": 2.8814915209949223,
+      "lumen_L": 1.5206505595594064,
+      "wall_m": 0.016
+    },
+    "hydraulic bladder 2": {
+      "target_L": 24.0,
+      "mesh_L": 23.21874194948915,
+      "lumen_L": 20.10229161033994,
+      "wall_m": 0.01
+    },
+    "limb heart 2": {
+      "target_L": 3.0,
+      "mesh_L": 2.8398889723202405,
+      "lumen_L": 1.1781687835282062,
+      "wall_m": 0.016
+    },
+    "hydraulic bladder 3": {
+      "target_L": 24.0,
+      "mesh_L": 23.187805596976364,
+      "lumen_L": 19.925073205237936,
+      "wall_m": 0.01
+    },
+    "limb heart 3": {
+      "target_L": 3.0,
+      "mesh_L": 2.912147583104235,
+      "lumen_L": 1.3831532544894398,
+      "wall_m": 0.016
+    },
+    "hydraulic bladder 4": {
+      "target_L": 24.0,
+      "mesh_L": 23.08570314333312,
+      "lumen_L": 19.76865700213363,
+      "wall_m": 0.01
+    },
+    "limb heart 4": {
+      "target_L": 3.0,
+      "mesh_L": 2.804548906282209,
+      "lumen_L": 1.3148243829862922,
+      "wall_m": 0.016
+    },
+    "hydraulic bladder 5": {
+      "target_L": 24.0,
+      "mesh_L": 23.359310738113468,
+      "lumen_L": 20.099927528646397,
+      "wall_m": 0.01
+    },
+    "limb heart 5": {
+      "target_L": 3.0,
+      "mesh_L": 2.7174791712494364,
+      "lumen_L": 0.9647464595900697,
+      "wall_m": 0.016
+    },
+    "hydraulic bladder 6": {
+      "target_L": 24.0,
+      "mesh_L": 23.401804964578538,
+      "lumen_L": 20.27570184995309,
+      "wall_m": 0.01
+    },
+    "limb heart 6": {
+      "target_L": 3.0,
+      "mesh_L": 2.825074237879331,
+      "lumen_L": 1.2080805241469252,
+      "wall_m": 0.016
+    },
+    "hydraulic bladder 7": {
+      "target_L": 24.0,
+      "mesh_L": 23.361862746295344,
+      "lumen_L": 20.149756424337376,
+      "wall_m": 0.01
+    },
+    "limb heart 7": {
+      "target_L": 3.0,
+      "mesh_L": 2.847023453153498,
+      "lumen_L": 1.4491431978313216,
+      "wall_m": 0.016
+    },
+    "spleen": {
+      "target_L": 39.62264150943397,
+      "mesh_L": 38.32725110487156
+    },
+    "thymus": {
+      "target_L": 9.0,
+      "mesh_L": 8.096712722033175
+    },
+    "left ventricle": {
+      "target_L": 100.4177777480221,
+      "mesh_L": 96.64067667888875,
+      "lumen_L": 30.86209731882252,
+      "wall_m": 0.05870879733562469
+    },
+    "right ventricle": {
+      "target_L": 42.86207964327739,
+      "mesh_L": 39.96232152003376,
+      "lumen_L": 30.86209745723681,
+      "wall_m": 0.013964951395988466
+    },
+    "left atrium": {
+      "target_L": 30.121389731838732,
+      "mesh_L": 27.46063176838949,
+      "lumen_L": 24.689647714123666,
+      "wall_m": 0.007498897433280945
+    },
+    "right atrium": {
+      "target_L": 30.121389731838732,
+      "mesh_L": 28.358769794023246,
+      "lumen_L": 24.689660035493407,
+      "wall_m": 0.007757317900657654
+    },
+    "intake sac 1": {
+      "target_L": 291.50000000000006,
+      "mesh_L": 286.550606904872,
+      "lumen_L": 279.9776128476456,
+      "wall_m": 0.004
+    },
+    "lung 1": {
+      "target_L": 35.1894358627322,
+      "mesh_L": 33.38682069341637
+    },
+    "exhaust sac 1": {
+      "target_L": 258.5,
+      "mesh_L": 256.8012067499797,
+      "lumen_L": 252.3083989725794,
+      "wall_m": 0.004
+    },
+    "intake sac 2": {
+      "target_L": 291.50000000000006,
+      "mesh_L": 283.7858292247169,
+      "lumen_L": 281.54710698022024,
+      "wall_m": 0.004
+    },
+    "lung 2": {
+      "target_L": 35.1894358627322,
+      "mesh_L": 32.81449127002078
+    },
+    "exhaust sac 2": {
+      "target_L": 258.5,
+      "mesh_L": 253.21429844008753,
+      "lumen_L": 249.24299520512318,
+      "wall_m": 0.004
+    },
+    "intake sac 3": {
+      "target_L": 291.50000000000006,
+      "mesh_L": 287.7829527466765,
+      "lumen_L": 281.30687294689517,
+      "wall_m": 0.004
+    },
+    "lung 3": {
+      "target_L": 35.1894358627322,
+      "mesh_L": 32.58530930334242
+    },
+    "exhaust sac 3": {
+      "target_L": 258.5,
+      "mesh_L": 253.04816903519784,
+      "lumen_L": 247.0822704628973,
+      "wall_m": 0.004
+    },
+    "intake sac 4": {
+      "target_L": 291.50000000000006,
+      "mesh_L": 292.4430449738501,
+      "lumen_L": 271.2389301995696,
+      "wall_m": 0.004
+    },
+    "lung 4": {
+      "target_L": 35.1894358627322,
+      "mesh_L": 34.76588838867573
+    },
+    "exhaust sac 4": {
+      "target_L": 258.5,
+      "mesh_L": 254.90935930646847,
+      "lumen_L": 245.3178592948482,
+      "wall_m": 0.004
+    },
+    "intake sac 5": {
+      "target_L": 291.50000000000006,
+      "mesh_L": 283.40993713657565,
+      "lumen_L": 277.88803857702413,
+      "wall_m": 0.004
+    },
+    "lung 5": {
+      "target_L": 35.1894358627322,
+      "mesh_L": 33.971784866961045
+    },
+    "exhaust sac 5": {
+      "target_L": 258.5,
+      "mesh_L": 253.63644892332104,
+      "lumen_L": 248.39454349575848,
+      "wall_m": 0.004
+    },
+    "intake sac 6": {
+      "target_L": 291.50000000000006,
+      "mesh_L": 276.1044560251101,
+      "lumen_L": 274.16785729608694,
+      "wall_m": 0.004
+    },
+    "lung 6": {
+      "target_L": 35.1894358627322,
+      "mesh_L": 33.114817100913605
+    },
+    "exhaust sac 6": {
+      "target_L": 258.5,
+      "mesh_L": 252.91926939614856,
+      "lumen_L": 248.46170436305704,
+      "wall_m": 0.004
+    },
+    "intake sac 7": {
+      "target_L": 291.50000000000006,
+      "mesh_L": 281.8835396026825,
+      "lumen_L": 275.0174394174264,
+      "wall_m": 0.004
+    },
+    "lung 7": {
+      "target_L": 35.1894358627322,
+      "mesh_L": 32.442341057683336
+    },
+    "exhaust sac 7": {
+      "target_L": 258.5,
+      "mesh_L": 257.0895087204033,
+      "lumen_L": 249.8507413548675,
+      "wall_m": 0.004
+    },
+    "voice chest": {
+      "target_L": 24.0,
+      "mesh_L": 22.68672175849264,
+      "lumen_L": 18.826005706017824,
+      "wall_m": 0.008
+    },
+    "resonator L": {
+      "target_L": 21.0,
+      "mesh_L": 20.31838931618248,
+      "lumen_L": 17.76472940139006,
+      "wall_m": 0.008
+    },
+    "resonator R": {
+      "target_L": 13.0,
+      "mesh_L": 12.653436312072053,
+      "lumen_L": 10.824393947124149,
+      "wall_m": 0.008
+    },
+    "thyroid gland": {
+      "target_L": 2.2,
+      "mesh_L": 2.174222180844347
+    },
+    "mesenteric fat body": {
+      "target_L": 255.6521739130435,
+      "mesh_L": 251.2070118574829
+    },
+    "pelvic fat pad": {
+      "target_L": 95.86956521739131,
+      "mesh_L": 89.3536876929396
+    },
+    "heart fat pad": {
+      "target_L": 39.94565217391305,
+      "mesh_L": 37.54838810547508
+    },
+    "crown cushion": {
+      "target_L": 159.7826086956522,
+      "mesh_L": 157.897357568503
+    },
+    "brain base cushion": {
+      "target_L": 127.82608695652175,
+      "mesh_L": 127.2954562817403
+    },
+    "pelvic floor muscle 1": {
+      "target_L": 52.0,
+      "mesh_L": 51.23717961913709
+    },
+    "pelvic floor muscle 2": {
+      "target_L": 52.0,
+      "mesh_L": 50.55469123206287
+    },
+    "pelvic floor muscle 3": {
+      "target_L": 52.0,
+      "mesh_L": 50.86871672701015
+    },
+    "pelvic floor muscle 4": {
+      "target_L": 52.0,
+      "mesh_L": 50.31132911226985
+    },
+    "pelvic floor muscle 5": {
+      "target_L": 52.0,
+      "mesh_L": 50.423034043202364
+    },
+    "pelvic floor muscle 6": {
+      "target_L": 52.0,
+      "mesh_L": 50.73949142609821
+    },
+    "pelvic floor muscle 7": {
+      "target_L": 52.0,
+      "mesh_L": 50.81392625164251
+    },
+    "intestine": {
+      "length_m": 46.07505859631845,
+      "need_m": 49.63386602371589,
+      "lumen_L": 148.22304317431121
+    },
+    "colon": {
+      "length_m": 4.865958335055222,
+      "lumen_L": 80.39589040414845
+    },
+    "gut_links_m": {
+      "Pylorus": 0.38625431303747443,
+      "Ileocolic valve": 0.9619659256913037
+    }
+  },
+  "facts": [
+    [
+      "Lung surface (V55 assumes fine tissue)",
+      "m\u00b2",
+      0.96,
+      15150
+    ],
+    [
+      "Blood",
+      "litres",
+      16,
+      1308
+    ],
+    [
+      "Oxygen uptake at rest",
+      "mmol/s",
+      0.58,
+      13.1
+    ],
+    [
+      "Small intestine",
+      "m",
+      2.7,
+      46
+    ],
+    [
+      "Empty filler inside the trunk",
+      "%",
+      86,
+      22
+    ],
+    [
+      "Gap between leg roots",
+      "cm",
+      -53,
+      17
+    ],
+    [
+      "Eyes below the skin",
+      "cm",
+      23,
+      0
+    ]
+  ],
+  "parts": 3114,
+  "parts_with_instances": 5766,
+  "triangles": 1312686,
+  "limits": [
+    "speculative organism: nothing here is measured on a real animal",
+    "static pose; no whole-body dynamics or tissue deformation",
+    "lung, kidney and capillary microstructure is assumed, not drawn",
+    "branches below about 3 mm are left out",
+    "small vessels cross muscle layers without a carved channel",
+    "older simulation stages (V45-V51) still use their own geometry"
+  ]
+}
