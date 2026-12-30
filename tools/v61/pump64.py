@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import numpy as np
 
-def beat(n=600, cycles=24, drive=1.):
+def beat(n=600, cycles=24, drive=1., branch=None):
     if n<300 or cycles<1 or not 0<=drive<=1:
         raise ValueError('invalid integration parameters')
     report=json.loads(Path('versions/v59/report59.json').read_text())
@@ -20,6 +20,8 @@ def beat(n=600, cycles=24, drive=1.):
     v=np.array([a,b,.18*rest,c,d,.19*rest,.63*rest])
     zero=v*np.array([.25,.25,.65,.25,.25,.65,.65])
     conduct=np.array([50,22,4,50,12,.85,19])
+    if branch is not None:
+        v[6]-=branch.volume
     frames=[]
     error=0.
     for i in range(n*cycles):
@@ -31,10 +33,17 @@ def beat(n=600, cycles=24, drive=1.):
         p=e*(v-zero)
         flow=conduct*(p-np.roll(p,-1))
         flow[[0,1,3,4]]=flow[[0,1,3,4]].clip(min=0)
+        inlet=outlet=0.
+        if branch is not None:
+            inlet,outlet=branch.step(dt,i/n,p[6],p[0])
+            flow[6]*=.995  # divert a small territory through the explicit branch
         if i>=n*(cycles-1):
             frames.append(np.r_[v,p,flow])
         v+=dt*(np.roll(flow,1)-flow)
-        error=max(error,abs(v.sum()-total))
+        if branch is not None:
+            v[6]-=dt*inlet
+            v[0]+=dt*outlet
+        error=max(error,abs(v.sum()+(branch.volume if branch is not None else 0)-total))
         if v.min()<=0 or not np.isfinite(v).all():
             raise ArithmeticError('unstable pump')
     data=np.array(frames)
