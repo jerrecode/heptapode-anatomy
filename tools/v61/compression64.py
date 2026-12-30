@@ -14,6 +14,7 @@ class Branch:
         self.trace=[]
         self.contact=False
         self.reaction=None
+        self.storage=None
         self.oval=False
         self.eta=0.
 
@@ -21,7 +22,9 @@ class Branch:
         # Four-cycle load, smooth onset and release over half a beat.
         ramp=min(1.,max(0.,2*min(cycle-24,28-cycle)))
         external=self.load*(.5-.5*math.cos(math.pi*ramp))
-        strain=self.volume/.1-1
+        fill=1. if self.storage is None else self.storage(self.eta)
+        capacity=.085+.015*fill if self.storage else .1
+        strain=self.volume/capacity-1
         radius=math.sqrt(1+strain)
         p=1.2+external+3*strain+2*(strain-self.slow)
         self.slow+=(strain-self.slow)*(-math.expm1(-dt/.35))
@@ -32,7 +35,10 @@ class Branch:
         if self.oval:
             support=0. if self.reaction is None else self.reaction(15.05*radius,self.eta)
             goal=.40*math.tanh(max(external-p-support,0.)/.18)
-            self.eta+=(goal-self.eta)*(-math.expm1(-dt/.09))
+            tau=.18 if self.storage and goal<self.eta else .09
+            self.eta+=(goal-self.eta)*(-math.expm1(-dt/tau))
+        if self.storage:
+            radius=math.sqrt(self.volume/(.085+.015*self.storage(self.eta)))
         resistance=2*math.cosh(2*self.eta)/radius**4
         if self.contact:
             from pinch64 import factor
@@ -45,9 +51,10 @@ class Branch:
             raise ArithmeticError('collapse')
         return q
 
-def simulate(load,n=600,oval=False,contact=False,reaction=None):
+def simulate(load,n=600,oval=False,contact=False,reaction=None,storage=None):
     b=Branch(load)
     b.reaction=reaction
+    b.storage=storage
     b.oval=oval or contact
     b.contact=contact
     period,x,error,drift=beat(n,32,branch=b)
