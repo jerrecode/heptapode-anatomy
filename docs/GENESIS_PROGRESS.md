@@ -127,3 +127,8 @@ CPU replay minimum signed projected area ratio 0.133 over 5325 moving faces and 
 
 ## 64a contact reaction estimate
 After Closure run python tools/v61/reaction64.py and node tools/v61/check_reaction64.js. Open Genesis-V64-Reaction.html and choose Wall contact. At 0.02 kPa/mm per wall the 0.75, 1.50 and 2.00 kPa cases peak at 0, 14.76 and 25.66 mN per wall. The 96 × 96 grid agrees with 384 × 384 within 0.1% for peak force. The spring response is unilateral and vanishes on separation. Stiffness is hypothetical. The selector rescales reaction estimates only. The 3D readout uses baseline stiffness. Wall motion remains prescribed and flow feedback is pending.
+
+## 64a radial vein feedback
+After Reaction, run python tools/v61/feedback64.py then python tools/v61/view_feedback64.py and node tools/v61/check_feedback64.js. The section selector compares baseline and coupled runs at fixed effective stiffness 0.02 kPa/mm. 3D pinch follows feedback. The earlier Reaction viewer retains the stiffness sweep.
+Contact traction from the previous flattening state opposes the pressure driving ovalization. The resulting resistance changes flow, stored volume and subsequent pressure. The 400 mm² footprint is hypothetical. The local slit still has no separate storage or resolved tissue dynamics.
+At 2 kPa the outlet change over beats 25–27 was −0.005036, −0.005033 and −0.005032 mL/s at 600, 1200 and 2400 steps per beat. Over beats 22–32 including recovery it was +0.03761, +0.03726 and +0.03710 mL/s. The viewer estimates the latter from 100 samples per beat. These finite windows do not establish steady state.

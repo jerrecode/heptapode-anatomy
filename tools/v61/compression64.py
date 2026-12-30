@@ -13,6 +13,7 @@ class Branch:
         self.opening=np.full(2,.3)
         self.trace=[]
         self.contact=False
+        self.reaction=None
         self.oval=False
         self.eta=0.
 
@@ -29,7 +30,8 @@ class Branch:
         # Series losses dp=R*Q+K*Q*abs(Q), signed leakage through the residual aperture.
         # a=r exp(eta), b=r exp(-eta). Hypothetical reversible flattening.
         if self.oval:
-            goal=.40*math.tanh(max(external-p,0.)/.18)
+            support=0. if self.reaction is None else self.reaction(15.05*radius,self.eta)
+            goal=.40*math.tanh(max(external-p-support,0.)/.18)
             self.eta+=(goal-self.eta)*(-math.expm1(-dt/.09))
         resistance=2*math.cosh(2*self.eta)/radius**4
         if self.contact:
@@ -43,8 +45,9 @@ class Branch:
             raise ArithmeticError('collapse')
         return q
 
-def simulate(load,n=600,oval=False,contact=False):
+def simulate(load,n=600,oval=False,contact=False,reaction=None):
     b=Branch(load)
+    b.reaction=reaction
     b.oval=oval or contact
     b.contact=contact
     period,x,error,drift=beat(n,32,branch=b)
