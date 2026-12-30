@@ -90,3 +90,9 @@ At 600 samples per 1.9884 s beat, gonadal and distal radial forward volumes were
 From root run python tools/v61/compression64.py and python tools/v61/compression_view64.py after V64 Valves. Run node tools/v61/check_compression64.js. Open Genesis-V64-Compression.html and select Compression.
 
 Optional two-valve branch draws 100 mL initial stock from systemic veins and returns flow to the right atrium. Prescribed external loading over cycles 24–28 drives a standard linear solid pressure response and radius-dependent series resistance. Under sustained 1.5 kPa load (cycles 25–27) average flow fell from 69.42 to 26.74 mL/s. Radius, flow and final stroke changed under 1% at doubled resolution. Peak balance error below 3e-11 L. Reduced model only. The panel replays separate traces, without altering the 3D surfaces, metabolic state or legacy valve trace. Device and browser layout untested.
+
+## 64a radial vein 3 surface replay
+
+After building V64 Compression and retaining V63 Flow, run python tools/v61/radial64.py and node tools/v61/check_radial64.js. Substitute Genesis-V64-Radial for Heptapod-V61 in the shader check. Open Genesis-V64-Radial.html and choose 3D compression.
+
+The four radial layers share a tapered radial displacement around the middle station, normalized by 15.05 mm. The independent panel uses all 3000 recorded samples. Mock controls and both GLES links passed. A quadratic CPU check over the full scalar range gave minimum signed projected area ratio 0.56087. Both valve assemblies lie outside the deformation window. This is local kinematic transfer with fixed shading normals, not a volumetric tissue solve. No global interference, device or live browser certification.
