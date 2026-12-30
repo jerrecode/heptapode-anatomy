@@ -96,3 +96,9 @@ Optional two-valve branch draws 100 mL initial stock from systemic veins and ret
 After building V64 Compression and retaining V63 Flow, run python tools/v61/radial64.py and node tools/v61/check_radial64.js. Substitute Genesis-V64-Radial for Heptapod-V61 in the shader check. Open Genesis-V64-Radial.html and choose 3D compression.
 
 The four radial layers share a tapered radial displacement around the middle station, normalized by 15.05 mm. The independent panel uses all 3000 recorded samples. Mock controls and both GLES links passed. A quadratic CPU check over the full scalar range gave minimum signed projected area ratio 0.56087. Both valve assemblies lie outside the deformation window. This is local kinematic transfer with fixed shading normals, not a volumetric tissue solve. No global interference, device or live browser certification.
+
+## 64a wall volume correction
+
+After the radial build run python tools/v61/wall64.py and node tools/v61/check_wall64.js. Open Genesis-V64-Wall.html and choose 3D compression. The original shared scale lost up to 4.8374 mL of modeled wall tissue. Equalizing signed swept volume across the lining, muscle interface and outer coat conserves both aggregate band volumes. Radial motion perpendicular to one axis gives quadratic swept volume. Invert the monotone branch separately per interface. Lining and blood retain identical motion.
+
+Across 3000 frames, the CPU swept volume residual was below 2e-13 mL per interface relative to lumen. Rounding outer and muscle gains to float32 alone gave errors under 1e-6 mL. This excludes GPU vertex arithmetic. No sheet crossings detected in 13 sampled states. JS mock replay and reset passed and both shaders linked. Local incompressibility, wall stress, live browser rendering and device performance remain unverified.
