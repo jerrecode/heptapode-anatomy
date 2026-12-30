@@ -135,3 +135,6 @@ At 2 kPa the outlet change over beats 25–27 was −0.005036, −0.005033 and �
 
 ## 64a shared-pressure storage
 After Feedback run python tools/v61/storage64.py, python tools/v61/view_storage64.py and node tools/v61/check_storage64.js. The 100 mL reference branch now assigns 15 mL to a uniform throat with capacity proportional to integrated slit area. Both regions share pressure and strain. Pressure uses the previous shape, resistance uses the updated shape. The existing viscoelastic strain memory remains active. Assumed flattening and recovery constants are 90 and 180 ms. No separate local pressure or axial propagation is solved. The comparison changes both storage and recovery together.
+
+## 64a three pressure zones
+After Storage run python tools/v61/segments64.py, python tools/v61/view_segments64.py and node tools/v61/check_segments64.js. The radial vein uses 42.5 / 15 / 42.5 mL nominal compartments with independent viscoelastic memory. Two links have assumed inertance 0.06 kPa s²/L each. Signed internal flux is debited and credited once. The comparison also changes resistance distribution and inertia, so flow differences cannot be attributed solely to pressure separation. The viewer deforms the throat and reports all three pressures. Distributed wave speed remains unverified.
