@@ -12,6 +12,8 @@ class Branch:
         self.slow=0.
         self.opening=np.full(2,.3)
         self.trace=[]
+        self.oval=False
+        self.eta=0.
 
     def step(self,dt,cycle,pin,pout):
         # Four-cycle load, smooth onset and release over half a beat.
@@ -24,17 +26,22 @@ class Branch:
         dp=np.array([pin-p,p-pout])
         self.opening+=(np.clip(.09+dp*3,.09,.67)-self.opening)*(-math.expm1(-dt/.045))
         # Series losses dp=R*Q+K*Q*abs(Q), signed leakage through the residual aperture.
-        resistance=2/radius**4
+        # a=r exp(eta), b=r exp(-eta). Hypothetical reversible flattening.
+        if self.oval:
+            goal=.40*math.tanh(max(external-p,0.)/.18)
+            self.eta+=(goal-self.eta)*(-math.expm1(-dt/.09))
+        resistance=2*math.cosh(2*self.eta)/radius**4
         loss=1/(.62*math.pi*.01505**2*1000*self.opening**2)**2*1050/2000
         q=2*dp/(resistance+np.sqrt(resistance**2+4*loss*abs(dp)))
-        self.trace.append([cycle,external,p,15.05*radius,*q,self.volume])
+        self.trace.append([cycle,external,p,15.05*radius,*q,self.volume]+([self.eta] if self.oval else []))
         self.volume+=dt*(q[0]-q[1])
         if not self.volume>0:
             raise ArithmeticError('collapse')
         return q
 
-def simulate(load,n=600):
+def simulate(load,n=600,oval=False):
     b=Branch(load)
+    b.oval=oval
     period,x,error,drift=beat(n,32,branch=b)
     a=np.asarray(b.trace)
     dt=period/n

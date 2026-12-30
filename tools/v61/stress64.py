@@ -10,8 +10,8 @@ def stress(a,b,dp):
     axial=dp*a*a/(b*b-a*a)
     return 2*axial+dp,2*axial,axial
 
-def build():
-    s=Path('Genesis-V64-Wall.html').read_text()
+def build(s=None):
+    if s is None: s=Path('Genesis-V64-Wall.html').read_text()
     def read(key):
         return np.array(json.JSONDecoder().raw_decode(s.split(key,1)[1])[0])
     t=read('const series=')
@@ -61,7 +61,7 @@ function showStress(j,i){
     s=s.replace('<small>Radial vein 3',ui+'<small>Radial vein 3')
     s=s.replace('id="loadPanel" style="','id="loadPanel" style="max-height:46vh;overflow:auto;')
     assert s.count('id="stressInfo"')==1
-    Path('Genesis-V64-Stress.html').write_text(s)
+    return s
 
 if __name__=='__main__':
-    build()
+    Path('Genesis-V64-Stress.html').write_text(build())
