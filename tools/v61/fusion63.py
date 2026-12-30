@@ -160,11 +160,20 @@ def build():
         d,i=cKDTree(pts[:,:3]).query(xyz)
         dist.append(d-pts[i,3])
     dist=np.array(dist).T
+    from blood63 import fluid
+    v,t=fluid(layers[2][0],layers[2][1])
     for f,row in zip(faces,ids):
         owner=dist[f].mean(1).argmin(1)
         for k,part in enumerate(row):
             unique,inv=np.unique(f[owner==k],return_inverse=True)
             yield part,q[unique],inv.reshape(-1,3)
+
+    # Assign terminal caps to the branch carrying each port.
+    owner=dist[faces[2]].mean(1).argmin(1)
+    owner=np.r_[owner,np.repeat([0,1],[len(r) for r in layers[2][2]])]
+    for k,name in enumerate(names):
+        unique,inv=np.unique(t[owner==k],return_inverse=True)
+        yield src.index[name+' contents'],v[unique],inv.reshape(-1,3)
 
 if __name__=='__main__':
     for part,q,f in build():

@@ -29,6 +29,8 @@ def integrate():
     for row in m['ranges']:
         i,n=row[2:4]
         row[2:4]=[int(counts[i//3]),int(counts[(i+n)//3]-counts[i//3])]
+    from blood63 import fit
+    fit(pos,ids,h,parts)
     vertices=[pos];labels=[ids];faces=[f[keep]]
     nv=len(pos);ni=faces[0].size
     for part,q,t in parts:
@@ -58,7 +60,23 @@ def integrate():
     sub("const crops61={","const crops61={'Pelvic veins':[.468,.107,3.15,.22],")
     sub('The whole-body mesh still shows the original overlapping walls.','The 3D atlas uses the fused wall. Sections sample the same vessel paths at finer resolution.')
     sub("if(/lining|mucosa/.test(mat))","if(/inner lining$/.test(name))return enabled61('lining');if(/ · (outer|muscle) coat$/.test(name))return enabled61('wall');if(/lining|mucosa/.test(mat))")
-    Path('Genesis-V63-Fused.html').write_text(s)
+    sub('function context61(t,p){',"""function context61(t,p){
+ if(t==='Pelvic veins')return /^(Pelvic venous ring|Vein · Gonad, right|Radial vein root · Radial 3) (contents|valve )/.test(p[0]);""")
+    sub('function layer61(p){',"""function layer61(p){
+ if(enabled61('fluid')&&/^(Pelvic venous ring|Vein · Gonad, right|Radial vein root · Radial 3) · inner lining$/.test(p[0])&&visible(H.parts.indexOf(p)+1))return false;""")
+    sub('<button id="open63">','<button id="bloodView63">Blood volume</button><button id="valveView63">Valve seats</button><button id="open63">')
+    sub('function context61(t,p){',"""function pelvicMode63(blood){
+ for(const [key,on] of Object.entries({fluid:blood,blood:true,wall:false,lining:false})){
+  $(key+'61').setAttribute('aria-pressed',String(on))
+ }
+ visit(TOUR.findIndex(x=>x[0]==='Pelvic veins'));
+
+ cam.t=[.49,.11,3.21];cam.d=.66;sync();dirty=true
+}
+$('bloodView63').onclick=()=>pelvicMode63(true);
+$('valveView63').onclick=()=>pelvicMode63(false);
+function context61(t,p){""")
+    Path('Genesis-V63-Flow.html').write_text(s)
     print(nv,ni//3,len(s))
 if __name__=='__main__':
     integrate()
