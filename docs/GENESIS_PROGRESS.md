@@ -65,3 +65,22 @@ The three contents IDs now share 170447 triangles with the reversed lining and 1
 Before fitting, python tools/v61/blood63.py reported 112 gonadal leaflet vertices and 42 distal radial sinus vertices inside the ring lumen. Valve stations now use fractions 0.42, 0.35 and 0.70 along the reconstructed branches. All three kept original scale. Static leaflet vertex clearance minima were 0.431, 0.062 and 0.072 mm. VTK triangle contact checks against the exported lining and between paired leaflets found zero crossings. A deliberately translated duplicate produced contact. Node mock controls and EGL checks passed. No device or live browser test.
 
 Station names are updated in viewer metadata only. Hinge and sinus wall interfaces, adjacent anatomy, pressure-driven opening and sealing, moving collisions, flow solver, inherited GLB, and whole-body audit remain open. The small clearances are not safety margins.
+
+## 64a experimental pressure replay and moving leaflet checks
+
+After V63 Flow, from root run
+
+```bash
+python tools/v61/venous64.py
+python tools/v61/move64.py
+python tools/v61/view64.py
+node tools/v61/check64.js
+sed s/Heptapod-V61/Genesis-V64-Valves/ tools/v61/check61.js | node
+python tools/v61/shader61.py
+```
+
+Open Genesis-V64-Valves.html and choose Valve pulse. Select a station, pause or drag through the cycle. Heart beat also drives the leaflets in whole-body mode. The closeup excludes the sinus for inspection. Static normals remain approximate during motion.
+
+The V64 pump drives a hypothetical pressure boundary with 24% atrial transmission. Constant supply heads feed a gonadal branch and two series radial valves with intermediate compliance. An overdamped aperture response drives a signed orifice flow estimate with finite leakage. No feedback into cardiac volumes, energy or blood chemistry. Aperture is a reduced radius parameter, not directly measured area. This is not a fluid-structure solver.
+
+At 600 samples per 1.9884 s beat, gonadal and distal radial forward volumes were 26.873 and 29.879 mL. Reverse volumes were 0.278 and 0.320 mL compared with 9.475 and 10.040 mL held open. All four volume metrics changed by less than 1% at 1200 samples. The intermediate volume residual was below 1e-10 L. Tests sampled 31 apertures per station with fixed attachment row, positive projected triangle areas, zero detected lining and paired leaflet contacts. No continuous guarantee or hinge, sinus and global interference audit. Mock UI tests covered 1800 samples. Both shader programs linked. Browser, device performance and physiological calibration remain open.
