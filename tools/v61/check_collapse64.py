@@ -23,6 +23,7 @@ base=normals(d)
 norm=(base*base).sum(1)
 layer=np.select([r.ids[r.ix[ix]]==2945,r.ids[r.ix[ix]]==3025],[0,1],2)
 minimum=1
+peaks=set(trace[:,2].reshape(3,-1).max(1)[1:])
 for row in trace:
     k=row[1]/15.05-1
     volume=k*(bands[2,1]+bands[2,0]*k)
@@ -32,10 +33,25 @@ for row in trace:
     stretch=np.exp(row[2]*w)
     y=x+np.outer((x@u)*(stretch-1),u)+np.outer((x@v)*(1/stretch-1),v)
     dx=(d@u)/.01538
-    pinch=np.minimum(1,(row[2]/.35)**3*np.exp(-4*dx**2)*w)
-    pinch*=.8
+    pinch=np.minimum(1,(row[2]/.35)**3*np.exp(-3*dx**2)*w)
     shift=(y@v)*pinch*np.choose(layer,[.72,.86,1.])
     y-=np.outer(shift,v)
+    if row[2] in peaks:
+        peak=row[2];peaks.remove(peak)
+        # A centroid strictly inside an opposite coplanar face proves local contact.
+        plane=np.abs(y@v)<1e-10
+        inside=(r.ids[r.ix[ix]]==3026)&plane
+        faces=t[np.all(inside[t],axis=1)]
+        coords=y@np.stack([u,r.axis],axis=1)
+        side=(d@v)[faces].mean(1)
+        top=coords[faces[side>0]].mean(1)
+        bottom=coords[faces[side<0]]
+        hits=0
+        for face in bottom:
+            weights=np.linalg.solve((face[1:]-face[0]).T,(top-face[0]).T)
+            hits+=int(np.sum((weights.min(0)>1e-6)&(weights.sum(0)<1-1e-6)))
+        print('peak eta',peak,'contact witnesses',hits)
+        assert hits>0
     minimum=min(minimum,((normals(y)*base).sum(1)/norm).min())
 print('frames, moving faces, min ratio',len(trace),len(t),minimum)
 assert minimum>0

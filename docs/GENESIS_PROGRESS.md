@@ -118,3 +118,9 @@ After Oval run python tools/v61/pinch64.py, python tools/v61/view_pinch64.py and
 ## 64a partial 3D indentation
 
 After Contact run python tools/v61/collapse64.py, OPENBLAS_NUM_THREADS=1 python tools/v61/check_collapse64.py and node tools/v61/check_pinch3.js. Open Genesis-V64-Pinch.html and select 3D pinch. Full indentation failed projected orientation (minimum -0.078). The shader scales the requested indentation by 0.8, with relative outer and middle factors 0.72 and 0.86. CPU replay checked 5325 moving faces over 3000 frames, minimum projected area ratio 0.13549. Mock controls and both shader links passed. Flow and contact labels still use the full section model. No actual 3D contact, self-intersection proof, tissue-volume guarantee or device verification. Local refinement and contact constraints remain open.
+
+## 64a full-depth local closure
+
+Regenerate Contact via view_pinch64.py before collapse64.py. Use Genesis-V64-Closure.html. Run pinch64.py, check_collapse64.py, check_pinch3.js and check_pinch64.js in tools/v61 from root with Python or Node. A broader indentation profile (Gaussian coefficient 3 instead of 4) allowed removal of the 80 percent display limit. This modeling decision changes the assumed restriction and therefore flow. With 1.5 and 2 kPa peak load, sustained outlet means are 9.063 and 4.290 mL/s respectively. No biological calibration.
+
+CPU replay minimum signed projected area ratio 0.133 over 5325 moving faces and 3000 frames. At the two highest peak deformations, 19 and 36 lining triangle centroids lay strictly within opposing coplanar faces. Evidence of local contact only. No global nonpenetration proof, contact forces, wall volume guarantee or device verification. Both mock suites and shader links passed.

@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
-const s=fs.readFileSync('Genesis-V64-Pinch.html','utf8');
+const s=fs.readFileSync('Genesis-V64-Closure.html','utf8');
 const nodes={},$=id=>nodes[id]??={options:[{},{},{}],setAttribute(k,v){this[k]=v},selectedIndex:2,value:430,click(){this.onclick()}};
 const ctx={window:{},$,cam:{},cv:{clientHeight:860,clientWidth:412},sync(){},clearInterval,setInterval};
 vm.runInNewContext(s.slice(s.indexOf('const series='),s.indexOf('let timer=null;')), {...ctx,document:{getElementById:$}});

@@ -33,11 +33,11 @@ let timer=null;
 function paint(){
  const [trace,mean,control]=seriesPinch[el('peak').selectedIndex],i=+bar.value;
  const [p,r,e,q,b]=trace[i],a=6*r*Math.exp(e),h=6*r*Math.exp(-e),k=(e/.35)**3;
- const half=k>1?Math.sqrt(Math.log(k)/4):0;
+ const half=k>1?Math.sqrt(Math.log(k)/3):0;
  const pts=[];
  for(let n=0;n<360;n++){
   const t=n*Math.PI/180,x=Math.cos(t);
-  pts.push((200+a*x).toFixed(2)+' '+(106+h*Math.sin(t)*Math.max(0,1-k*Math.exp(-4*x*x))).toFixed(2))
+  pts.push((200+a*x).toFixed(2)+' '+(106+h*Math.sin(t)*Math.max(0,1-k*Math.exp(-3*x*x))).toFixed(2))
  }
  el('channel').setAttribute('d','M'+pts.join('L')+'Z');
  el('outline').setAttribute('rx',a);el('outline').setAttribute('ry',h);

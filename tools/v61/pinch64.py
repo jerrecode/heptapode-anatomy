@@ -3,7 +3,7 @@ import numpy as np
 
 def gap(x,eta):
     # Dimensionless half gap. Contact clips negative openings.
-    return np.sqrt(np.maximum(0,1-x*x))*np.maximum(0,1-(eta/.35)**3*np.exp(-4*x*x))
+    return np.sqrt(np.maximum(0,1-x*x))*np.maximum(0,1-(eta/.35)**3*np.exp(-3*x*x))
 
 def table(n):
     x=(np.arange(n)+.5)/n

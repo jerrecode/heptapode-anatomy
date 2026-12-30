@@ -6,8 +6,7 @@ def sub(a,b):
     s=s.replace(a,b)
 sub('uniform float oval64;', 'uniform float indent64;uniform float oval64;')
 sub(' q+=u*dot(rel,u)', ''' float dx=dot(d,u)/.01538;
- float pinch=min(1.,pow(oval64/.35,3.)*exp(-4.*dx*dx)*w);
- pinch*=.8;
+ float pinch=min(1.,pow(oval64/.35,3.)*exp(-3.*dx*dx)*w);
  float shift=dot(rel,v)/stretch*pinch*(id==2945u?.72:id==3025u?.86:1.);
  q-=v*shift*indent64;
  q+=u*dot(rel,u)''')
@@ -23,7 +22,7 @@ sub('function radialDraw(){', '''function radialDraw(){
  const [p,r,eta,q,b]=window.pinched64[j][0][i];
  window.eta64=eta;window.radialDelta64=r/15.05-1;tissue64(window.radialDelta64);dirty=true;
  $('readLoad').textContent=(i*window.radialPeriod64/100).toFixed(2)+' s · '+p.toFixed(2)+' kPa · '+q.toFixed(2)+' mL/s';
- $('wallRead64').textContent=(eta>=.35?'Contact predicted · display capped at 80%':'Open')+' · Oval control '+b.toFixed(2)+' mL/s';
+ $('wallRead64').textContent=(eta>=.35?'Contact predicted · full depth':'Open')+' · Oval control '+b.toFixed(2)+' mL/s';
  return
  }''')
 sub("$('three64').onclick=()=>{","""$('pinch3').onclick=()=>{
@@ -36,5 +35,5 @@ sub('window.eta64=0;tissue64(0);',"""if(window.pinching64){
  const opts=$('forceLoad').options;opts[0].text='Unloaded';opts[1].text='0.75 kPa';opts[2].text='1.50 kPa'
 }window.pinching64=false;window.eta64=0;tissue64(0);""")
 sub('The 3D atlas retains its elliptical replay.','Use 3D pinch for an approximate surface replay.')
-sub('Elliptical section · area preserved at equal radius','Local study · pinch depth limited for mesh stability')
-Path('Genesis-V64-Pinch.html').write_text(s)
+sub('Elliptical section · area preserved at equal radius','Local study · prescribed indentation')
+Path('Genesis-V64-Closure.html').write_text(s)
